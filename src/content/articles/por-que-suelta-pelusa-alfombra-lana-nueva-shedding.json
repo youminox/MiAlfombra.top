@@ -1,0 +1,178 @@
+{
+  "id": 229,
+  "slug": "por-que-suelta-pelusa-alfombra-lana-nueva-shedding",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-dormitorio-pelo-largo",
+  "title": "Por qué una alfombra de lana suelta pelusa (shedding) y cuándo para",
+  "metaDescription": "Por qué una alfombra de lana nueva suelta pelusa (shedding), cuánto dura según el tejido y cómo aspirarla correctamente sin dañar las fibras.",
+  "primaryKeyword": "alfombra de lana suelta pelusa",
+  "secondaryKeywords": [
+    "alfombra de lana guía práctica",
+    "alfombra de lana trucos casa",
+    "alfombras dormitorio pelo largo consejos",
+    "cuidados alfombra de lana"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Todas las tallas",
+    "material": "Lana natural (hand-tufted / anudada)",
+    "careOrBacking": "Aspirado suave sin cepillo rotativo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1016,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una alfombra de lana nueva suelta pelusa (shedding) porque durante el hilado y el rasurado de fábrica quedan fibras cortas sueltas entre los nudos, no porque esté defectuosa. En alfombras hand-tufted el proceso dura entre 3 y 6 meses con aspirado suave regular, mientras que en lana anudada a mano de fibra larga disminuye claramente tras las primeras 6 semanas.",
+  "products": [
+    {
+      "name": "Safavieh Hudson Shag SGH281",
+      "badge": "Alternativa sintética sin pelusa",
+      "bestFor": "Personas alérgicas al polvo o dormitorios donde se quiere volumen acogedor con cero shedding.",
+      "materialSpec": "Polipropileno de pelo alto resistente",
+      "careSpec": "Aspirado suave semanal sin cepillo batidor fuerte",
+      "priceRange": "75 – 329 €/$",
+      "keySpecs": [
+        "Fibra continua sin pérdida de pelusa",
+        "Relieve geométrico marroquí"
+      ],
+      "pros": [
+        "No llena el depósito del aspirador de borra desde el primer día"
+      ],
+      "cons": [
+        "No ofrece la regulación térmica ni la longevidad de la lana pura"
+      ],
+      "analysis": "Si descubres que la pelusa inicial de la lana te genera incomodidad en un dormitorio pequeño, una pieza sintética de fibra continua como Hudson Shag ofrece una estética muy cálida evitando completamente el periodo de asentamiento.",
+      "queryES": "Safavieh Hudson Shag alfombra sin pelusa",
+      "queryUS": "Safavieh Hudson Shag area rug"
+    },
+    {
+      "name": "Lorena Canals Woolable Steppe",
+      "badge": "Lana lavable de bajo mantenimiento",
+      "bestFor": "Quienes prefieren la nobleza de la lana natural con menor peso y opción de cuidado sencillo.",
+      "materialSpec": "100% lana natural sobre base algodón lavable",
+      "careSpec": "Lavado delicado frío según capacidad de tambor",
+      "priceRange": "229 – 499 €/$",
+      "keySpecs": [
+        "Lana de calidad con certificación",
+        "Sin adhesivos rígidos en el reverso"
+      ],
+      "pros": [
+        "Mantiene la calidez natural de la lana con estética serena"
+      ],
+      "cons": [
+        "También presenta pelusa inicial moderada las primeras semanas"
+      ],
+      "analysis": "Woolable demuestra que no hace falta renunciar a la lana en hogares contemporáneos; simplemente conviene aceptar las primeras semanas de pelusa superficial con un buen aspirado liso.",
+      "queryES": "Lorena Canals Woolable Steppe alfombra lana",
+      "queryUS": "Lorena Canals Woolable Steppe wool rug"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-aparece-el-shedding-en-lana",
+      "heading": "Qué provoca exactamente el shedding y por qué no significa mala calidad",
+      "level": 2,
+      "paragraphs": [
+        "La lana es una fibra natural corta que se tuerce sobre sí misma para formar hilos largos antes de tejer o insertar los mechones. Cuando el fabricante iguala la superficie con tijeras o cuchillas industriales al terminar la alfombra, miles de pequeños fragmentos recortados quedan atrapados en la base del pelo.",
+        "Con las primeras pisadas y la electricidad estática ambiental, esos cabos sueltos suben a la superficie en forma de bolas grises o crema muy parecidas al polvo de la ropa recién secada. Incluso las alfombras de lana de varios miles de euros pasan por esa fase de purga inicial antes de compactarse y volverse mucho más estables durante décadas."
+      ],
+      "bullets": [
+        "La lana virgen de fibra larga (como la neozelandesa) suele soltar menos pelusa que la lana reciclada o de fibra corta.",
+        "En zonas de mucho tránsito —frente al sofá o al lado de la cama— el shedding aparece antes pero también termina antes.",
+        "Los hilos sintéticos (polipropileno, poliéster) son filamentos continuos, de ahí que prácticamente nunca suelten borra."
+      ]
+    },
+    {
+      "id": "duracion-segun-tecnica-de-tejido",
+      "heading": "Cuánto tarda en desaparecer la pelusa según el tipo de alfombra",
+      "level": 2,
+      "paragraphs": [
+        "No todas las piezas de lana se comportan igual. El método de confección determina tanto la intensidad de la pelusa como el momento en que debería estabilizarse."
+      ],
+      "table": {
+        "headers": [
+          "Técnica de fabricación",
+          "Intensidad inicial",
+          "Duración habitual",
+          "Cuándo sospechar defecto"
+        ],
+        "rows": [
+          [
+            "Anudada a mano (hand-knotted)",
+            "Baja a media",
+            "4 – 8 semanas",
+            "Si pierde grosor visible tras 6 meses"
+          ],
+          [
+            "Tuftada a mano (hand-tufted)",
+            "Alta",
+            "3 – 6 meses",
+            "Si no baja nada pasados 8 – 10 meses"
+          ],
+          [
+            "Tejida plana / kilim de lana",
+            "Muy baja",
+            "2 – 4 semanas",
+            "Si aparecen roturas de urdimbre"
+          ],
+          [
+            "Mezcla lana + viscosa",
+            "Media a alta",
+            "3 – 5 meses",
+            "Si la viscosa se deshilacha en mechones"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-aspirar-sin-empeorar-el-problema",
+      "heading": "Cómo aspirar una alfombra de lana nueva para frenar la pelusa",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno consiste en pasar el cepillo motorizado giratorio (beater bar) a máxima potencia pensando que así retirarás toda la pelusa en un solo día. En realidad, las púas giratorias arañan y cortan hebras sanas dentro del hilo, creando nueva pelusa de forma indefinida y dejando aspecto despeluchado.",
+        "La técnica correcta exige usar únicamente boquilla plana de succión lisa o apagar el rodillo del aspirador vertical. Realiza dos pasadas tranquilas por semana en la dirección natural del pelo —siguiendo el sentido en que notas la mano suave al deslizarla— y vacía el depósito cuando se llene. Si asoma un hilo largo suelto, nunca tires de él con los dedos: córtalo al ras con tijeras afiladas."
+      ],
+      "callout": {
+        "label": "Evita sacudir fuerte con golpes",
+        "text": "Colgar una alfombra hand-tufted pesada en una barandilla y apalearla puede agrietar la lámina de látex que fija los mechones por detrás. Una escoba de goma blanda muy suave o la succión directa sin cepillo son mucho más seguras."
+      }
+    },
+    {
+      "id": "cuando-si-es-problema-de-calidad",
+      "heading": "Señales reales para distinguir pelusa normal de un desgaste prematuro",
+      "level": 2,
+      "paragraphs": [
+        "Durante las primeras semanas es completamente normal llenar medio depósito pequeño del aspirador en cada pasada sin que la superficie pierda espesor apreciable. Sin embargo, si después de medio año de mantenimiento cuidadoso siguen apareciendo bolas enormes y puedes ver fácilmente la tela base al separar el pelo en el centro, o si notas polvo blanco arenoso debajo de la alfombra, podría tratarse de un fallo en el látex trasero o de lana demasiado corta.",
+        "En esos casos conserva fotos de la densidad tras seis meses y revisa la garantía del vendedor. Para reducir la incomodidad en el dormitorio mientras tanto, mantén una humedad ambiente equilibrada (40–55%), ya que los pisos muy secos por calefacción disparan la estática y desprenden más pelusa flotante."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El shedding arruina mi aspiradora o robot aspirador?",
+      "answer": "No si vacías el depósito después de cada uso y limpias el filtro con regularidad. Eso sí, en los primeros dos meses es preferible aspirado manual sin rodillo en lugar de dejar el robot dando vueltas a diario."
+    },
+    {
+      "question": "¿Es malo que una alfombra de lana suelte pelusa si tengo bebés?",
+      "answer": "Si el bebé se lleva las manos a la boca constantemente durante el gateo, resulta más cómodo esperar unas semanas tras intensificar el aspirado o elegir algodón lavado sin pelo largo o tapetes de espuma sellada para la etapa inicial."
+    },
+    {
+      "question": "¿Lavar la alfombra detiene la pelusa de golpe?",
+      "answer": "Solo en piezas explícitamente diseñadas como lavables (por ejemplo algodón o Woolable). En alfombras tradicionales de lana con látex no se debe meter en agua; la pelusa cede de manera natural con aspirado constante y pisada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-pelo-largo-shaggy-dormitorio",
+    "mejores-alfombras-lana-natural-salon-dormitorio",
+    "safavieh-hudson-shag-sgh281-analisis"
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "id": 344,
+  "slug": "como-quitar-sangre-fresca-y-seca-alfombra",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "limpieza-cuidado-alfombras",
+  "title": "Cómo quitar manchas de sangre de una alfombra con agua fría",
+  "metaDescription": "Cómo quitar manchas de sangre fresca y seca de una alfombra sin fijarla: por qué usar siempre agua fría, agua oxigenada segura, enzimas y tabla por fibra.",
+  "primaryKeyword": "quitar mancha sangre alfombra",
+  "secondaryKeywords": [
+    "quitar mancha sangre guía práctica",
+    "quitar mancha sangre trucos casa",
+    "limpieza cuidado alfombras consejos",
+    "cuidados quitar mancha sangre"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Cualquier tamaño textil o tapicería",
+    "material": "Sintéticas, algodón y lana (con cautela)",
+    "careOrBacking": "Siempre agua fría · Jamás calor ni vapor"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "readTime": "5 min de lectura",
+  "wordCount": 1007,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para quitar sangre de una alfombra usa únicamente agua helada o fría y absorbe a toques con papel blanco desde el exterior hacia el centro. Nunca apliques agua caliente ni vapor porque coagulan las proteínas fijando la mancha. Si está seca, ablanda con agua fría y un limpiador enzimático suave, reservando el agua oxigenada al 3% solo para fibras sintéticas claras previamente probadas.",
+  "products": [
+    {
+      "name": "Limpiador Enzimático para Manchas Biológicas",
+      "badge": "Solvente de proteínas",
+      "bestFor": "Descomponer sangre seca o restos orgánicos en alfombras sintéticas o de algodón sin decolorar.",
+      "materialSpec": "Fórmula enzimática de pH neutro",
+      "careSpec": "Dejar actuar 10–15 min y aclarar en frío",
+      "priceRange": "12 – 22 €/$",
+      "keySpecs": [
+        "Ataca hemoglobina y proteínas",
+        "Seguro para mascotas y niños"
+      ],
+      "pros": [
+        "Mucho más seguro que el agua oxigenada sobre alfombras oscuras o de colores"
+      ],
+      "cons": [
+        "No usar sin consultar en lana pura o seda porque las proteasas debilitan la fibra"
+      ],
+      "analysis": "A diferencia del jabón común que solo lava superficialmente, las enzimas rompen los enlaces de la proteína seca para que pueda retirarse con simple agua fría.",
+      "queryES": "limpiador enzimatico alfombras manchas organicas",
+      "queryUS": "enzyme carpet stain remover biological stains"
+    },
+    {
+      "name": "BISSELL SpotClean Portable",
+      "badge": "Aclarado frío profundo",
+      "bestFor": "Extraer la sangre diluida y el detergente del fondo del pelo sin empapar el suelo inferior.",
+      "materialSpec": "Extractor portátil de agua fría/tibia",
+      "careSpec": "Llenar tanque únicamente con agua fría para sangre",
+      "priceRange": "135 – 210 €/$",
+      "keySpecs": [
+        "Succión localizada rápida",
+        "Sin calor obligatorio"
+      ],
+      "pros": [
+        "Evita halos marrones por humedad que sube al secar"
+      ],
+      "cons": [
+        "Apagar funciones de vapor hasta haber borrado toda la sangre"
+      ],
+      "analysis": "Resulta utilísimo cuando la gota penetró hacia la base de una alfombra tupida, permitiendo aclarar y succionar la suciedad disuelta al instante.",
+      "queryES": "BISSELL SpotClean limpiador portatil alfombras",
+      "queryUS": "BISSELL SpotClean portable carpet cleaner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-calor-fija-la-sangre",
+      "heading": "La regla innegociable: por qué el agua caliente y el vapor arruinan la limpieza",
+      "level": 2,
+      "paragraphs": [
+        "La sangre contiene proteínas (como la hemoglobina) que cambian de estructura química en cuanto superan los 38–40 °C, exactamente igual que se cuaja la clara de un huevo al tocar una sartén. Si pasas un paño con agua tibia, un secador o una vaporeta sobre una mancha de sangre fresca, sellas el pigmento dentro de la fibra convirtiendo una urgencia de dos minutos en un cerco marrón permanente.",
+        "Por esa misma razón, incluso en las alfombras aptas para lavadora doméstica hay que pretratar primero la mancha con agua fría del grifo o un cubito de hielo y jamás utilizar programas de más de 20–30 °C hasta comprobar que el rastro rojizo ha desaparecido por completo."
+      ]
+    },
+    {
+      "id": "tabla-protocolo-fresca-y-seca-por-fibra",
+      "heading": "Protocolo seguro según estado de la mancha y material de la alfombra",
+      "level": 2,
+      "paragraphs": [
+        "Sigue esta guía diferenciada antes de aplicar agua oxigenada o cualquier blanqueador casero que pueda decolorar un tinte delicado."
+      ],
+      "table": {
+        "headers": [
+          "Fibra / color",
+          "Sangre fresca",
+          "Sangre seca",
+          "Precaución importante"
+        ],
+        "rows": [
+          [
+            "Polipropileno / poliéster claro",
+            "Agua fría + gota jabón neutro",
+            "Enzimático frío o agua oxigenada 3%",
+            "Aclarar siempre y secar rápido con toalla"
+          ],
+          [
+            "Sintéticas oscuras o estampadas",
+            "Agua fría + solución salina suave",
+            "Limpiador enzimático sin blanqueador",
+            "Evitar agua oxigenada (riesgo decoloración)"
+          ],
+          [
+            "Algodón natural lavable",
+            "Agua fría + jabón neutro a toques",
+            "Remojo puntual frío + lavado 20–30 °C",
+            "No meter en secadora hasta borrar rastro"
+          ],
+          [
+            "Lana pura o alfombra persa",
+            "Agua helada + jabón pH neutro lana",
+            "Agua fría + toques de sal diluida",
+            "Prohibidas enzimas proteasas y peróxido"
+          ],
+          [
+            "Viscosa / seda de bambú",
+            "Secar exceso con papel sin frotar",
+            "Acudir a tintorería especializada",
+            "El agua deja cerco rígido permanente"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "procedimiento-paso-a-paso-agua-fria-sal",
+      "heading": "Pasos exactos para sangre fresca, manchas secas y uso correcto del agua oxigenada",
+      "level": 2,
+      "paragraphs": [
+        "Si el accidente acaba de ocurrir, presiona con papel de cocina blanco absorbiendo todo el líquido posible sin arrastrar de lado a lado. Llena un pulverizador con agua muy fría (puedes añadir una cucharadita de sal fina por vaso de agua fría en sangre reciente para ayudar a deshacer el coágulo) y humedece apenas el tejido, presionando alternativamente con un paño limpio hasta que deje de salir tono rosado.",
+        "Cuando la sangre ya se secó, raspa suavemente la costra dura superficial con una cuchara y aspira los restos antes de mojar. Después humedece con agua fría y jabón neutro líquido (o spray enzimático en fibras sintéticas) dejándolo actuar diez minutos sin empapar el parquet de abajo. Solo en alfombras blancas o crema de polipropileno/poliéster —y siempre tras hacer prueba en una esquina escondida— puedes dar unos toques con agua oxigenada de farmacia al 3% (10 volúmenes), dejar que burbujee un minuto, absorber con toalla húmeda en agua fría y secar presionando con peso."
+      ],
+      "callout": {
+        "label": "Evita el efecto mecha al secar",
+        "text": "Si usaste bastante agua, coloca una toalla blanca seca doblada encima de la zona y apóyale un par de libros pesados durante dos horas: así la humedad residual y el pigmento suben a la toalla y no crean un aro marrón en las puntas del pelo."
+      }
+    },
+    {
+      "id": "errores-peligrosos-y-seguridad",
+      "heading": "Errores caseros que conviene evitar por seguridad del tejido",
+      "level": 2,
+      "paragraphs": [
+        "No mezcles jamás agua oxigenada con vinagre ni con lejía clorada en una alfombra de salón: aparte de crear vapores irritantes, destruye los tintes y debilita los hilos de algodón de la base. Tampoco frotes con cepillos duros en seco porque despeluzan las puntas dando un brillo feo en el centro de la pieza.",
+        "En caso de manchas muy extensas o sangre impregnada hasta la trama de una alfombra de lana valiosa, limita la primera intervención a absorber en frío y confía el rescate definitivo a una tintorería profesional equipada con aclarado controlado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no debo usar limpiador enzimático de mascotas sobre una alfombra de lana?",
+      "answer": "Porque la lana y la seda son fibras compuestas por proteínas (queratina). Las enzimas proteasas diseñadas para digerir proteínas de sangre u orina también pueden debilitar y afieltrar la fibra natural de lana si permanecen mucho tiempo."
+    },
+    {
+      "question": "¿El bicarbonato quita la sangre seca de la alfombra?",
+      "answer": "Puede ayudar ligeramente como pasta húmeda con agua fría en alfombras sintéticas claras, pero resulta mucho menos eficaz que el agua fría con jabón neutro o un limpiador enzimático específico. Además exige aspirar muy bien para no dejar residuo blanquecino."
+    },
+    {
+      "question": "¿Puedo usar vapor de mi HydroSteam una vez quitada la sangre?",
+      "answer": "Sí, únicamente como paso final de higiene cuando hayas confirmado al 100% que no queda rastro marrón ni rosado tras secar con agua fría, y nunca sobre fibras sensibles al calor como lana o viscosa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-aspiradoras-lava-alfombras-tapicerias",
+    "mejores-quitamanchas-limpiadores-enzimaticos-alfombras",
+    "bissell-spotclean-hydrosteam-3700n-analisis-opiniones"
+  ]
+}

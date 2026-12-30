@@ -1,0 +1,211 @@
+{
+  "id": 154,
+  "slug": "fieltro-caucho-vs-malla-pvc-bajo-alfombra",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "bases-antideslizantes-fijacion",
+  "title": "Base de fieltro + caucho vs malla PVC: ¿cuál protege el parquet?",
+  "metaDescription": "Duelo directo: Gorilla Grip fieltro + caucho natural vs malla PVC doble cara. Cuál protege mejor el parquet, espesor, confort, calor y precio real.",
+  "primaryKeyword": "fieltro caucho vs malla PVC",
+  "secondaryKeywords": [
+    "fieltro caucho vs opiniones",
+    "Gorilla Grip Felt Rubber amazon",
+    "bases antideslizantes fijacion comparativa",
+    "medidas fieltro caucho vs"
+  ],
+  "searchIntentSummary": "Duelo directo cara a cara entre dos modelos o materiales para decidir cuál comprar.",
+  "amazonBrandsModels": [
+    "Gorilla Grip Felt Rubber",
+    "Gorilla Grip Dual-Sided PVC"
+  ],
+  "rugSpecBadge": {
+    "dimensionsRange": "60×90 a 274×366 cm (2'×3' a 9'×12')",
+    "material": "Fieltro prensado + caucho natural vs malla PVC abierta",
+    "pileHeightMm": "3,3–6,3 mm (fieltro) vs 2–3 mm (PVC)",
+    "careOrBacking": "Protección parquet · Recortable con tijera"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "7 min de lectura",
+  "wordCount": 1302,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu suelo es de parquet natural, madera aceitada o laminado de gama alta, gana con claridad la base de fieltro + caucho natural (como Gorilla Grip Felt Rubber): no contiene plastificantes químicos, amortigua golpes y evita que el reverso áspero de una alfombra marque el barniz. La malla abierta de PVC (Dual-Sided PVC) resulta mucho más barata y fina para puertas con poca holgura o alfombrillas de baño y pasillos de gres, pero exige precaución y limpieza frecuente sobre madera barnizada.",
+  "comparisonTable": {
+    "caption": "Duelo técnico cara a cara: fieltro con caucho natural vs malla PVC doble cara.",
+    "headers": [
+      "Criterio",
+      "Gorilla Grip Felt + Rubber",
+      "Gorilla Grip Dual-Sided PVC"
+    ],
+    "rows": [
+      [
+        "Material principal",
+        "Fieltro denso reciclado + caucho natural",
+        "Malla abierta de PVC / vinilo"
+      ],
+      [
+        "Espesor disponible",
+        "3,3 mm (1/8\") y 6,3 mm (1/4\")",
+        "2 – 3 mm aprox."
+      ],
+      [
+        "Seguridad en parquet",
+        "Muy alta (libre de plastificantes agresivos)",
+        "Media (vigilar barnices frescos/aceite)"
+      ],
+      [
+        "Acolchado y acústica",
+        "Sobresaliente (transforma alfombras finas)",
+        "Bajo (solo agarre antideslizante)"
+      ],
+      [
+        "Holgura bajo puerta",
+        "Media en 1/4\"; buena en 1/8\"",
+        "Excelente en casi cualquier puerta"
+      ],
+      [
+        "Precio orientativo (160×230)",
+        "49 – 79 €/$",
+        "19 – 32 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Gorilla Grip Felt + Natural Rubber",
+      "badge": "Ganadora para parquet y salones",
+      "bestFor": "Salones, dormitorios y alfombras finas o de yute/lana sobre madera natural o laminado.",
+      "dimensionsSpec": "61×91 a 274×366 cm (2'×3' a 9'×12') · recortable",
+      "materialSpec": "Fieltro de fibra prensada (superior) + caucho natural (inferior)",
+      "pileSpec": "3,3 mm (1/8\") o 6,3 mm (1/4\")",
+      "careSpec": "Aspirar en seco y limpiar con paño si acumula polvo",
+      "priceRange": "32 – 119 €/$",
+      "keySpecs": [
+        "Apta para calefacción radiante",
+        "Protección frente a arañazos del yute",
+        "Reduce ruido de pisadas"
+      ],
+      "pros": [
+        "Cero transferencia de marcas plásticas ni reacción con barnices al agua",
+        "Convierte una alfombra lavable fina en una pieza mullida de lujo",
+        "Prolonga la vida útil del hilo al absorber la presión del paso"
+      ],
+      "cons": [
+        "Cuesta el doble o más que una malla PVC equivalente",
+        "La versión de 6,3 mm puede rozar puertas con poca holgura"
+      ],
+      "analysis": "Este modelo combina dos capas complementarias: el fieltro superior se aferra por fricción al reverso de la alfombra evitando arrugas, y el caucho natural inferior inmoviliza el conjunto sobre la tarima sin recurrir a pegamentos ni plastificantes volátiles.",
+      "queryES": "Gorilla Grip base fieltro caucho natural alfombra",
+      "queryUS": "Gorilla Grip felt and natural rubber rug pad"
+    },
+    {
+      "name": "Gorilla Grip Dual-Sided PVC",
+      "badge": "Ganadora económica y fina",
+      "bestFor": "Gres porcelánico, baldosas, pasilleras ligeras o puertas muy bajas donde 6 mm no caben.",
+      "dimensionsSpec": "61×91 a 244×305 cm (2'×3' a 8'×10') · recortable",
+      "materialSpec": "Malla perforada tipo rejilla de PVC doble cara",
+      "pileSpec": "2 – 3 mm aprox.",
+      "careSpec": "Lavable a mano en agua fría si pierde agarre",
+      "priceRange": "15 – 49 €/$",
+      "keySpecs": [
+        "Trama abierta muy transpirable",
+        "Agarre excelente en piezas pequeñas",
+        "Se corta fácilmente con tijera normal"
+      ],
+      "pros": [
+        "Ahorro notable si equipas varias habitaciones pequeñas o pasillos",
+        "Apenas eleva la altura total de la alfombra bajo puertas",
+        "Fija muy bien alfombras lavables ligeras sobre cerámica"
+      ],
+      "cons": [
+        "No añade amortiguación ni aislamiento térmico apreciable",
+        "En parquets aceitados o barnices muy nuevos puede dejar huella cuadriculada tras años"
+      ],
+      "analysis": "La malla perforada de PVC de Gorilla Grip mejora sustancialmente respecto a las rejillas genéricas ultrafinas porque su goma tiene mayor densidad y menos olor. Funciona estupendamente en baldosa fría o cocina, aunque no ofrece el escudo físico continuo del fieltro cuando el reverso de tu alfombra es rugoso.",
+      "queryES": "Gorilla Grip malla antideslizante PVC alfombra",
+      "queryUS": "Gorilla Grip dual sided mesh rug pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-parquet-prefiere-fieltro",
+      "heading": "Por qué el parquet y la madera aceitada sufren con algunas mallas PVC",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de usuarios descubre el problema demasiado tarde: al levantar una alfombra tras dos veranos, aparece el dibujo exacto de la rejilla grabado o amarilleado en la madera. Esto ocurre por dos motivos: la migración de plastificantes en mallas de PVC baratas cuando incide el sol o el calor del suelo radiante, y la diferencia de oxidación UV entre la zona tapada por la malla y los huecos abiertos.",
+        "El fieltro + caucho natural evita ambos riesgos: crea un plano continuo y denso sin reactivos químicos que pueda pegarse al barniz, y distribuye el peso de muebles y tacones sin dejar micro-muescas bajo el yute trenzado o las urdimbres rígidas."
+      ],
+      "bullets": [
+        "Parquet barnizado al aceite o madera maciza recién acuchillada: usa solo fieltro + caucho natural.",
+        "Suelo laminado o tarima flotante con calefacción radiante: prioriza fieltro + caucho (libre de PVC reactivo).",
+        "Gres porcelánico, terrazo o cerámica esmaltada: ambas bases son totalmente seguras."
+      ]
+    },
+    {
+      "id": "duelo-confort-y-acustica",
+      "heading": "Confort al pisar y protección frente a alfombras finas",
+      "level": 2,
+      "paragraphs": [
+        "Las alfombras lavables o impresas de moda suelen medir entre 3 y 5 mm. Si pones debajo una malla PVC de 2 mm, el pie sigue sintiendo la dureza helada de la baldosa. Al añadir fieltro prensado de 6,3 mm (1/4\"), el cambio es inmediato: el paso se vuelve elástico, desaparece el eco de la sala y el borde queda mucho más asentado.",
+        "La excepción es el espesor bajo puertas batientes: en pasillos o recibidores donde solo dispones de 10 mm entre la madera y la hoja, elige fieltro fino de 3,3 mm (1/8\") o recurre a malla PVC."
+      ]
+    },
+    {
+      "id": "pruebas-agarre-reverso-alfombra",
+      "heading": "Qué lado agarra mejor según el reverso de tu alfombra",
+      "level": 2,
+      "paragraphs": [
+        "Al instalar una base de fieltro y caucho, coloca siempre la cara de fieltro hacia arriba (en contacto con el reverso áspero de yute o algodón de la alfombra) y el caucho natural hacia abajo contra el suelo. Si tu alfombra es ultraligera de tela sedosa sin textura, la fricción puede resultar algo menor que la malla PVC en formato pequeño de 60×90 cm; ahí sí rinde bien la rejilla doble cara."
+      ],
+      "callout": {
+        "label": "Margen de recorte correcto",
+        "text": "Recorta cualquier base entre 4 y 5 cm más pequeña por lado respecto a la alfombra. Así los bordes de la alfombra caen suavemente hasta el suelo ocultando el protector y evitando tropiezos."
+      }
+    },
+    {
+      "id": "mantenimiento-y-vida-util",
+      "heading": "Durabilidad, polvo acumulado y limpieza de ambas bases",
+      "level": 2,
+      "paragraphs": [
+        "Una buena base de fieltro + caucho natural dura fácilmente entre siete y diez años sin pulverizarse ni resecarse, a diferencia de las espumas económicas que sueltan virutas blancas tras tres inviernos. La malla PVC de buena densidad ronda los tres a cinco años si evitas el sol abrasador y la lavas con agua fría cuando el polvo sature la adherencia.",
+        "En viviendas con calefacción por suelo radiante conviene respetar la temperatura máxima de impulsión del fabricante de tarima (suele rondar 27 °C en superficie). El fieltro denso de 3,3 mm deja pasar mejor el calor que el de 6,3 mm, evitando bolsas térmicas concentradas en pleno invierno."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: cuál comprar según tu suelo y alfombra",
+    "paragraphs": [
+      "En el duelo por proteger parquet, madera natural o laminados delicados —y siempre que vayas a equipar un salón o dormitorio con alfombra fina o de yute—, Gorilla Grip Felt + Natural Rubber (en 1/8\" si hay puertas cerca, o 1/4\" para máximo confort) merece ampliamente la diferencia de precio.",
+      "Elige Gorilla Grip Dual-Sided PVC únicamente cuando el suelo sea gres, mármol o porcelánico, tengas puertas con holgura mínima o necesites fijar alfombrillas pequeñas de cocina, recibidor o baño por el menor coste posible."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El caucho natural de la base huele fuerte al abrir el paquete?",
+      "answer": "Puede emitir un leve aroma terroso natural durante las primeras 24–48 horas, nada parecido al olor químico intenso del PVC barato. Ventilar la habitación un día lo disipa por completo."
+    },
+    {
+      "question": "¿Se puede usar la malla PVC sobre parquet si ya la tengo comprada?",
+      "answer": "Sí con precauciones: evita que le dé sol directo muchas horas al día, espera al menos 60 días si el parquet está recién barnizado y levanta la alfombra cada dos o tres meses para limpiar el polvo y comprobar que la goma no se ha reblandecido."
+    },
+    {
+      "question": "¿Con qué tijera se corta el fieltro grueso con caucho?",
+      "answer": "Con unas tijeras de sastre o multiusos resistentes bien afiladas. Realiza cortes firmes marcando antes el contorno con tiza o rotulador por la cara del fieltro."
+    },
+    {
+      "question": "¿Sirve el fieltro con caucho bajo alfombras de comedor con sillas?",
+      "answer": "Sí, pero elige la versión fina de 3,3 mm (1/8\") en vez de 6,3 mm para que las patas traseras de las sillas no se hundan ni se inclinen al retirarlas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-mallas-antideslizantes-bajo-alfombra",
+    "mejores-cintas-tensores-esquinas-fijar-alfombras",
+    "gorilla-grip-felt-rubber-rug-pad-analisis"
+  ]
+}

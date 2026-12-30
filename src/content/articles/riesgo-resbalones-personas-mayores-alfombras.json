@@ -1,0 +1,184 @@
+{
+  "id": 333,
+  "slug": "riesgo-resbalones-personas-mayores-alfombras",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bases-antideslizantes-fijacion",
+  "title": "Checklist de seguridad antideslizante en casas con personas mayores",
+  "metaDescription": "Checklist práctico de seguridad antideslizante en viviendas con personas mayores: fijar alfombras, alturas seguras, esquinas, iluminación y zonas críticas.",
+  "primaryKeyword": "evitar caídas alfombras mayores",
+  "secondaryKeywords": [
+    "evitar caídas alfombras guía práctica",
+    "evitar caídas alfombras trucos casa",
+    "bases antideslizantes fijacion consejos",
+    "cuidados evitar caídas alfombras"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Estándar doméstico (pasillos, salón y dormitorio)",
+    "material": "Bases fieltro+caucho fino, cintas y perfiles bajos",
+    "careOrBacking": "Altura máx. 6–8 mm · Esquinas siempre planas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-09",
+  "publishedAt": "2027-04-09",
+  "updatedAt": "2027-04-09",
+  "readTime": "5 min de lectura",
+  "wordCount": 997,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evitar caídas con alfombras en hogares con personas mayores, elimina los tapetes pequeños sueltos en pasillos y baño, fija siempre las piezas grandes con base completa de caucho o fieltro fino y esquinas adheridas, limita la altura total a menos de 8 mm sin flecos y asegura contraste visual claro con el suelo e iluminación nocturna baja.",
+  "products": [
+    {
+      "name": "Gorilla Grip Base Fieltro y Caucho (3,3 mm)",
+      "badge": "Perfil bajo más seguro",
+      "bestFor": "Sujetar alfombras grandes de salón o dormitorio evitando resbalones sin crear escalón alto.",
+      "materialSpec": "Fieltro fino denso + caucho natural antideslizante",
+      "careSpec": "Sin adhesivos · recortable 3 cm menor que la alfombra",
+      "priceRange": "28 – 89 €/$",
+      "keySpecs": [
+        "Solo 3,3 mm (1/8\") de grosor",
+        "Freno total sobre parquet y gres"
+      ],
+      "pros": [
+        "Combina agarre firme con mínima altura para andadores o pasos cortos"
+      ],
+      "cons": [
+        "Vigilar que el borde textil de la alfombra también quede totalmente plano"
+      ],
+      "analysis": "La versión fina de 3,3 mm entrega la sujeción del caucho sin elevar peligrosamente la alfombra frente a zapatillas de casa.",
+      "queryES": "Gorilla Grip base antideslizante fina 3mm",
+      "queryUS": "Gorilla Grip 1/8 inch felt rubber rug pad"
+    },
+    {
+      "name": "Gorilla Grip Corner Grippers (Fijadores de esquinas)",
+      "badge": "Anti-levantamiento de bordes",
+      "bestFor": "Anclar las cuatro esquinas de alfombras en zonas de giro donde las puntas suelen rizarse.",
+      "materialSpec": "Almohadillas lavables adherentes de bajo perfil",
+      "careSpec": "Reutilizables con agua y jabón",
+      "priceRange": "15 – 28 €/$",
+      "keySpecs": [
+        "Frena puntas curvadas",
+        "Sin daño en gres ni tarima barnizada"
+      ],
+      "pros": [
+        "Solucionan en dos minutos el principal punto de tropiezo de cualquier alfombra"
+      ],
+      "cons": [
+        "No sustituyen a una base completa en alfombras muy finas que hacen arrugas centrales"
+      ],
+      "analysis": "Asegurar las puntas exteriores impide que el pie enganche el remallado al levantarse del sofá o girar hacia el pasillo.",
+      "queryES": "Gorilla Grip fijadores esquinas alfombra lavables",
+      "queryUS": "Gorilla Grip rug corner grippers non slip"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-las-alfombras-concentran-tropiezos",
+      "heading": "Los tres peligros reales en una casa con personas mayores",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de las caídas domésticas asociadas a alfombras no se producen solo por resbalar sobre la tela, sino por tres factores combinados: una esquina ligeramente rizada que atrapa la puntera de la zapatilla, el deslizamiento imprevisto de un tapete pequeño sin sujeción bajo muebles y el exceso de grosor que frena los pies cuando la persona camina levantando menos el talón.",
+        "Con bastón o andador el reto crece todavía más: los flecos largos, las alfombras shaggy de pelo alto y las bases blandas gruesas traban las ruedas pequeñas o alteran el ángulo de apoyo. Por eso el objetivo no es vaciar la casa de calidez, sino auditar cada estancia con criterio funcional."
+      ],
+      "bullets": [
+        "Retira alfombrillas decorativas pequeñas de la salida de la cama, el umbral de puertas y la cocina.",
+        "Elimina o dobla bajo el reverso cualquier fleco decorativo de más de 2 cm.",
+        "Asegúrate de que exista contraste visual entre el color del borde de la alfombra y la madera o baldosa."
+      ]
+    },
+    {
+      "id": "checklist-por-estancia",
+      "heading": "Checklist rápido de seguridad estancia por estancia",
+      "level": 2,
+      "paragraphs": [
+        "Recorre el piso una tarde y comprueba estos cuatro puntos críticos para reducir el riesgo de forma inmediata."
+      ],
+      "table": {
+        "headers": [
+          "Estancia",
+          "Riesgo más frecuente",
+          "Acción recomendada",
+          "Prioridad"
+        ],
+        "rows": [
+          [
+            "Baño y salida de ducha",
+            "Tapete suelto sobre baldosa mojada",
+            "Alfombrilla de goma con ventosas o toalla solo al salir",
+            "Crítica"
+          ],
+          [
+            "Dormitorio (lado cama)",
+            "Pieza pequeña que patina de noche",
+            "Retirar o usar gran formato sujeto bajo el somier",
+            "Alta"
+          ],
+          [
+            "Pasillo y entrada",
+            "Esquinas rizadas o pasillera estrecha",
+            "Base completa 3,3 mm + fijadores de esquinas",
+            "Alta"
+          ],
+          [
+            "Salón",
+            "Arrugas centrales o contraste nulo",
+            "Perfil bajo (≤ 8 mm) bajo patas de sofá y luz baja",
+            "Media-alta"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "prueba-del-empujon-y-calzado",
+      "heading": "La prueba práctica del pie y la iluminación nocturna",
+      "level": 2,
+      "paragraphs": [
+        "Haz una verificación sencilla en cada pieza que decidas conservar: empuja con firmeza el centro y una esquina con la suela de tu zapato en diagonal. Si la alfombra se desplaza incluso un centímetro o forma una ola en el centro, necesita una base antideslizante completa debajo y fijadores de esquina o cinta textil específica.",
+        "En dormitorios y pasillos hacia el baño, coloca luces LED enchufables con sensor de movimiento a ras de rodapié. Durante la noche una persona mayor distingue mal el límite de una alfombra oscura sobre un suelo similar; la luz rasante dibuja inmediatamente cualquier relieve."
+      ],
+      "callout": {
+        "label": "Cuándo retirar definitivamente una alfombra",
+        "text": "Si una pieza tiene ondulaciones permanentes por humedad o lavado, bordes descosidos o resulta inestable incluso con base de caucho, prioriza retirarla por completo frente a intentar parchearla con cintas adhesivas."
+      }
+    },
+    {
+      "id": "zapatillas-y-andadores",
+      "heading": "Revisión complementaria: calzado, umbrales y mantenimiento semestral",
+      "level": 2,
+      "paragraphs": [
+        "Ninguna base antideslizante funciona al cien por cien si la persona camina con calcetines lisos sin puntos de goma o pantuflas abiertas de talón. Combinar alfombras firmes de perfil bajo con calzado cerrado de suela estriada multiplica la estabilidad en cada giro dentro del hogar.",
+        "Conviene además revisar cada seis meses que el polvo fino no haya creado una película resbaladiza bajo la cara de caucho ni levantado ninguna punta tras las pasadas semanales del aspirador o la fregona. En los umbrales de puertas con cambio de pavimento, evita colocar felpudos textiles altos justo delante del escalón interior.",
+        "Si acabas de recibir una alfombra nueva, no la extiendas definitivamente hasta eliminar cualquier memoria de enrollado dejando pesos planos repartidos durante 48 horas en las esquinas; las puntas recién sacadas del tubo plástico son la causa más común de tropiezos durante la primera semana."
+      ],
+      "bullets": [
+        "Prioriza colores sólidos o patrones calmados: los contrastes ópticos extremos confunden la percepción de profundidad.",
+        "Sustituye cualquier base de malla antigua que se haya resecado o suelte residuos polvorientos.",
+        "Asegura acceso despejado de al menos 90 cm (3 pies) para giro cómodo con andador o silla."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor quitar todas las alfombras en casa de una persona mayor?",
+      "answer": "En pasillos estrechos, cocina y baño conviene evitar tapetes sueltos por completo. En salón o dormitorio principal, una alfombra grande de pelo corto (5–8 mm) firmemente sujeta bajo muebles y con base de caucho puede ser segura y además amortigua frío y ruido."
+    },
+    {
+      "question": "¿Sirve la cinta de doble cara normal de bricolaje para fijar alfombras?",
+      "answer": "No es la mejor opción sobre parquet: pierde adherencia con el polvo en pocos meses y puede dañar el barniz al despegarla. Funcionan mucho mejor las bases de caucho completo de 3,3 mm combinadas con almohadillas de esquina diseñadas para suelos interiores."
+    },
+    {
+      "question": "¿Qué altura total se considera cómoda para un andador?",
+      "answer": "Por debajo de 6 a 8 mm de espesor total incluyendo la base (idealmente tejido plano sin flecos). Por encima de 12 mm las ruedas delanteras o las conteras de goma tienden a frenarse o engancharse."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-mallas-antideslizantes-bajo-alfombra",
+    "mejores-cintas-tensores-esquinas-fijar-alfombras",
+    "gorilla-grip-felt-rubber-rug-pad-analisis"
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "id": 28,
+  "slug": "paco-home-boucle-efecto-sisal-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "alfombras-salon-modernas",
+  "title": "Paco Home Bouclé Efecto Sisal: prueba en salón y comedor",
+  "metaDescription": "Análisis de la Paco Home Bouclé Efecto Sisal: polipropileno plano, lavado con agua y jabón, uso en comedor o terraza cubierta y duelo frente a sisal.",
+  "primaryKeyword": "Paco Home bouclé sisal",
+  "secondaryKeywords": [
+    "Paco Home bouclé opiniones",
+    "Paco Home Bouclé Sisal amazon",
+    "alfombras salon modernas comparativa",
+    "medidas Paco Home bouclé"
+  ],
+  "searchIntentSummary": "Análisis individual profundo de modelo concreto de Amazon con ficha técnica, pros/contras y alternativas.",
+  "amazonBrandsModels": [
+    "Paco Home Bouclé Sisal",
+    "Benuta Greta",
+    "nuLOOM Rigo"
+  ],
+  "rugSpecBadge": {
+    "dimensionsRange": "80×150 a 240×340 cm (2'7\"×5' a 8'×11')",
+    "material": "100% polipropileno tejido plano OEKO-TEX",
+    "pileHeightMm": "5 – 6 mm sin pelo",
+    "careOrBacking": "Apta interior/exterior · Limpieza húmeda"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1274,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Paco Home Bouclé Efecto Sisal ofrece la estética cálida y atemporal de las fibras vegetales eliminando todos sus puntos débiles prácticos. Tejida en plano con polipropileno certificado OEKO-TEX de 5 a 6 mm, soporta sillas de comedor, derrames de comida, perros, robots aspiradores e incluso terrazas semicubiertas sin pudrirse ni soltar polvo vegetal. Frente al sisal natural de Benuta Greta o el yute nuLOOM Rigo sacrifica pureza ecológica, pero gana de calle en resistencia y facilidad real de limpieza.",
+  "comparisonTable": {
+    "caption": "Paco Home Bouclé Efecto Sisal frente a Benuta Greta Sisal y nuLOOM Rigo.",
+    "headers": [
+      "Modelo",
+      "Fibra real",
+      "Tolerancia agua",
+      "Espesor",
+      "Ideal para",
+      "Rango"
+    ],
+    "rows": [
+      [
+        "Paco Home Bouclé Sisal",
+        "100% polipropileno plano",
+        "Alta (lavable agua)",
+        "5 – 6 mm",
+        "Comedor, cocina y porche",
+        "45 – 129 €/$"
+      ],
+      [
+        "Benuta Greta Sisal",
+        "100% sisal natural + ribete",
+        "Baja (sensible humedad)",
+        "6 – 7 mm",
+        "Comedor seco elegante",
+        "119 – 269 €/$"
+      ],
+      [
+        "nuLOOM Rigo",
+        "100% yute trenzado",
+        "Muy baja (se mancha)",
+        "9 mm (0.35\")",
+        "Salón boho y dormitorio",
+        "89 – 249 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Paco Home Bouclé Efecto Sisal",
+      "badge": "Modelo analizado",
+      "bestFor": "Comedores familiares, cocinas amplias, pasillos de alto paso y terrazas cubiertas con niños o perros.",
+      "dimensionsSpec": "80×150, 120×170, 160×230, 200×290 y 240×340 cm",
+      "materialSpec": "100% polipropileno tejido plano sin pelo",
+      "pileSpec": "5 – 6 mm perfil extraplano",
+      "careSpec": "Aspirado, cepillo húmedo o manguera suave",
+      "priceRange": "45 – 129 €/$",
+      "keySpecs": [
+        "OEKO-TEX Standard 100",
+        "Sin desprendimiento",
+        "Resiste sillas",
+        "Interior / Exterior"
+      ],
+      "pros": [
+        "Imita con éxito la textura orgánica de espiga sin soltar polvo marrón",
+        "Soporta vino, café y huellas de barro gracias a su fibra hidrofóbica",
+        "Precio muy competitivo en medidas grandes de comedor como 200×290 cm"
+      ],
+      "cons": [
+        "Tacto algo firme para sentarse horas en el suelo descalzo",
+        "Los bucles sintéticos densos requieren cuidado si un gato insiste en arañarlos"
+      ],
+      "analysis": "Para cualquiera que haya sufrido una mancha de aceite o agua sobre una alfombra de yute natural, la Paco Home Bouclé Efecto Sisal es un alivio inmediato. Su trama trenzada en tonos arena, gris topo o natural aporta la calidez minimalista mediterránea que buscan tantos salones modernos, con una resistencia mecánica excelente para arrastrar sillas cada día.",
+      "queryES": "Paco Home alfombra boucle efecto sisal",
+      "queryUS": "Paco Home flatweave sisal look rug"
+    },
+    {
+      "name": "Benuta Greta Sisal",
+      "badge": "Rival en fibra natural",
+      "bestFor": "Amantes estrictos de materiales orgánicos en comedores secos sin mascotas problemáticas.",
+      "dimensionsSpec": "140×200, 160×230 y 200×300 cm",
+      "materialSpec": "100% sisal con ribete de algodón",
+      "pileSpec": "6 – 7 mm",
+      "careSpec": "Solo aspirado seco",
+      "priceRange": "119 – 269 €/$",
+      "keySpecs": [
+        "Cenefa textil",
+        "Reverso antideslizante",
+        "Fibra natural"
+      ],
+      "pros": [
+        "Autenticidad natural y elegancia arquitectónica gracias al borde perimetral",
+        "Muy estable sobre suelos secos de madera"
+      ],
+      "cons": [
+        "Cuesta el doble y no tolera agua ni limpieza exterior"
+      ],
+      "analysis": "Benuta Greta supera a Paco Home en nobleza de fibra y diseño del ribete perimetral, pero exige mucha mayor disciplina ante bebidas derramadas y humedad ambiental.",
+      "queryES": "Benuta Greta sisal alfombra",
+      "queryUS": "Benuta Greta sisal rug"
+    },
+    {
+      "name": "nuLOOM Rigo",
+      "badge": "Alternativa yute grueso boho",
+      "bestFor": "Salones de descanso y dormitorios secos que buscan volumen trenzado más mullido.",
+      "dimensionsSpec": "120×180 a 240×300 cm (4'×6' a 8'×10')",
+      "materialSpec": "100% yute trenzado mano",
+      "pileSpec": "9 mm (0.35\")",
+      "careSpec": "Reversible · Aspirado sin rodillo",
+      "priceRange": "89 – 249 €/$",
+      "keySpecs": [
+        "Reversible",
+        "Hecha a mano",
+        "Tono dorado miel"
+      ],
+      "pros": [
+        "Pisada más cálida y estética artesanal mucho más gruesa",
+        "Totalmente natural y libre de plásticos"
+      ],
+      "cons": [
+        "Incompatible con comedores intensivos, cocinas o balcones"
+      ],
+      "analysis": "Si tu objetivo es el confort visual y descalzo junto a un sofá de lino blanco en lugar de la resistencia extrema bajo sillas, la nuLOOM Rigo ofrece un carácter orgánico inigualable.",
+      "queryES": "nuLOOM Rigo yute trenzado",
+      "queryUS": "nuLOOM Rigo braided jute rug"
+    }
+  ],
+  "sections": [
+    {
+      "id": "look-natural-vs-fibra-sintetica",
+      "heading": "Cuánto se parece en persona al sisal auténtico",
+      "level": 2,
+      "paragraphs": [
+        "Vista a distancia normal de pie o junto a una mesa de roble, la combinación de hilos jaspeados en beige, arena y marfil de la Paco Home Bouclé engaña con gran naturalidad. Solo al agacharte y tocarla notas la ausencia de los pelillos ásperos irregulares característicos del sisal vegetal.",
+        "Precisamente esa uniformidad le permite mantener bordes impecables sin cabos sueltos durante años, además de evitar el olor vegetal inicial y el polvillo beige que tantas veces aparece bajo el yute auténtico."
+      ],
+      "bullets": [
+        "Perfil de 5–6 mm: no frena ninguna puerta y deja rodar sillas de comedor sin escalón.",
+        "Gran paleta cromática: beige natural, arena, gris perla, topo y negro antracita.",
+        "Apta para suelos radiantes y viviendas costeras con humedad ambiental alta."
+      ]
+    },
+    {
+      "id": "rendimiento-comedor-y-cocina",
+      "heading": "Prueba en comedor, cocina y terraza cubierta",
+      "level": 2,
+      "paragraphs": [
+        "En comedores con niños pequeños, una alfombra de fibra natural dura limpia unas semanas; en cambio, la Paco Home Bouclé soporta aceite, tomate, vino o yogur porque el polipropileno no absorbe el pigmento con facilidad. Basta pasar un paño húmedo con jabón neutro o sacarla al patio una vez al año para aclararla con manguera a presión suave.",
+        "Los robots aspiradores navegan por encima con absoluta fluidez gracias a su superficie tensa sin flecos ni pelo largo. Solo en modelos muy ligeros o pasillos de 80×150 cm conviene añadir una red antideslizante inferior."
+      ],
+      "callout": {
+        "label": "Medida clave para comedor",
+        "text": "Suma siempre 60 cm por cada lado respecto al tablero de la mesa para que las patas traseras de las sillas permanezcan encima de la alfombra cuando alguien se levanta."
+      }
+    },
+    {
+      "id": "mantenimiento-y-gatos",
+      "heading": "Limpieza rutinaria y cómo responde frente a mascotas",
+      "level": 2,
+      "paragraphs": [
+        "Al no retener pelos muertos ni ácaros, funciona de maravilla con perros de muda abundante y barro de paseo. Para mantener la textura firme de espiga, basta pasar una vez por semana la boquilla lisa del aspirador en dos direcciones cruzadas para soltar arena o migas finas acumuladas entre los nudos.",
+        "La única salvedad real afecta a hogares con gatos muy inclinados a rascar: aunque el bouclé sintético es más duro que el yute blando, sigue presentando relieve tejido en pequeños arcos que podrían enganchar una garra muy afilada si el felino la toma como rascador. Si asoma algún hilo suelto, córtalo a ras con tijera fina en vez de tirar de él."
+      ]
+    },
+    {
+      "id": "donde-colocarla-y-donde-no",
+      "heading": "Dónde brilla más esta alfombra y en qué cuarto preferiría pelo suave",
+      "level": 2,
+      "paragraphs": [
+        "Resulta insuperable en comedores, recibidores, pasillos largos, cocinas abiertas, oficinas domésticas con sillas y terrazas bajo pérgola. Su perfil de 5 a 6 mm permite abrir sin roces puertas blindadas de entrada o balcón y evita que el borde se levante cuando alguien arrastra una silla hacia atrás tras cenar.",
+        "Por el contrario, si buscas una pieza cálida donde sentarte directamente descalzo en el dormitorio principal o frente al televisor en noches de invierno, quizá prefieras algo más mullido como la Escandinava 3D, una alfombra de algodón lavado o incluso superponer una pieza de lana pequeña encima en formato layering."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto sobre Paco Home Bouclé Efecto Sisal",
+    "paragraphs": [
+      "Si adoras la estética mediterránea y minimalista de las alfombras de fibras vegetales pero tu vida real incluye comidas familiares, café, barro o zonas costeras húmedas, la Paco Home Bouclé Efecto Sisal es una compra enormemente sensata. Ofrece la mitad del precio del sisal natural con el doble de resistencia práctica y cero polvo seco.",
+      "Elige 200×290 cm o 240×340 cm para mesas de seis a ocho comensales, o combina el formato pasillero de 80×150 cm en entradas y frente a la encimera de la cocina. Recuerda sumar una base fina antideslizante si queda libre sobre gres pulido o tarima."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede dejar la Paco Home Bouclé bajo la lluvia en una terraza?",
+      "answer": "Tolera salpicaduras y humedad ocasional mucho mejor que el sisal natural, aunque en terrazas totalmente descubiertas conviene elegir una esterilla hueca tipo Outsunny o levantarla para que seque bien por debajo tras tormentas fuertes."
+    },
+    {
+      "question": "¿Resbala sobre suelos de gres o madera laminada?",
+      "answer": "Al carecer de base de goma gruesa, en formatos pequeños o sin muebles pesados encima sí conviene añadir una malla antideslizante recortable o cuatro tensores de esquina."
+    },
+    {
+      "question": "¿Se marcan las patas de la mesa de comedor en el tejido?",
+      "answer": "La trama plana sintética aguanta muy bien la compresión puntual de patas de madera o metal; añadir fieltros protectores bajo las sillas agiliza todavía más el deslizamiento."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-salon-modernas-calidad-precio",
+    "mejores-alfombras-yute-fibras-naturales-salon",
+    "nuloom-rigo-alfombra-yute-trenzado-analisis"
+  ]
+}

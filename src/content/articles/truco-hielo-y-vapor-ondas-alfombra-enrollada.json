@@ -1,0 +1,183 @@
+{
+  "id": 322,
+  "slug": "truco-hielo-y-vapor-ondas-alfombra-enrollada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bases-antideslizantes-fijacion",
+  "title": "Cómo quitar marcas de enrollado en una alfombra recién abierta",
+  "metaDescription": "Cómo quitar ondas, marcas de enrollado y huellas de muebles en una alfombra nueva usando enrollado inverso, hielo, vapor suave y peso plano.",
+  "primaryKeyword": "quitar ondas alfombra enrollada",
+  "secondaryKeywords": [
+    "quitar ondas alfombra guía práctica",
+    "quitar ondas alfombra trucos casa",
+    "bases antideslizantes fijacion consejos",
+    "cuidados quitar ondas alfombra"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "12 – 72 horas de asentamiento",
+    "material": "Polipropileno, algodón, lana y yute",
+    "careOrBacking": "Enrollado inverso + vapor suave / hielo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "5 min de lectura",
+  "wordCount": 974,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para quitar ondas y marcas de enrollado en una alfombra nueva, enróllala en sentido inverso durante unas horas y apoya libros planos en los extremos. Si quedan arrugas rebeldes, aplica vapor indirecto suave sobre la fibra (nunca directo en bases de goma) o coloca cubitos de hielo sobre huellas de patas pesadas para levantar el pelo aplastado.",
+  "products": [
+    {
+      "name": "NeverCurl V-Shape tensores de esquinas",
+      "badge": "Solución permanente",
+      "bestFor": "Mantener planas de inmediato las puntas levantadas de alfombras nuevas sobre parquet o terraza.",
+      "materialSpec": "Escuadra rígida en V + goma inferior protectora",
+      "careSpec": "Se adhiere solo al reverso de la alfombra",
+      "priceRange": "18 – 35 €/$ (pack 4–8)",
+      "keySpecs": [
+        "No pega ni mancha la madera",
+        "Apto interior y exterior"
+      ],
+      "pros": [
+        "Resuelve esquinas curvadas al instante sin esperar días con peso"
+      ],
+      "cons": [
+        "No frena el deslizamiento lateral por sí solo"
+      ],
+      "analysis": "Cuando el enrollado inverso no basta en piezas rígidas de polipropileno, una escuadra NeverCurl en cada punta elimina para siempre el riesgo de tropiezos.",
+      "queryES": "NeverCurl tensores esquinas alfombra",
+      "queryUS": "NeverCurl V shape rug corner grippers"
+    },
+    {
+      "name": "Plancha de vapor vertical de mano",
+      "badge": "Útil en pliegues de caja",
+      "bestFor": "Relajar arrugas de transporte en alfombras lavables dobladas de poliéster o algodón.",
+      "materialSpec": "Vapor vertical continuo suave",
+      "careSpec": "Aplicar a 5–10 cm de distancia sin apoyar placa",
+      "priceRange": "29 – 59 €/$",
+      "keySpecs": [
+        "Calentamiento rápido en menos de un minuto",
+        "Segura con telas sintéticas a distancia prudente"
+      ],
+      "pros": [
+        "Acelera el asentamiento de alfombras que llegan dobladas en caja"
+      ],
+      "cons": [
+        "No debe tocar directamente respaldos de goma TPR o vinilo"
+      ],
+      "analysis": "Un toque ligero de vapor indirecto devuelve elasticidad a las fibras comprimidas tras semanas de almacenaje.",
+      "queryES": "plancha vapor vertical portatil mano ropa tejidos",
+      "queryUS": "handheld garment steamer vertical wrinkles"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-forman-ondas-y-arrugas",
+      "heading": "Enrollado en tubo vs doblado en caja: por qué cada onda pide un método distinto",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las alfombras llegan con memoria mecánica tras pasar semanas en almacenes y camiones. Si vienen enrolladas en tubo, el extremo más apretado del núcleo interior se curva hacia arriba creando el clásico efecto ola que tarda días en bajar. Si en cambio llegan dobladas en caja de cartón —algo habitual en alfombras lavables ultrafinas—, aparecen líneas rectas en cuadrícula que necesitan humedad y tensión ligera para desaparecer.",
+        "También influye la temperatura del transporte: en pleno invierno una alfombra de polipropileno o PVC llega mucho más rígida y quebradiza. Conviene dejarla atemperar dentro del salón durante medio día antes de forzar cualquier doblez inverso o aplicar peso en los extremos."
+      ],
+      "bullets": [
+        "Enrollado inverso: mejor primer paso gratuito para puntas y tubos apretados.",
+        "Peso distribuido (libros o sillas): útil para consolidar la planitud durante 24–48 horas.",
+        "Hielo: específico para levantar marcas puntuales de patas de sofá o mesa, no para ondas largas."
+      ]
+    },
+    {
+      "id": "tabla-metodo-por-material",
+      "heading": "Qué truco es seguro (y cuál debes evitar) según el material de tu alfombra",
+      "level": 2,
+      "paragraphs": [
+        "Aplicar calor o humedad equivocada puede derretir respaldos de TPR o deformar fibras de viscosa. Revisa esta tabla antes de empezar."
+      ],
+      "table": {
+        "headers": [
+          "Material / tipo",
+          "Enrollado inverso + peso",
+          "Truco del hielo",
+          "Vapor suave indirecto",
+          "Advertencia clave"
+        ],
+        "rows": [
+          [
+            "Polipropileno / yute trasero",
+            "Sí (muy eficaz)",
+            "Sí en huellas de patas",
+            "Sí a 10 cm",
+            "No pegar la plancha al hilo"
+          ],
+          [
+            "Algodón lavable sin látex",
+            "Sí",
+            "Sí",
+            "Sí (rápido)",
+            "Secar bien antes de pisar"
+          ],
+          [
+            "Lavable con base TPR",
+            "Sí",
+            "Solo lado superior",
+            "Moderado, nunca al dorso",
+            "Calor alto cuartea el TPR"
+          ],
+          [
+            "Lana natural / viscosa",
+            "Sí (paciencia)",
+            "Con cuidado en lana; evitar viscosa",
+            "Evitar vapor directo",
+            "La viscosa se marca con agua"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-aplicar-hielo-y-vapor-paso-a-paso",
+      "heading": "Cómo usar correctamente el truco del hielo y el vapor indirecto",
+      "level": 2,
+      "paragraphs": [
+        "El truco del hielo es célebre por una razón real: al derretirse despacio durante una o dos horas, el agua fría rehidrata la base del mechón aplastado por la pata de un mueble sin empapar todo el salón. Una vez fundido el cubito, absorbe la humedad sobrante con papel de cocina y peina hacia arriba las fibras usando los dedos, una cuchara o la boquilla del aspirador.",
+        "Para ondas largas de enrollado o dobleces de caja, funciona mejor el vapor indirecto: pasa el vaporizador a unos 10 cm de la cara tejida mientras alisas el borde con la mano contraria, y apoya encima una tabla plana o varios libros gruesos hasta que enfríe por completo."
+      ],
+      "callout": {
+        "label": "Protege la tarima durante el truco del hielo",
+        "text": "Comprueba que la humedad del cubito no atraviese la alfombra hasta el parquet; un cubito pequeño por marca basta para el pelo superficial sin mojar la madera."
+      }
+    },
+    {
+      "id": "cuando-recurrir-a-fijacion-fisica",
+      "heading": "Si pasadas 72 horas sigue ondulada: soluciones definitivas",
+      "level": 2,
+      "paragraphs": [
+        "Las alfombras muy rígidas de exterior o de polipropileno económico pueden conservar una ligera curva tras dos días de enrollado inverso. En esos casos, en vez de seguir aplicando calor arriesgado, coloca tensores rígidos NeverCurl en las cuatro esquinas o una malla antideslizante de fieltro y goma debajo: al repartir fricción continua bajo toda la superficie, las ondas terminan cediendo sin peligro de tropiezos.",
+        "Cuando guardes una alfombra al cambiar de estación, recuerda enrollarla siempre sobre su eje más ancho con el pelo hacia dentro y envuelta en tela transpirable o bolsa perforada —nunca doblada en cuadro ni comprimida bajo cajas pesadas— para volver a estrenarla lisa al invierno siguiente. En piezas sintéticas recién llegadas durante días soleados, extenderla una tarde en una terraza a la sombra o una sala caldeada acelera mucho la relajación natural del respaldo sin exponer los tintes a radiación directa agresiva ni humedad excesiva."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El truco del hielo funciona también en alfombras sintéticas de poliéster o polipropileno?",
+      "answer": "Ayuda especialmente en huellas de patas sobre pelo medio y shaggy, porque reblandece momentáneamente la tensión del nudo para poder peinarlo de nuevo hacia arriba. En ondas largas de enrollado resulta más efectivo el enrollado inverso con peso."
+    },
+    {
+      "question": "¿Puedo planchar directamente una alfombra arrugada?",
+      "answer": "Nunca pongas la suela de una plancha caliente directamente sobre fibras sintéticas o respaldos de goma. Si recurres a plancha doméstica, interpón siempre un paño de algodón húmedo y usa temperatura baja."
+    },
+    {
+      "question": "¿Cuánto tarda en quedar plana una alfombra recién desenrollada por sí sola?",
+      "answer": "Entre 48 horas y una semana dependiendo de la temperatura ambiente y del grosor. Con enrollado inverso durante 24 horas aceleras ese proceso drásticamente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-mallas-antideslizantes-bajo-alfombra",
+    "mejores-cintas-tensores-esquinas-fijar-alfombras",
+    "gorilla-grip-felt-rubber-rug-pad-analisis"
+  ]
+}

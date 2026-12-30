@@ -1,0 +1,184 @@
+{
+  "id": 243,
+  "slug": "alfombras-de-lana-de-crevillente-y-hechas-a-mano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-dormitorio-pelo-largo",
+  "title": "Qué hace especial a la lana de Crevillente y las piezas anudadas",
+  "metaDescription": "Descubre qué hace especial a las alfombras de lana de Crevillente frente a las anudadas a mano: densidad, aislante térmico, durabilidad y cuidados reales.",
+  "primaryKeyword": "alfombras lana Crevillente España",
+  "secondaryKeywords": [
+    "alfombras lana Crevillente guía práctica",
+    "alfombras lana Crevillente trucos casa",
+    "alfombras dormitorio pelo largo consejos",
+    "cuidados alfombras lana Crevillente"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "140×200 a 240×340 cm (4'7\"×6'7\" a 7'10\"×11'2\")",
+    "material": "100% lana virgen (telar de precisión o nudo manual)",
+    "careOrBacking": "Repelente natural (lanolina) · Aspirado sin rodillo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1019,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las alfombras de lana de Crevillente destacan por combinar siglos de tradición textil alicantina con hilado de lana virgen de alta densidad, tintes estables y controles europeos estrictos, ofreciendo excelente aislamiento térmico y recuperación a la pisada. Frente a las piezas orientales anudadas a mano, resultan más accesibles, regulares y fáciles de adaptar a salones modernos.",
+  "products": [
+    {
+      "name": "Benuta Pure Rocco (100% Lana Natural)",
+      "badge": "Estética europea moderna",
+      "bestFor": "Dormitorios y salones luminosos que desean pureza de lana natural con dibujo sobrio actual.",
+      "materialSpec": "100% lana virgen tejida de alta densidad",
+      "careSpec": "Aspirado suave sin barra batidora · limpieza puntual seca",
+      "priceRange": "179 – 449 €/$",
+      "keySpecs": [
+        "Termorreguladora natural",
+        "Resistencia natural a manchas"
+      ],
+      "pros": [
+        "Brinda calidez de lana auténtica a un coste razonable en Amazon"
+      ],
+      "cons": [
+        "Suelta pelusa natural durante los primeros meses"
+      ],
+      "analysis": "Un gran punto de entrada para comprobar en casa el tacto elástico y el silencio acústico de la lana real antes de invertir en una pieza de taller.",
+      "queryES": "Benuta Pure alfombra lana natural salon",
+      "queryUS": "Benuta Pure 100 wool area rug"
+    },
+    {
+      "name": "RugPadUSA Basics (Fieltro 6,3 mm)",
+      "badge": "Protección ideal para lana",
+      "bestFor": "Colocar bajo cualquier alfombra de lana artesanal o de Crevillente para doblar su vida útil.",
+      "materialSpec": "100% fieltro reciclado punzonado sin adhesivos ni goma",
+      "careSpec": "Transpirable · protege nudos y tarima",
+      "priceRange": "35 – 149 €/$",
+      "keySpecs": [
+        "Absorbe impactos de pisada",
+        "Inerte en maderas nobles"
+      ],
+      "pros": [
+        "Evita el aplastamiento prematuro del talón y la fricción con el parquet"
+      ],
+      "cons": [
+        "Requiere peso de muebles si buscas freno total en zonas sueltas"
+      ],
+      "analysis": "Los talleres de alfombras finas coinciden en que un buen fieltro debajo reduce enormemente la fatiga estructural del dorso en lana.",
+      "queryES": "base fieltro bajo alfombra lana natural",
+      "queryUS": "RugPadUSA Basics felt rug pad wool rug"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tradicion-crevillente-y-calidad-textil",
+      "heading": "Por qué Crevillente sigue siendo sinónimo de alfombra de lana en España",
+      "level": 2,
+      "paragraphs": [
+        "La localidad alicantina de Crevillente concentra desde hace siglos uno de los polos alfombreros más importantes de Europa. Su reputación no se apoya solo en la historia gremial, sino en una combinación muy difícil de replicar en importaciones anónimas: selección cuidadosa de lana virgen peinada, telares Wilton y Axminster de altísima densidad de puntadas y acabados precisos en los remates.",
+        "Mientras una alfombra sintética económica pierde elasticidad en dos o tres años y deja marcado el camino frente al sofá, la fibra de lana rizada posee memoria mecánica natural. Al retirar una mesa pesada o pisar repetidamente el mismo lugar, los rizos microscópicos vuelven a levantarse ayudados únicamente por la humedad natural del ambiente."
+      ],
+      "bullets": [
+        "La lanolina natural envuelve cada fibra repeliendo líquidos durante unos segundos clave para secarlos.",
+        "Actúa como regulador térmico: abriga en invierno y no da sensación pegajosa en verano.",
+        "Su comportamiento frente al fuego es naturalmente retardante frente a sintéticos derivados del petróleo."
+      ]
+    },
+    {
+      "id": "comparativa-crevillente-vs-anudada-vs-sintetica",
+      "heading": "Crevillente tejida frente a anudada a mano y polipropileno comercial",
+      "level": 2,
+      "paragraphs": [
+        "Conviene distinguir el origen y método de fabricación para entender qué pagas realmente al comparar presupuestos."
+      ],
+      "table": {
+        "headers": [
+          "Criterio",
+          "Lana Crevillente (telar denso)",
+          "Anudada a mano (Persa/India)",
+          "Sintética (polipropileno)"
+        ],
+        "rows": [
+          [
+            "Precisión geométrica",
+            "Muy alta (simetría exacta)",
+            "Orgánica (ligeras variaciones)",
+            "Alta"
+          ],
+          [
+            "Durabilidad estimada",
+            "15 – 25+ años",
+            "30 – 60+ años (heredable)",
+            "4 – 8 años"
+          ],
+          [
+            "Precio orientativo 170×240 cm",
+            "290 – 650 €/$",
+            "900 – 3.000+ €/$",
+            "60 – 160 €/$"
+          ],
+          [
+            "Pelusa inicial",
+            "Media (baja en 3–6 meses)",
+            "Baja-media según lana",
+            "Casi nula"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mantenimiento-y-mito-de-la-pelusa",
+      "heading": "Por qué no debe asustarte la pelusa inicial en una buena alfombra de lana",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los malentendidos más habituales es pensar que una alfombra de lana suelta fibras porque está mal hecha. En realidad, al igualar el pelo en fábrica quedan microfibras libres cortadas que afloran durante los primeros meses de pisado. No afecta en absoluto a la densidad estructural real y se atenúa por sí sola con aspirados suaves.",
+        "Para cuidarla durante décadas, evita siempre la barra batidora motorizada, limpia cualquier derrame líquido de inmediato presionando en vertical con papel absorbente (sin frotar en círculos) y gira la pieza cada seis meses para igualar la incidencia del sol."
+      ],
+      "callout": {
+        "label": "Regla frente a las polillas en lana natural",
+        "text": "Las larvas de polilla buscan rincones oscuros, polvorientos y quietos bajo sofás o camas. Aspirar periódicamente también debajo de los muebles y ventilar el salón son las defensas más eficaces sin necesidad de químicos fuertes."
+      }
+    },
+    {
+      "id": "cuando-invertir-en-lana-artesanal",
+      "heading": "Cuándo compensa invertir en lana de calidad y cómo leer la ficha técnica",
+      "level": 2,
+      "paragraphs": [
+        "Si convives con cachorros sin educar o niños pequeños que pintan sobre el suelo cada tarde, espera un par de años apoyándote en una lavable sintética. Cuando buscas una pieza definitiva para el salón o dormitorio principal que mejore la acústica, resista las décadas y envejezca con dignidad, la lana de Crevillente o anudada a mano sigue siendo insuperable.",
+        "Antes de decidirte por una pieza de lana, comprueba tres datos en la etiqueta: porcentaje real de fibra (idealmente 100% lana virgen o mezcla 80/20 con algodón en la base, evitando mezclas altas con viscosa si buscas facilidad de limpieza), peso total por metro cuadrado (a partir de 2.200–2.800 g/m² ya se percibe densidad noble en pelo corto) y ausencia de respaldo grueso de látex rígido.",
+        "En dormitorios luminosos y salones con madera natural o sofás de lino, los tonos crudo, gris perla, topo y terracota apagado envejecen con una elegancia que ningún polipropileno económico logra imitar. Si además añades un fieltro fino debajo y respetas el aspirado sin rodillo batidor, tendrás una pieza preparada para acompañarte durante dos o tres mudanzas sin perder presencia ni confort."
+      ],
+      "bullets": [
+        "Pide siempre ver el reverso: la ausencia de cola gruesa confirma mayor transpirabilidad y vida útil.",
+        "Desconfía de etiquetas genéricas 'efecto lana' o 'wool-feel' cuando el precio parece demasiado bajo: suele ser acrílico o poliéster.",
+        "Limpia manchas de café o vino primero presionando con papel blanco seco y después con agua fría y jabón neutro para lana."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las alfombras de lana de Crevillente pueden meterse en la lavadora?",
+      "answer": "No. La lana natural se fieltra, encoge y endurece con el giro mecánico y el agua caliente. Se mantienen en seco con aspirado semanal y, cada varios años, mediante lavado profesional especializado en taller."
+    },
+    {
+      "question": "¿Son aptas para casas con personas alérgicas al polvo?",
+      "answer": "Aunque mucha gente asume lo contrario, las fibras de lana retienen el polvo fino en el suelo evitando que flote en el aire hasta que se retira con la aspiradora. En cambio, las alergias específicas a la lanolina sí exigen fibras sintéticas."
+    },
+    {
+      "question": "¿Se puede colocar una alfombra de lana sobre suelo radiante?",
+      "answer": "Sí en grosores moderados (10 a 14 mm) y sin añadir fieltro grueso debajo, manteniendo la temperatura superficial controlada. Transmitirá el calor un poco más despacio que el tejido plano, pero conserva gran estabilidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-pelo-largo-shaggy-dormitorio",
+    "mejores-alfombras-lana-natural-salon-dormitorio",
+    "safavieh-hudson-shag-sgh281-analisis"
+  ]
+}

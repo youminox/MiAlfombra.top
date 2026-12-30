@@ -1,0 +1,188 @@
+{
+  "id": 290,
+  "slug": "alfombra-algodon-infantil-seca-mas-rapido-consejos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-infantiles-juego",
+  "title": "Consejos para lavar y secar sin moho alfombras de algodón infantiles",
+  "metaDescription": "Consejos para lavar y secar rápido sin moho una alfombra infantil de algodón: centrifugado correcto, postura en tendedero y ventilación eficaz.",
+  "primaryKeyword": "secar alfombra algodón infantil",
+  "secondaryKeywords": [
+    "secar alfombra algodón guía práctica",
+    "secar alfombra algodón trucos casa",
+    "alfombras infantiles juego consejos",
+    "cuidados secar alfombra algodón"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Ø120 – 170×240 cm (algodón infantil)",
+    "material": "100% algodón lavable · sin látex",
+    "careOrBacking": "Centrifugado 600 rpm · Secado horizontal"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "readTime": "5 min de lectura",
+  "wordCount": 988,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para secar rápido y sin moho una alfombra infantil de algodón tras lavarla, usa centrifugado suave de 400 a 600 rpm (y repite un segundo centrifugado corto si sale muy pesada), sácala enseguida del tambor, extiéndela abierta sobre dos alas paralelas de tendedero en zona ventilada a la sombra y apoya el secado con un ventilador oscilante o deshumidificador en invierno.",
+  "products": [
+    {
+      "name": "Leifheit Pegasus Tendedero con Alas Anchas",
+      "badge": "Secado sin deformación",
+      "bestFor": "Extender alfombras de algodón de 120×170 o 140×200 cm en horizontal evitando arrugas y marcas de pinzas.",
+      "materialSpec": "Varillas estables con recubrimiento inoxidable",
+      "careSpec": "Extender a caballo repartiendo el peso por igual",
+      "priceRange": "39 – 59 €/$",
+      "keySpecs": [
+        "Alas abatibles anchas de gran soporte",
+        "Permite circulación de aire inferior"
+      ],
+      "pros": [
+        "Sostiene el peso húmedo del algodón sin curvar varillas ni marcar el borde"
+      ],
+      "cons": [
+        "En piezas de 170×240 cm puede requerir dos tendederos o soporte extra"
+      ],
+      "analysis": "Un tendedero amplio permite que el aire entre simultáneamente por la cara superior y el reverso de la trama, acortando el secado casi a la mitad respecto a apoyarla plana sobre una toalla.",
+      "queryES": "Leifheit Pegasus tendedero plegable resistente",
+      "queryUS": "heavy duty folding drying rack wings"
+    },
+    {
+      "name": "Pro Breeze / Orbegozo Deshumidificador Doméstico",
+      "badge": "Aliado contra el moho",
+      "bestFor": "Casas húmedas o lavados de invierno donde la ropa y las alfombras gruesas tardan días en perder el olor a humedad.",
+      "materialSpec": "Extracción 12–20 L/día con modo secado de ropa",
+      "priceRange": "115 – 179 €/$",
+      "keySpecs": [
+        "Secado seguro sin encoger fibras con calor directo",
+        "Evita olores agrios en días lluviosos"
+      ],
+      "pros": [
+        "Deja el algodón listo en 8–12 horas incluso sin sol"
+      ],
+      "cons": [
+        "Supone inversión extra si no lo usas también para colada diaria"
+      ],
+      "analysis": "Frente a la tentación de encender la secadora a alta temperatura y encoger la pieza de Lorena Canals, combinar ventilador y deshumidificador en un cuarto cerrado seca con suavidad impecable.",
+      "queryES": "deshumidificador secado ropa invierno bajo consumo",
+      "queryUS": "home dehumidifier laundry drying mode"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-huele-a-moho-el-algodon-grueso",
+      "heading": "Por qué una alfombra de algodón infantil coge olor agrio tan rápido",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del poliéster fino —que apenas retiene agua y se seca en tres horas—, una alfombra gruesa de algodón artesanal absorbe varias veces su peso en líquido dentro de la urdimbre interior. Cuando permanece húmeda durante más de 24 a 36 horas en una habitación fría sin corriente, las bacterias y esporas de moho se multiplican produciendo el clásico olor a toalla encerrada.",
+        "El problema suele empezar antes de tenderla: un centrifugado insuficiente en el tambor o dejarla olvidada dos horas dentro de la lavadora cerrada al acabar el programa."
+      ],
+      "bullets": [
+        "Programa el lavado cuando estés en casa para sacarla nada más sonar el pitido final.",
+        "Lava siempre con la mitad de detergente neutro y cero suavizante (los restos atrapan humedad).",
+        "Reparte la alfombra enrollada alrededor del contorno interior del tambor para evitar desequilibrio."
+      ]
+    },
+    {
+      "id": "tiempos-de-secado-por-metodo",
+      "heading": "Cómo acelerar el secado sin encoger ni deformar la pieza",
+      "level": 2,
+      "paragraphs": [
+        "Elegir bien la postura y el flujo de aire marca la diferencia entre esperar tres días con riesgo de moho o volver a extender la alfombra fresca al día siguiente."
+      ],
+      "table": {
+        "caption": "Comparativa de métodos de secado para alfombras de algodón de 140×200 cm.",
+        "headers": [
+          "Método de secado",
+          "Tiempo estimado",
+          "Riesgo de encogimiento",
+          "Recomendación"
+        ],
+        "rows": [
+          [
+            "Tendedero exterior sombra + brisa",
+            "8 – 16 horas",
+            "Nulo",
+            "Ideal en primavera y verano"
+          ],
+          [
+            "Tendedero interior + ventilador/deshum.",
+            "10 – 18 horas",
+            "Nulo",
+            "El mejor método de invierno"
+          ],
+          [
+            "Plana sobre toalla en el suelo",
+            "24 – 48 horas",
+            "Nulo (riesgo de olor)",
+            "Solo si se voltea cada 6 horas"
+          ],
+          [
+            "Secadora en ciclo caliente",
+            "1 – 2 horas",
+            "Alto (hasta 8–10%)",
+            "Evitar siempre"
+          ],
+          [
+            "Colgada vertical con pinzas",
+            "18 – 30 horas",
+            "Deforma las esquinas",
+            "No recomendada"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "truco-toallas-y-segundo-centrifugado",
+      "heading": "El truco de la toalla y el centrifugado extra en días de lluvia",
+      "level": 2,
+      "paragraphs": [
+        "Si al abrir la lavadora notas que los flecos o una esquina gotean, no la cuelgues directamente sobre el parquet. Realiza primero un ciclo adicional exclusivo de centrifugado suave (600 rpm, sin añadir agua) recolocando la alfombra bien repartida alrededor del tambor.",
+        "En piezas pequeñas o redondas Ø120–Ø140 cm también funciona el truco clásico de la prensa de toallas: extiéndela sobre una toalla de baño grande seca, enróllalas juntas como un brazo de gitano y presiona con los pies o rodillas durante un minuto. Las toallas absorben al instante hasta un 25% del agua atrapada en la superficie."
+      ],
+      "callout": {
+        "label": "Regla de la vuelta a mitad de camino",
+        "text": "Una vez pasadas unas seis horas de secado, dale la vuelta a la alfombra sobre el tendedero para que el reverso más denso reciba la corriente de aire directa. Asegúrate de que el núcleo interior esté totalmente seco antes de devolverla a un suelo de madera."
+      }
+    },
+    {
+      "id": "cuidados-para-que-dure-esponjosa",
+      "heading": "Qué hacer si ya huele a humedad antes de repetir el lavado",
+      "level": 2,
+      "paragraphs": [
+        "Si en un lavado previo se te pasó el punto y la alfombra secó con olor ligeramente agrio, no lo enmascares con ambientador textil. Aprovecha el siguiente lavado a 30 °C añadiendo medio vaso de vinagre blanco de limpieza exclusivamente en el compartimento del suavizante: neutraliza el olor bacteriano sin dañar los tintes naturales del algodón.",
+        "Para devolver volumen y suavidad a los hilos de pelo después del secado, agita la pieza enérgicamente por los bordes y realiza una pasada muy suave con la aspiradora sin cepillo rotativo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede secar una alfombra infantil de algodón sobre un radiador?",
+      "answer": "No es buena idea apoyarla directamente sobre un radiador caliente porque el calor concentrado endurece el algodón, deja franjas amarillas y puede provocar encogimiento desigual. Mejor déjala a un metro de distancia aprovechando el flujo de aire templado de la estancia."
+    },
+    {
+      "question": "¿El sol directo estropea las alfombras lavables de algodón?",
+      "answer": "Un poco de sol indirecto o suave de mañana ayuda muchísimo a desinfectar de forma natural. En cambio, el sol fuerte de mediodía en verano puede aclarar y resecar los tintes naturales de modelos color crema, rosa o gris."
+    },
+    {
+      "question": "¿Por qué no debo colgar la alfombra infantil con pinzas en un solo lado?",
+      "answer": "El peso del agua acumulada en un tejido grueso de algodón estira la trama en la línea de las pinzas, dejando ondas permanentes y esquinas alargadas que luego impiden que asiente plana en el suelo."
+    },
+    {
+      "question": "¿Cómo saber si la alfombra está realmente seca por dentro?",
+      "answer": "Presiona la palma de la mano contra el centro más grueso (el revés de la urdimbre) durante diez segundos. Si notas sensación fría o levemente húmeda, déjala unas horas más antes de apoyarla sobre parquet o laminado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-acolchadas-plegables-bebe-gateo",
+    "mejores-alfombras-infantiles-lavables-habitacion",
+    "lorena-canals-abc-redonda-analisis"
+  ]
+}

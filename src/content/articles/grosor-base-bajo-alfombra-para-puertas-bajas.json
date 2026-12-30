@@ -1,0 +1,186 @@
+{
+  "id": 324,
+  "slug": "grosor-base-bajo-alfombra-para-puertas-bajas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bases-antideslizantes-fijacion",
+  "title": "Qué grosor de base elegir (2 mm, 4 mm o 6 mm) según cada puerta",
+  "metaDescription": "Aprende qué grosor de base antideslizante elegir bajo tu alfombra (2 mm, 4 mm o 6 mm) midiendo el hueco real bajo puertas batientes con tabla práctica.",
+  "primaryKeyword": "grosor base bajo alfombra",
+  "secondaryKeywords": [
+    "grosor base bajo guía práctica",
+    "grosor base bajo trucos casa",
+    "bases antideslizantes fijacion consejos",
+    "cuidados grosor base bajo"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Bases de 1,1 mm a 6,3 mm (1/4\")",
+    "material": "Malla PVC, fieltro+caucho y gel",
+    "careOrBacking": "Dejar 2–3 mm de margen bajo la hoja"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "5 min de lectura",
+  "wordCount": 1038,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para elegir el grosor de base bajo tu alfombra sin rozar la puerta, mide la holgura real entre hoja y suelo y resta la altura del pelo más 2 a 3 mm de margen: en huecos ajustados usa mallas de 2 mm o esquineras de 1,1 mm; en pasillos estándar, 3 a 4 mm; y en salones sin puertas, 6 mm.",
+  "products": [
+    {
+      "name": "Gorilla Grip Felt + Rubber 1/8\" (3,3 mm)",
+      "badge": "Perfil bajo con acolchado",
+      "bestFor": "Recibidores y pasillos donde necesitas agarrar alfombras finas y sumar algo de suavidad sin bloquear la puerta.",
+      "materialSpec": "Fieltro denso + caucho natural",
+      "careSpec": "Recortable · limpieza puntual húmeda",
+      "priceRange": "24 – 95 €/$",
+      "keySpecs": [
+        "3,3 mm reales",
+        "Agarre firme en madera y gres"
+      ],
+      "pros": [
+        "Salva puertas interiores que atascarían la versión gruesa de 6,3 mm"
+      ],
+      "cons": [
+        "Menos esponjosa que la variante de 1/4\""
+      ],
+      "analysis": "Es el punto intermedio ideal cuando una malla de PVC te resulta demasiado seca pero no te caben 6 mm bajo la hoja.",
+      "queryES": "Gorilla Grip base fina fieltro caucho 3mm",
+      "queryUS": "Gorilla Grip 1/8 inch felt rubber rug pad"
+    },
+    {
+      "name": "Veken Extra Thick Gripper (2 – 3 mm)",
+      "badge": "Malla fina puertas bajas",
+      "bestFor": "Entradas y cocinas con holguras muy justas donde cada milímetro cuenta para evitar rozamientos.",
+      "materialSpec": "Malla abierta de PVC acolchado",
+      "careSpec": "Lavable a mano en agua fría",
+      "priceRange": "15 – 49 €/$",
+      "keySpecs": [
+        "Perfil compacto ventilado",
+        "Económica y fácil de cortar"
+      ],
+      "pros": [
+        "Agarre inmediato prácticamente sin elevar la altura de la alfombra"
+      ],
+      "cons": [
+        "Aislamiento acústico y térmico mucho menor que el fieltro"
+      ],
+      "analysis": "Cuando tu puerta apenas deja 9 o 10 mm libres, combinar una alfombra plana de 6 mm con esta rejilla evita tener que cepillar la madera.",
+      "queryES": "Veken malla antideslizante fina alfombra",
+      "queryUS": "Veken low profile non slip rug pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-medir-hueco-bajo-puerta",
+      "heading": "Cómo medir el hueco real en 10 segundos (sin olvidarte del desnivel)",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de puertas interiores no mantienen exactamente la misma altura en todo su arco de apertura. Un suelo de madera ligeramente inclinado o una baldosa mal enrasada pueden dejar 14 mm junto al marco y solo 9 mm al abrir la puerta por completo hacia dentro.",
+        "Antes de comprar cualquier base, apila monedas o trozos de cartón corrugado y desliza la puerta abriéndola hasta el final para localizar el punto más bajo del recorrido. La fórmula exacta es sencilla: holgura mínima medida menos grosor real de la alfombra menos 2 mm de seguridad. El resultado te indica el tope de base que puedes instalar."
+      ],
+      "bullets": [
+        "La altura declarada por los fabricantes suele referirse solo al pelo, sin sumar los 2–3 mm de la trama inferior.",
+        "Las alfombras recién desembaladas se comprimen 1 mm tras unos días de pisada, pero en pelo largo cuenta siempre la altura esponjosa.",
+        "Dejar 2 mm de margen impide que una pequeña arruga se enganche y arrastre toda la alfombra."
+      ]
+    },
+    {
+      "id": "tabla-grosor-base-puertas",
+      "heading": "Qué grosor elegir: 2 mm, 3–4 mm o 6 mm según la estancia",
+      "level": 2,
+      "paragraphs": [
+        "Cruza el hueco libre restante tras restar la altura de tu alfombra con la recomendación práctica de compra."
+      ],
+      "table": {
+        "headers": [
+          "Espacio restante bajo puerta",
+          "Grosor ideal de base",
+          "Material aconsejado",
+          "Estancia habitual"
+        ],
+        "rows": [
+          [
+            "Solo 1 – 2 mm libres",
+            "1,1 mm o sin base",
+            "Esquineras de gel ultrafinas",
+            "Puertas blindadas muy ajustadas"
+          ],
+          [
+            "3 – 5 mm libres",
+            "2 – 3 mm",
+            "Malla PVC abierta antideslizante",
+            "Recibidor, cocina, baño"
+          ],
+          [
+            "6 – 8 mm libres",
+            "3,3 – 4 mm (1/8\")",
+            "Fieltro fino + caucho natural",
+            "Pasillos y dormitorios"
+          ],
+          [
+            "Más de 9 mm / sin puerta",
+            "6 – 6,3 mm (1/4\")",
+            "Fieltro denso + caucho natural",
+            "Salón principal y comedor"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-si-compensa-6mm",
+      "heading": "Por qué los 6 mm son un lujo en el salón pero un problema en el pasillo",
+      "level": 2,
+      "paragraphs": [
+        "Una base de fieltro denso y caucho natural de 6,3 mm (1/4\") convierte por completo la sensación de caminar sobre una alfombra fina impresa o de algodón lavado: aísla el frío de la losa, absorbe el eco de departamentos con tarima flotante y protege el barniz frente a respaldos ásperos.",
+        "Sin embargo, esa misma virtud resulta incómoda junto a puertas de acceso o pasillos con carritos de bebé o personas mayores, porque crea un escalón perceptible de más de 1 cm cuando se suma al espesor textil. En esas zonas, bajar a 3 mm mantiene el mismo poder antideslizante con un perfil mucho más seguro."
+      ],
+      "callout": {
+        "label": "Alternativa cuando la alfombra ya mide 12 mm",
+        "text": "Si tu alfombra supera los 10 a 12 mm de grosor total y la puerta se queda justa, no coloques base debajo del área de barrido: fija únicamente los cuatro cantos con esquineras de gel de 1 mm o desplaza la alfombra 20 cm hacia el interior de la habitación."
+      }
+    },
+    {
+      "id": "evitar-efecto-flotante-en-borde",
+      "heading": "El truco de recortar la base unos centímetros menos para disimular el grosor",
+      "level": 2,
+      "paragraphs": [
+        "Incluso utilizando una base gruesa de 6 mm en el salón, un corte excesivamente justo al borde deja ver una franja grisácea lateral y hace que la alfombra parezca flotar encima del parquet.",
+        "Recorta siempre la base entre 3 y 5 cm más pequeña por cada lado respecto a la medida real de la alfombra superior. Así el canto textil cae suavemente hasta tocar el suelo, suavizando la transición visual y reduciendo el riesgo de tropezar."
+      ]
+    },
+    {
+      "id": "que-hacer-si-roza-una-puerta",
+      "heading": "Soluciones rápidas si ya compraste la base y la puerta roza",
+      "level": 2,
+      "paragraphs": [
+        "Si al extenderla descubres que la puerta raspa apenas 2 mm sobre el extremo de la alfombra, antes de devolver todo comprueba si puedes retirar esa esquina o mover la pieza hacia atrás respecto a la bisagra. En puertas de madera hueca con bisagras regulables o arandelas de elevación, añadir una arandela fina de 1,5 mm en cada pernio suele resolver pequeños roces al instante."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una base de 6 mm agarra más que una malla de 2 mm?",
+      "answer": "No necesariamente: el agarre depende del material inferior (caucho natural, PVC o gel) y de lo limpio que esté el suelo. Los 6 mm aportan sobre todo acolchado, protección acústica y estabilidad frente a arrugas, no mayor poder adhesivo."
+    },
+    {
+      "question": "¿Cuánto mide una alfombra lavable fina más una base de 3 mm?",
+      "answer": "Suelen sumar entre 8 y 10 mm reales en conjunto (unos 5–7 mm del textil plano más los 3 mm de la base). Siempre conviene medir ambas piezas superpuestas antes de colocarlas junto a puertas."
+    },
+    {
+      "question": "¿Puedo poner dos mallas finas de 2 mm una encima de otra para lograr 4 mm?",
+      "answer": "No es buena idea. Dos mallas superpuestas tienden a desplazarse entre sí y forman ondas al pasar el aspirador. Es mucho más estable comprar directamente una sola pieza de fieltro y caucho de 3,3 a 4 mm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-mallas-antideslizantes-bajo-alfombra",
+    "mejores-cintas-tensores-esquinas-fijar-alfombras",
+    "gorilla-grip-felt-rubber-rug-pad-analisis"
+  ]
+}

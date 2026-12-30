@@ -1,0 +1,160 @@
+{
+  "id": 355,
+  "slug": "como-limpiar-mancha-chocolate-helado-alfombra",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-infantiles-juego",
+  "title": "Cómo eliminar manchas de chocolate y helado sin fijar grasa",
+  "metaDescription": "Pasos seguros para quitar manchas de chocolate y helado en alfombras infantiles y de salón sin fijar la proteína ni extender el cerco graso, por tejido.",
+  "primaryKeyword": "quitar chocolate alfombra",
+  "secondaryKeywords": [
+    "quitar chocolate alfombra guía práctica",
+    "quitar chocolate alfombra trucos casa",
+    "alfombras infantiles juego consejos",
+    "cuidados quitar chocolate alfombra"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Alfombras infantiles y salón",
+    "material": "Algodón, poliéster, lana y XPE",
+    "careOrBacking": "Agua fría · Enzimático o jabón neutro"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-28",
+  "publishedAt": "2027-04-28",
+  "updatedAt": "2027-04-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 954,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para quitar chocolate o helado de una alfombra sin fijar la grasa ni la proteína láctea, enfría y retira primero el sólido raspando suavemente con una cuchara sin frotar. Luego aplica agua fría con unas gotas de jabón lavavajillas neutro o limpiador enzimático a toques desde fuera hacia dentro, aclara con paño húmedo y seca presionando.",
+  "products": [
+    {
+      "name": "BISSELL SpotClean Pet Pro",
+      "badge": "Extracción rápida en casa",
+      "bestFor": "Familias con niños pequeños donde los accidentes de helado, leche y cacao son frecuentes en sofá y alfombra.",
+      "dimensionsSpec": "36×25×36,6 cm · 5,9 kg",
+      "materialSpec": "Inyección-extracción portátil con cabezal cepillo",
+      "pileSpec": "Alfombras sintéticas, pelo corto y tapicerías",
+      "careSpec": "Usar agua fría/templada con fórmula enzimática",
+      "priceRange": "170 – 250 €/$",
+      "keySpecs": [
+        "Motor de 750 W",
+        "Cepillo antimanchas de 8 cm",
+        "Depósito doble desmontable"
+      ],
+      "pros": [
+        "Extrae los restos lácteos del fondo evitando olores agrios días después"
+      ],
+      "cons": [
+        "No usar agua demasiado caliente en manchas proteicas de helado"
+      ],
+      "analysis": "El mayor peligro de un helado derretido no es la mancha marrón visible, sino la leche absorbida en la base que fermenta con mal olor. Una limpiadora portátil de extracción saca ese residuo antes de que se fije.",
+      "queryES": "BISSELL SpotClean Pet Pro quitamanchas alfombras",
+      "queryUS": "BISSELL SpotClean Pet Pro carpet cleaner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-agua-caliente-lo-empeora",
+      "heading": "La doble trampa química del chocolate y el helado: grasa más proteína",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del té o un zumo, el chocolate y el helado son manchas mixtas especialmente traicioneras porque combinan tres componentes distintos: pigmento de cacao (tanino oscuro), grasa animal o vegetal (manteca de cacao y nata) y proteínas lácteas. Si aplicas agua caliente nada más verlo pensando en derretir la grasa, coagulas las proteínas de la leche y las 'cocinas' literalmente dentro de los hilos, volviendo la mancha mucho más difícil de sacar.",
+        "El segundo fallo típico es frotar con fuerza en círculos con una bayeta húmeda: eso empuja la manteca de cacao hacia la urdimbre trasera y ensancha un incidente de tres centímetros hasta convertirlo en una sombra borrosa del tamaño de un plato."
+      ]
+    },
+    {
+      "id": "metodo-paso-a-paso-frio",
+      "heading": "Paso a paso en frío para levantar el 95% de la mancha a la primera",
+      "level": 2,
+      "paragraphs": [
+        "Antes de mojar nada, endurece el resto blando poniendo unos minutos un cubito de hielo envuelto en una bolsa de plástico hermética encima (sin empapar). Cuando el chocolate o el helado estén firmes, levanta todo el volumen posible con el borde romo de una cuchara o una espátula plástica, siempre raspando hacia arriba.",
+        "Prepara en un cuenco un vaso de agua fría con tres o cuatro gotas de lavavajillas neutro desengrasante (o un espray enzimático suave para niños y mascotas). Empapa ligeramente un paño blanco limpio, escurre bien y presiona a toques desde el borde exterior hacia el centro. Alterna con una zona seca del paño para ir transfiriendo el color marrón al trapo en lugar de al pelo de la alfombra."
+      ],
+      "callout": {
+        "label": "Cómo evitar el cerco húmedo y el olor a leche",
+        "text": "Cuando ya no salga pigmento en el paño, realiza un aclarado final usando otro trapo limpio solo con agua fría para retirar restos de jabón (el detergente dejado dentro actúa como imán de polvo) y presiona con papel absorbente seco colocando un libro encima una hora."
+      }
+    },
+    {
+      "id": "tratamiento-por-tipo-alfombra",
+      "heading": "Qué producto usar según el material de tu alfombra infantil o de salón",
+      "level": 2,
+      "paragraphs": [
+        "No todas las fibras soportan igual un quitagrasas o un limpiador enzimático. Consulta esta referencia antes de aplicar cualquier solución."
+      ],
+      "table": {
+        "headers": [
+          "Material de la alfombra",
+          "Agente recomendado",
+          "Precaución clave",
+          "Paso final"
+        ],
+        "rows": [
+          [
+            "Espuma XPE impermeable",
+            "Paño frío + jabón neutro suave",
+            "No usar alcohol fuerte sobre tintas",
+            "Secar con bayeta de microfibra"
+          ],
+          [
+            "Algodón lavable (Lorena Canals)",
+            "Jabón neutro en frío en la zona + lavadora 30 °C",
+            "Pretratar sin lejía ni agua caliente",
+            "Secar plano a la sombra"
+          ],
+          [
+            "Polipropileno / Poliéster salón",
+            "Lavavajillas diluido frío o enzimático suave",
+            "Evitar disolventes fuertes en base TPR",
+            "Aclarado frío + secado a presión"
+          ],
+          [
+            "Lana natural",
+            "Solo detergente neutro de lana en agua fría",
+            "No usar enzimas proteolíticas fuertes (dañan lana)",
+            "Secar rápido con toallas y ventilador"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-hacer-con-mancha-seca-o-grasa",
+      "heading": "Qué hacer si descubres el pegote de chocolate cuando ya está seco",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el accidente lleva un día seco, primero aspira las migas crujientes después de raspar suavemente con una tarjeta plástica. Si tras limpiar con agua fría y jabón neutro todavía persiste una sombra oscura, se trata casi seguro de un residuo graso o tanino de cacao. Un chorro diluido de agua oxigenada de farmacia (3%) únicamente en alfombras sintéticas blancas o muy claras —probando siempre primero en una esquina escondida— puede aclarar restos rebeldes de cacao.",
+        "En alfombras de color intenso o fibras delicadas como lana y viscosa, evita totalmente el peróxido y recurre mejor a un limpiador específico en seco para tapicería o a una segunda ronda paciente de agua fría jabonosa y aclarado rápido."
+      ],
+      "bullets": [
+        "Usa siempre trapos blancos o papel de cocina sin dibujos para no transferir tinte a la alfombra.",
+        "Si hay niños pequeños o mascotas cerca, aclara bien cualquier residuo de detergente y ventila la zona.",
+        "En manchas grandes de helado lácteo sobre pelo largo, espolvorea bicarbonato una vez seco para confirmar que no queda olor agrio."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no debo usar un quitamanchas enzimático fuerte sobre alfombras de lana?",
+      "answer": "La lana es una fibra proteica (queratina). Los detergentes enzimáticos diseñados para destruir proteínas de leche, huevo o sangre pueden degradar y debilitar progresivamente los propios hilos de lana."
+    },
+    {
+      "question": "¿Sirve el vinagre blanco para quitar una mancha de helado?",
+      "answer": "Una mezcla muy suave de agua fría con un toque de vinagre blanco ayuda al final a neutralizar olores lácteos leves en fibras sintéticas, pero primero debes extraer la grasa con jabón neutro."
+    },
+    {
+      "question": "¿Qué hago si el chocolate dejó una mancha amarillenta de manteca?",
+      "answer": "Espolvorea maicena o bicarbonato sobre la zona seca durante 30 minutos para absorber la grasa superficial, aspira y repite un toque rápido con lavavajillas neutro diluido en agua fría antes de aclarar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-acolchadas-plegables-bebe-gateo",
+    "mejores-alfombras-infantiles-lavables-habitacion",
+    "lorena-canals-abc-redonda-analisis"
+  ]
+}

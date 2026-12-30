@@ -1,0 +1,186 @@
+{
+  "id": 257,
+  "slug": "como-reparar-borde-deshilachado-o-flecos-persa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-persas-vintage",
+  "title": "Qué hacer si se deshilacha el ribete o los flecos de una alfombra",
+  "metaDescription": "Cómo frenar y reparar un borde deshilachado o flecos rotos en una alfombra persa o de salón: qué hacer en casa, tabla de daños y cuándo ir a taller.",
+  "primaryKeyword": "reparar flecos alfombra persa",
+  "secondaryKeywords": [
+    "reparar flecos alfombra guía práctica",
+    "reparar flecos alfombra trucos casa",
+    "alfombras persas vintage consejos",
+    "cuidados reparar flecos alfombra"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Alfombras anudadas, kilims y sintéticas",
+    "material": "Algodón, lana o polipropileno",
+    "careOrBacking": "Puntada de bloqueo · Nunca tirar del hilo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "5 min de lectura",
+  "wordCount": 1007,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si se deshilacha el ribete o los flecos de una alfombra, nunca tires del hilo suelto ni lo cortes a ras de la trama: detén el avance con un nudo provisional o puntada de hilo de algodón del mismo color, recorta únicamente la punta sobrante y retira el robot aspirador hasta realizar un sobrehilado definitivo o llevarla a restauración.",
+  "products": [
+    {
+      "name": "Hilo encerado de algodón y aguja curva tapicería",
+      "badge": "Kit reparación básica",
+      "bestFor": "Frenar temporalmente un ribete abierto o coser unos centímetros sueltos en alfombras sintéticas o de algodón.",
+      "materialSpec": "Algodón/poliéster resistente + aguja curva gruesa",
+      "careSpec": "Puntada envolvente sobre la urdimbre",
+      "priceRange": "8 – 15 €/$",
+      "keySpecs": [
+        "Punta resistente",
+        "Variedad de tonos tierra/crema"
+      ],
+      "pros": [
+        "Impide que un pequeño roce de 2 cm se convierta en un agujero de 20 cm"
+      ],
+      "cons": [
+        "En piezas persas valiosas solo debe usarse como sujeción reversible temporal"
+      ],
+      "analysis": "Tener aguja curva y cordón resistente permite asegurar un borde dañado en diez minutos antes de que el aspirador empeore la rotura.",
+      "queryES": "kit aguja curva hilo tapiceria reparar alfombra",
+      "queryUS": "curved upholstery needle rug binding thread kit"
+    },
+    {
+      "name": "Cinta adhesiva para remate de bordes (basting/binding)",
+      "badge": "Refuerzo en reverso",
+      "bestFor": "Proteger flecos débiles en alfombras económicas o evitar que el ribete sintético se despegue por detrás.",
+      "materialSpec": "Cinta textil reforzada termoadhesiva o autoadhesiva",
+      "careSpec": "Solo para piezas mecánicas modernas, nunca antiguas",
+      "priceRange": "10 – 19 €/$",
+      "keySpecs": [
+        "Ancho 5 a 7 cm",
+        "Protege zonas de roce"
+      ],
+      "pros": [
+        "Solución limpia si la alfombra no tiene valor de colección"
+      ],
+      "cons": [
+        "Jamás debe pegarse en una alfombra persa artesanal auténtica"
+      ],
+      "analysis": "En alfombras industriales baratas con trasera de látex o yute, reforzar el revés frena el deshilachado de la orilla.",
+      "queryES": "cinta refuerzo borde alfombra adhesiva",
+      "queryUS": "rug edge binding repair tape"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-frenar-a-tiempo",
+      "heading": "Por qué un fleco roto amenaza a toda la estructura de la alfombra",
+      "level": 2,
+      "paragraphs": [
+        "En una alfombra oriental o kilim anudado a mano, los flecos no son un adorno cosido al final: son literalmente los extremos de los hilos de urdimbre sobre los que se ata cada nudo de lana. Si el remate transversal (kilim final) se rompe y el fleco empieza a deshacerse hacia dentro, las primeras filas de nudos quedan sueltas y la alfombra comienza a desintegrarse fila por fila.",
+        "De forma parecida, el ribete lateral (orillo o festón) actúa como marco de contención. El desgaste suele iniciarse casi siempre en la esquina donde roza un robot aspirador, una silla de comedor o las uñas de un perro."
+      ],
+      "bullets": [
+        "Prohibido pegar cinta americana o cola caliente sobre alfombras anudadas de valor.",
+        "Corta hilos sueltos con tijeras finas a 1 cm de la base sin dar tirones.",
+        "Actúa nada más detectar 2 o 3 cm de borde flojo: la reparación costará cinco veces menos."
+      ]
+    },
+    {
+      "id": "tabla-tipos-dano-y-solucion",
+      "heading": "Reparación casera frente a taller artesano según el daño",
+      "level": 2,
+      "paragraphs": [
+        "El tipo de alfombra manda por completo. Lo que es perfectamente sensato en una alfombra sintética de 60 euros sería un grave error en una pieza persa heredada."
+      ],
+      "table": {
+        "headers": [
+          "Tipo de problema",
+          "Alfombra sintética económica",
+          "Persa / kilim artesanal",
+          "Urgencia"
+        ],
+        "rows": [
+          [
+            "Hilo suelto aislado en pelo",
+            "Cortar a ras con tijera",
+            "Cortar a ras (nunca tirar)",
+            "Baja"
+          ],
+          [
+            "Ribete lateral abierto 3–5 cm",
+            "Puntada de bloqueo con hilo",
+            "Taller de restauración manual",
+            "Media"
+          ],
+          [
+            "Flecos comidos o deshechos",
+            "Recortar + nudo o cinta",
+            "Fijar y enviar a re-anudar",
+            "Alta"
+          ],
+          [
+            "Borde mordido con pérdida trama",
+            "Sustitución o parche textil",
+            "Restaurador profesional urgente",
+            "Muy alta"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-bloquear-borde-en-casa",
+      "heading": "Cómo coser una puntada de contención en 10 minutos (piezas cotidianas)",
+      "level": 2,
+      "paragraphs": [
+        "Si se ha soltado parte del cordón lateral de una alfombra moderna de salón y deseas frenarlo tú mismo, enhebra una aguja curva de tapicería con hilo resistente de algodón o poliéster del tono más cercano al festón original. Haz un nudo doble en el extremo oculto por la parte inferior de la alfombra.",
+        "Atraviesa el tejido firme 1 cm antes de la zona abierta y envuelve el canto formando puntadas juntas de ojal o festón cada 4 o 5 mm, tensando con suavidad para no fruncir la tela. Sobrepasa 1 cm el tramo sano final y remata con doble nudo en el revés. Con esto el hilo deja de correr."
+      ],
+      "callout": {
+        "label": "Cómo evitar que el aspirador empeore los flecos",
+        "text": "Si tu robot o aspirador vertical traga los flecos, coloca la alfombra doblando la tira de flecos hacia debajo solo mientras aspiras, o pasa la boquilla lisa siempre en dirección hacia fuera de la alfombra (nunca de lado)."
+      }
+    },
+    {
+      "id": "flecos-danados-y-opciones-de-taller",
+      "heading": "Qué puede hacer un restaurador profesional en una alfombra persa",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una alfombra auténtica pierde parte del remate, un artesano experto ofrece tres soluciones según tu presupuesto y valor sentimental: igualar y anudar los flecos originales en grupos (técnica de nudo de cadena o barrera), tejer un cordón de refuerzo invisible en el borde (overcast) o incluso esconder los flecos gastados bajo un festón plano reforzado si ya no queda suficiente urdimbre.",
+        "En ningún caso utilices pegamento instantáneo ni líquidos selladores de tela rígidos en piezas de lana auténtica: endurecen la fibra natural, atraen suciedad amarilla y complican enormemente la futura restauración profesional."
+      ]
+    },
+    {
+      "id": "truco-protector-para-flecos-sanos",
+      "heading": "Cómo proteger los flecos si aún están intactos",
+      "level": 2,
+      "paragraphs": [
+        "Si convives con un cachorro juguetón o notas que los flecos siempre acaban enmarañados tras el paso diario, gira la alfombra 180 grados cada seis meses para repartir el desgaste fuera de la zona de puertas y pasillos. Peina los flecos delicadamente a mano una vez al mes usando solo un peine de púas muy anchas en seco para mantenerlos rectos y aireados."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo cortar todos los flecos de una alfombra si no me gustan?",
+      "answer": "En una alfombra industrial donde los flecos solo van cosidos por detrás como adorno, un tapicero puede retirarlos y rematar el canto. En una persa anudada a mano jamás debes cortarlos a ras de golpe porque desharías los nudos y perderías gran parte de su valor."
+    },
+    {
+      "question": "¿Sirve el esmalte de uñas transparente para frenar un hilo suelto?",
+      "answer": "Como recurso desesperado sobre una punta sintética barata frena el deshilachado temporalmente, pero se agrieta y amarillea rápido. En lana o algodón artesanal es mucho mejor una simple puntada de hilo suave."
+    },
+    {
+      "question": "¿Cuánto suele costar reponer un ribete lateral en taller?",
+      "answer": "Varía según ciudad y técnica: un festón mecánico industrial en tienda de alfombras suele ser económico por metro lineal, mientras que un sobrehilado artesanal a mano en lana natural se tarifa por centímetro reparado y requiere presupuesto previo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-persas-orientales-amazon",
+    "mejores-alfombras-vintage-desgastadas-salon",
+    "loloi-ii-layla-olive-charcoal-analisis"
+  ]
+}

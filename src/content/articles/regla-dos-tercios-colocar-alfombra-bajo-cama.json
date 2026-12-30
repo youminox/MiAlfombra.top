@@ -1,0 +1,153 @@
+{
+  "id": 226,
+  "slug": "regla-dos-tercios-colocar-alfombra-bajo-cama",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-dormitorio-pelo-largo",
+  "title": "Regla de los 2/3 para colocar la alfombra debajo de la cama",
+  "metaDescription": "Regla de los 2/3 para colocar la alfombra bajo la cama: medidas exactas en cm y pies para camas de 135, 150 y 180 cm, distancias y errores comunes.",
+  "primaryKeyword": "cómo colocar alfombra bajo la cama",
+  "secondaryKeywords": [
+    "cómo colocar alfombra guía práctica",
+    "cómo colocar alfombra trucos casa",
+    "alfombras dormitorio pelo largo consejos",
+    "cuidados cómo colocar alfombra"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "160×230 a 240×340 cm",
+    "material": "Lana, algodón y shaggy polipropileno",
+    "careOrBacking": "Mín. 50–60 cm libres por lado"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1085,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La regla de los 2/3 consiste en introducir los dos tercios inferiores de la cama sobre la alfombra, dejando fuera el tercio del cabecero y las mesillas de noche. Así garantizas un mínimo de 50 a 60 cm (20–24 pulgadas) de tejido mullido a cada lado y al pie del colchón, equilibrando proporciones visuales y ahorrando tela oculta bajo el somier.",
+  "products": [
+    {
+      "name": "Safavieh Hudson Shag SGH281 (200×300 cm)",
+      "badge": "Medida ideal cama 150",
+      "bestFor": "Dormitorios principales con cama matrimonial que buscan pisada gruesa al despertar.",
+      "materialSpec": "Polipropileno pelo alto 45–50 mm",
+      "careSpec": "Aspirado suave sin rodillo",
+      "priceRange": "180 – 260 €/$",
+      "keySpecs": ["Reverso de yute y algodón", "Certificado OEKO-TEX"],
+      "pros": ["Aísla muy bien del frío invernal en suelos cerámicos y tarima"],
+      "cons": ["Exige aspiradora con regulación de succión para no tirar de las hebras"],
+      "analysis": "En formato 200×300 cm o 240×300 cm cubre con holgura los dos tercios de una cama de 150 cm sin invadir las mesillas de noche, ofreciendo un gramaje alto pensado para zonas de poco tránsito.",
+      "queryES": "Safavieh Hudson Shag SGH281 200x300",
+      "queryUS": "Safavieh Hudson Shag SGH281 8x10"
+    },
+    {
+      "name": "nuLOOM Rigo / Moroccan Shag (240×300 cm)",
+      "badge": "Opción King / 180 cm",
+      "bestFor": "Camas grandes de 180×200 cm donde el 160×230 cm queda claramente corto.",
+      "materialSpec": "Polipropileno suave · 30–40 mm",
+      "careSpec": "Limpieza localizada con espuma neutra",
+      "priceRange": "155 – 230 €/$",
+      "keySpecs": ["Diseño geométrico rombos", "Base textil flexible"],
+      "pros": ["Amplia variedad de medidas métricas e imperiales (8×10 ft)"],
+      "cons": ["Al desenrollar conviene airear 48 horas para asentar las esquinas"],
+      "analysis": "Su patrón de líneas sutiles ayuda a orientar visualmente la cama cuando el dormitorio tiene forma rectangular y evita el efecto parche que dejan los pies de cama demasiado estrechos.",
+      "queryES": "nuLOOM alfombra pelo largo 240x300",
+      "queryUS": "nuLOOM Moroccan shag area rug 8x10"
+    }
+  ],
+  "sections": [
+    {
+      "id": "principio-proporcion-dos-tercios",
+      "heading": "En qué consiste exactamente la regla de los 2/3 y por qué funciona",
+      "level": 2,
+      "paragraphs": [
+        "Cuando colocas una alfombra demasiado pequeña debajo de una cama, el mueble parece flotar y tus talones tocan el suelo frío cada mañana. Por el contrario, cubrir toda la superficie incluyendo el cabecero y las mesillas obliga a pagar por dos metros cuadrados de fibra que nunca ves ni pisas, además de dificultar la limpieza bajo los muebles.",
+        "La regla de los 2/3 resuelve ambos extremos con una geometría sencilla: orienta la alfombra en perpendicular al largo de la cama y deslízala bajo los dos tercios inferiores del somier, deteniendo el borde superior justo delante de las mesillas de noche. De este modo, entre el 60 % y el 70 % de la estructura reposa sobre el tejido y queda un margen despejado de 10 a 15 cm respecto a las patas de las mesillas para evitar desniveles."
+      ],
+      "callout": {
+        "label": "Referencia rápida de pisada",
+        "text": "Si buscas que tus pies aterricen siempre sobre la alfombra sin dar medio paso sobre el parquet, reserva un mínimo de 55 cm visibles en ambos laterales y al menos 45 cm por delante del piecero."
+      }
+    },
+    {
+      "id": "tabla-medidas-exactas-cama-alfombra",
+      "heading": "Medidas recomendadas de alfombra según el tamaño de tu cama",
+      "level": 2,
+      "paragraphs": [
+        "En tiendas europeas predominan los tamaños métricos (160×230, 200×300 o 240×340 cm), mientras que Amazon US y muchas marcas internacionales comercializan sus equivalentes imperiales (5×8, 8×10 o 9×12 pies). La tabla siguiente traduce cada ancho de colchón a la medida idónea aplicando la regla de los 2/3 y detalla el sobrante real por cada costado."
+      ],
+      "table": {
+        "headers": ["Tamaño de cama", "Alfombra ideal (cm)", "Equivalente (pies)", "Margen lateral aprox.", "Margen al pie"],
+        "rows": [
+          ["Individual (90×190 cm)", "120×170 o 140×200 cm", "4×6 o 5×7 ft", "40–55 cm (un lado si va a pared)", "40–50 cm"],
+          ["Doble (135×190 cm)", "160×230 cm", "5×8 ft", "47 cm por lado", "55 cm"],
+          ["Queen (150×200 cm)", "200×300 cm", "6×9 o 8×10 ft", "75 cm por lado", "60–70 cm"],
+          ["King (180×200 cm)", "240×300 o 240×340 cm", "8×10 o 9×12 ft", "60–80 cm por lado", "65–75 cm"],
+          ["Super King (200×200 cm)", "240×340 cm", "9×12 ft", "70 cm por lado", "70 cm"]
+        ]
+      }
+    },
+    {
+      "id": "tres-configuraciones-alternativas-dormitorio",
+      "heading": "Cuándo romper la regla: las otras dos colocaciones que sí funcionan",
+      "level": 2,
+      "paragraphs": [
+        "No todos los dormitorios permiten centrar una cama con un metro libre en cada flanco. En habitaciones urbanas estrechas de 9 a 12 m², donde la distancia entre el borde del colchón y el armario empotrado apenas alcanza los 70 cm, una alfombra de 200×300 cm chocaría contra las hojas correderas o el rodapié.",
+        "En ese escenario hay dos alternativas sólidas a la regla de los 2/3: colocar dos alfombras gemelas tipo pasillo de 60×120 cm o 70×140 cm en paralelo a los laterales, o apostar por una sola alfombra grande bajo toda la cama —incluidas mesillas— únicamente en suites amplias de más de 18 m² donde el textil funcione como un marco arquitectónico continuo."
+      ],
+      "bullets": [
+        "Cama pegada a una pared lateral: sitúa la alfombra desplazada hacia el lado abierto para ganar 70 cm de pisada y no desperdiciar pelo bajo el zócalo.",
+        "Habitaciones con banco a los pies: añade 40 cm extra en la longitud de la alfombra para que las cuatro patas del banco descansen dentro del mismo plano y no bailen.",
+        "Armarios con puerta abatible: verifica una holgura mínima de 12–18 mm entre el borde inferior de la puerta y el suelo si eliges un shaggy de 40 mm de pelo."
+      ]
+    },
+    {
+      "id": "altura-pelo-base-y-suelo-radiante",
+      "heading": "Qué altura de pelo y gramaje elegir para que la cama no oscile",
+      "level": 2,
+      "paragraphs": [
+        "El confort bajo la planta del pie depende tanto del largo de la fibra como de la densidad de puntadas. Una alfombra de dormitorio de pelo largo tipo shaggy suele moverse entre 25 y 50 mm de altura con gramajes de 1.800 a 2.800 g/m². Si el pelo supera los 35 mm, resulta esencial que las patas centrales de la cama queden niveladas y que la base antideslizante sea fina (máximo 3 mm de fieltro o caucho natural) para evitar que el borde se abombe al pasar la aspiradora.",
+        "En viviendas con suelo radiante o aerotermia, conviene comprobar la resistencia térmica (TOG). Los tejidos de pelo largo muy densos superan con facilidad 2,0 TOG y ralentizan la transferencia de calor; en esos dormitorios rinde mucho mejor un pelo medio de 12–18 mm o lana de tejido plano por debajo de 1,5 TOG."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-centrar-la-alfombra",
+      "heading": "Errores habituales que arruinan la proporción del dormitorio",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más extendido es usar una pieza de 120×170 cm atravesada bajo una cama de 150 cm: apenas sobresalen 10 cm por cada lado y las mesillas quedan totalmente aisladas del conjunto. El segundo error consiste en apoyar las patas delanteras de la mesilla sobre el borde del pelo largo mientras las traseras tocan el parquet, provocando inclinación en lámparas y cajones.",
+        "Por último, nunca olvides marcar el eje con cinta de carrocero antes de comprar. Pega cuatro tiras en el suelo representando la futura alfombra y comprueba cómo se abren los cajones de la cómoda y las puertas del baño en suite. Cinco minutos de medición previa evitan devoluciones engorrosas de paquetes que pesan entre 10 y 18 kilos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la distancia ideal entre el borde de la alfombra y las mesillas de noche?",
+      "answer": "Lo más equilibrado es dejar entre 10 y 20 cm de suelo visible delante de las mesillas de noche. Si la alfombra llega hasta ras de la mesilla o mete solo sus patas delanteras, el mueble quedará cojo y visualmente cortado."
+    },
+    {
+      "question": "¿Se pone la alfombra a lo largo o a lo ancho bajo la cama?",
+      "answer": "Salvo en dormitorios muy alargados donde buscas cubrir hasta un tocador frontal, la alfombra siempre se coloca con su lado largo en horizontal (perpendicular a la cama). Así maximizas los centímetros de pisada en ambos laterales al despertar."
+    },
+    {
+      "question": "¿Qué medida mínima necesito para una cama de 150×200 cm?",
+      "answer": "Con la regla de los 2/3, el mínimo recomendable es 200×290 cm o 200×300 cm colocada en sentido horizontal. La medida de 160×230 cm solo deja 40 cm por lado, insuficiente si tienes mesillas anchas o sales dando un paso largo."
+    },
+    {
+      "question": "¿Se puede poner alfombra de pelo largo sobre suelo radiante en el dormitorio?",
+      "answer": "Sí, pero conviene vigilar el valor TOG combinado de la alfombra y su base. Para no restar eficiencia energética, busca gramajes moderados (1.600–2.200 g/m²), omite bases gruesas de espuma y mantén la resistencia térmica total bajo 2,0 TOG."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-pelo-largo-shaggy-dormitorio",
+    "mejores-alfombras-lana-natural-salon-dormitorio",
+    "safavieh-hudson-shag-sgh281-analisis"
+  ]
+}

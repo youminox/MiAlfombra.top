@@ -1,0 +1,232 @@
+{
+  "id": 101,
+  "slug": "paco-home-kids-estrellas-3d-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "alfombras-infantiles-juego",
+  "title": "Paco Home Kids Estrellas 3D: análisis OEKO-TEX económico",
+  "metaDescription": "Análisis de la alfombra infantil Paco Home Kids Estrellas 3D: relieve tallado, certificación OEKO-TEX, gramaje de 2.850 g/m², limpieza y alternativas.",
+  "primaryKeyword": "Paco Home Kids Estrellas 3D",
+  "secondaryKeywords": [
+    "Paco Home Kids opiniones",
+    "Paco Home Kids Estrellas amazon",
+    "alfombras infantiles juego comparativa",
+    "medidas Paco Home Kids"
+  ],
+  "searchIntentSummary": "Análisis individual profundo de modelo concreto de Amazon con ficha técnica, pros/contras y alternativas.",
+  "amazonBrandsModels": [
+    "Paco Home Kids Estrellas",
+    "Benuta Kids",
+    "Tapiso Kids"
+  ],
+  "rugSpecBadge": {
+    "dimensionsRange": "80×150 a 200×290 cm (2'8\"×4'11\" – 6'7\"×9'6\")",
+    "material": "100% polipropileno OEKO-TEX + base yute",
+    "pileHeightMm": "12 – 13 mm con relieve 3D tallado",
+    "careOrBacking": "Limpieza puntual · Apta suelo radiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "8 min de lectura",
+  "wordCount": 1509,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Paco Home Kids Estrellas 3D es una de las alfombras infantiles con mejor equilibrio entre tacto mullido, seguridad textil y precio accesible en Amazon. Teje polipropileno denso certificado OEKO-TEX Standard 100 con altura de 12 a 13 mm, gramaje elevado (entre 2.550 y 2.850 g/m²) y contornos tallados a mano que estimulan el juego. No es apta para lavadora doméstica por su reverso de yute, así que conviene elegirla si priorizas durabilidad sobre lavado en tambor.",
+  "comparisonTable": {
+    "caption": "Paco Home Kids Estrellas 3D frente a Benuta Kids y Tapiso Kids.",
+    "headers": [
+      "Modelo",
+      "Fibra y certificación",
+      "Altura y gramaje",
+      "Base trasera",
+      "Punto fuerte"
+    ],
+    "rows": [
+      [
+        "Paco Home Kids Estrellas",
+        "Polipropileno OEKO-TEX",
+        "12–13 mm · ~2.850 g/m²",
+        "Yute natural firme",
+        "Relieve 3D muy denso y cálido"
+      ],
+      [
+        "Benuta Kids",
+        "Algodón o poliéster suave",
+        "8–12 mm según línea",
+        "Textil o algodón flexible",
+        "Diseños nórdicos lavables"
+      ],
+      [
+        "Tapiso Kids",
+        "Polipropileno OEKO-TEX",
+        "8–10 mm · ~1.600 g/m²",
+        "Yute estándar",
+        "Opción más barata y ligera"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Paco Home Kids Estrellas",
+      "badge": "Modelo analizado",
+      "bestFor": "Dormitorios infantiles desde 2 años y zonas de juego en el suelo que buscan amortiguación térmica, suavidad y gran resistencia diaria.",
+      "dimensionsSpec": "80×150, 120×170, 140×200, 160×230, 200×290 cm y formato redondo Ø 120–160 cm",
+      "materialSpec": "100% polipropileno virgen certificado OEKO-TEX Standard 100 con reverso de yute",
+      "pileSpec": "12 – 13 mm (0,47\" – 0,51\") con tallado de contornos 3D",
+      "careSpec": "Aspirado suave sin rodillo duro · Limpieza puntual con agua y jabón neutro",
+      "priceRange": "39 – 149 €/$",
+      "keySpecs": [
+        "Densidad destacada de 2.555 a 2.850 g/m²",
+        "Contornos 3D tallados a mano alrededor de estrellas y nubes",
+        "Certificación OEKO-TEX libre de tóxicos",
+        "Apta para calefacción radiante"
+      ],
+      "pros": [
+        "Aísla mucho mejor del frío del suelo que una alfombra impresa fina",
+        "El polipropileno no absorbe con facilidad zumos, leche ni pinturas al agua",
+        "Mantiene el dibujo nítido incluso tras años de coches de juguete y pisadas"
+      ],
+      "cons": [
+        "No puede meterse en lavadora porque el respaldo de yute se deforma con inmersión total",
+        "Los surcos tallados retienen migas finas si no se aspira una vez por semana"
+      ],
+      "analysis": "Dentro de las opciones económicas de habitación infantil, Paco Home sobresale por trabajar un gramaje real notablemente superior a la media. Al tacto se nota compacta, tibia y elástica, ideal para que los niños construyan bloques o lean cuentos sobre ella sin sentir la dureza de la baldosa. Los tonos pastel gris, crema, menta y azul cielo permiten que la alfombra acompañe el crecimiento del niño durante muchos años sin resultar estridente.",
+      "queryES": "Paco Home alfombra infantil estrellas 3D",
+      "queryUS": "Paco Home kids stars 3D rug OEKO-TEX"
+    },
+    {
+      "name": "Benuta Kids",
+      "badge": "Alternativa estética nórdica",
+      "bestFor": "Familias con niños pequeños o bebés que desean diseños escandinavos minimalistas y modelos de algodón lavable.",
+      "dimensionsSpec": "120×170, 140×200 y 160×230 cm (formatos europeos)",
+      "materialSpec": "Algodón lavable o poliéster de pelo corto según colección Lytte/Nest",
+      "pileSpec": "8 – 12 mm",
+      "careSpec": "Lavado delicado 30 °C en modelos textiles sin yute",
+      "priceRange": "59 – 179 €/$",
+      "keySpecs": [
+        "Paleta suave neutra muy decorativa",
+        "Varias líneas lavables en lavadora",
+        "Buena distribución europea"
+      ],
+      "pros": [
+        "Fácil mantenimiento en casa cuando ocurren accidentes frecuentes",
+        "Acabado visual más contemporáneo para cuartos Montessori"
+      ],
+      "cons": [
+        "Suele costar entre un 25% y un 40% más que Paco Home",
+        "Menor efecto acolchado que los 2.850 g/m² en relieve"
+      ],
+      "analysis": "Si tu prioridad absoluta es poder meter la alfombra del cuarto infantil en la lavadora cada pocas semanas por alergias o fase de retirada de pañal, las colecciones lavables de Benuta Kids resultan más cómodas que el yute trasero de Paco Home. A cambio, invertirás algo más en el mismo tamaño.",
+      "queryES": "Benuta Kids alfombra infantil lavable",
+      "queryUS": "Benuta kids rug"
+    },
+    {
+      "name": "Tapiso Kids",
+      "badge": "Alternativa low-cost",
+      "bestFor": "Segundas residencias o cuartos de juego temporales donde buscas gastar lo mínimo sin renunciar a certificación OEKO-TEX.",
+      "dimensionsSpec": "80×150, 120×170 y 160×230 cm",
+      "materialSpec": "100% polipropileno con reverso de yute ligero",
+      "pileSpec": "8 – 10 mm aprox.",
+      "careSpec": "Aspirado regular y paño húmedo en manchas",
+      "priceRange": "29 – 85 €/$",
+      "keySpecs": [
+        "Precio muy accesible",
+        "Certificado OEKO-TEX",
+        "Fibras antiestáticas fáciles de aspirar"
+      ],
+      "pros": [
+        "Permite cubrir una superficie amplia con presupuesto reducido",
+        "Muy sencilla de manejar gracias a su menor peso"
+      ],
+      "cons": [
+        "Menor densidad y tacto más fino bajo las rodillas al jugar en el suelo",
+        "Sin la profundidad táctil del tallado 3D de Paco Home"
+      ],
+      "analysis": "Tapiso Kids cumple bien como alfombra funcional de batalla para evitar el contacto directo con gres frío. Sin embargo, por una diferencia habitual de solo 15 a 25 euros en medida de 120×170 cm, el salto en densidad, peso y confort de la Paco Home Estrellas 3D merece claramente la pena.",
+      "queryES": "Tapiso Kids alfombra infantil estrellas",
+      "queryUS": "Tapiso kids rug"
+    }
+  ],
+  "sections": [
+    {
+      "id": "relieve-3d-y-certificacion",
+      "heading": "Qué significa el relieve 3D tallado y por qué importa OEKO-TEX en un cuarto infantil",
+      "level": 2,
+      "paragraphs": [
+        "La textura característica de la Paco Home Kids Estrellas 3D se obtiene mediante contorno recortado (hand-carved): una vez tejida la pieza en telar mecánico de polipropileno, un operario perfila los bordes de cada estrella, luna o nube rebajando ligeramente el pelo. Eso crea una diferencia táctil muy agradable cuando los pequeños pasan la mano descalza o arrastran cochecitos por el suelo.",
+        "Igual de importante para tranquilidad de los padres es el sello STANDARD 100 by OEKO-TEX. Esta certificación verifica mediante análisis de laboratorio independientes que tanto el hilo de polipropileno como los tintes pastel carecen de niveles nocivos de formaldehído, metales pesados o plastificantes volátiles que podrían irritar la piel infantil."
+      ],
+      "bullets": [
+        "Fibra hidrófoba de polipropileno: repele manchas acuosas mejor que el algodón sin tratar.",
+        "Excelente amortiguación acústica cuando caen bloques de madera o juguetes rígidos.",
+        "Coloración estable que no destiñe con el paso de la luz natural suave."
+      ]
+    },
+    {
+      "id": "limpieza-sin-lavadora-trucos",
+      "heading": "Cómo limpiar manchas de rotulador, zumo o galleta sin meterla en la lavadora",
+      "level": 2,
+      "paragraphs": [
+        "El reverso de yute rígido aporta estabilidad y evita que la alfombra se arrugue como un mantel fino durante los juegos, pero impide la inmersión completa en lavadora. Por suerte, el polipropileno tolera muy bien la limpieza puntual doméstica.",
+        "Ante un derrame de leche, batido o zumo, seca primero con papel de cocina presionando sin restregar. Después limpia suavemente con una bayeta humedecida en agua tibia y unas gotas de jabón neutro o detergente enzimático si hay olor orgánico. Para migas escondidas en los surcos 3D, utiliza el accesorio estrecho del aspirador una vez a la semana siguiendo la línea de las estrellas."
+      ],
+      "callout": {
+        "label": "Si necesitas protección extra contra resbalones",
+        "text": "Aunque pesa bastante más que una alfombra lavable fina, sobre parquet pulido conviene añadir una malla fina antideslizante recortada 4 cm más pequeña para que los niños puedan correr sin desplazarla."
+      }
+    },
+    {
+      "id": "para-que-edad-conviene",
+      "heading": "¿Sirve para gateo de bebés o brilla más a partir de 2 años?",
+      "level": 2,
+      "paragraphs": [
+        "Es una duda habitual de familias primerizas. Para un bebé de 4 a 10 meses que pasa mucho tiempo boca abajo y babea o regurgita a diario, una alfombra acolchada impermeable de espuma XPE lavable en un segundo con bayeta resulta más higiénica y blanda frente a pequeñas caídas de cabeza.",
+        "En cambio, a partir de los 18 meses o 2 años —cuando la habitación evoluciona hacia zona de juegos simbólicos, cama infantil y lectura—, la Paco Home Kids Estrellas 3D toma ventaja porque aporta mucha mayor calidez decorativa, no se marca con las patas de la estantería y dura sin romperse hasta la adolescencia temprana."
+      ]
+    },
+    {
+      "id": "elegir-medida-y-formato-redondo",
+      "heading": "Qué medida elegir entre formato rectangular y versión redonda",
+      "level": 2,
+      "paragraphs": [
+        "Para dormitorios pequeños donde solo queda un pasillo lateral junto a la cama Montessori o cuna convertible, el tamaño de 120×170 cm (aprox. 4'×5'7\") resulta ideal para arropar el suelo de bajada sin invadir la apertura del armario. En habitaciones cuadradas amplias o cuartos de juegos compartidos, saltar a 160×230 cm (5'3\"×7'7\") crea una isla cómoda para que jueguen dos niños a la vez.",
+        "La versión redonda de Ø 120 cm o Ø 160 cm funciona especialmente bien en esquinas de lectura bajo un dosel de tela o junto a un baúl de peluches, suavizando las líneas rectas de cunas y cómodas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto sobre Paco Home Kids Estrellas 3D",
+    "paragraphs": [
+      "Paco Home Kids Estrellas 3D demuestra que no hace falta gastar una fortuna para vestir un dormitorio infantil con un tejido denso, agradable al tacto, certificado libre de tóxicos y muy resistente al trote cotidiano. Su gramaje cercano a los 2.850 g/m² la coloca claramente por delante de opciones de batalla más delgadas en confort térmico y durabilidad.",
+      "Solo conviene reconsiderarla si buscas obligatoriamente una pieza que entre en la lavadora doméstica por alergias intensas o accidentes constantes —en cuyo caso una Benuta Kids lavable o algodón sin yute resulta más práctica—, o si estás buscando la primera manta de gateo impermeable para un recién nacido."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede lavar la Paco Home Kids Estrellas 3D en lavadora?",
+      "answer": "No. Lleva base rígida de yute natural que podría encoger, ondularse o desprender adhesivo al sumergirse en agua. Debe limpiarse con aspirado frecuente y quitamanchas localizado o espuma en seco."
+    },
+    {
+      "question": "¿Desprende olor fuerte al desembalarla?",
+      "answer": "Al llegar enrollada en plástico protector puede percibirse un olor ligero a textil nuevo y yute durante las primeras 24 horas. Ventilar la habitación un día entero lo disipa por completo."
+    },
+    {
+      "question": "¿Es compatible con robots aspiradores?",
+      "answer": "Sí en modelos actuales con suficiente capacidad para superar un borde de 12 a 13 mm. Como el polipropileno es denso y compacto, los cepillos no suelen enredarse, aunque conviene comprobar que las esquinas estén fijas."
+    },
+    {
+      "question": "¿Funciona bien sobre suelo radiante?",
+      "answer": "Sí, el fabricante certifica compatibilidad con calefacción por suelo radiante manteniendo temperaturas domésticas moderadas, permitiendo que el calor atraviese la base de yute sin estropearla."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-acolchadas-plegables-bebe-gateo",
+    "mejores-alfombras-infantiles-lavables-habitacion",
+    "lorena-canals-abc-redonda-analisis"
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "id": 357,
+  "slug": "como-quitar-tinta-boligrafo-y-esmalte-alfombra",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "limpieza-cuidado-alfombras",
+  "title": "Cómo tratar tinta de bolígrafo y esmalte de uñas en alfombras",
+  "metaDescription": "Cómo quitar tinta de bolígrafo y esmalte de uñas de una alfombra paso a paso sin expandir la mancha ni quemar la fibra: alcohol, acetona y precauciones.",
+  "primaryKeyword": "quitar tinta bolígrafo alfombra",
+  "secondaryKeywords": [
+    "quitar tinta bolígrafo guía práctica",
+    "quitar tinta bolígrafo trucos casa",
+    "limpieza cuidado alfombras consejos",
+    "cuidados quitar tinta bolígrafo"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Aplicación localizada por goteo o toque",
+    "material": "Lana, algodón, poliéster y polipropileno",
+    "careOrBacking": "Alcohol 70–96° / sin acetona · Prohibido frotar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-09",
+  "publishedAt": "2027-04-09",
+  "updatedAt": "2027-04-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1054,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para quitar tinta de bolígrafo sin expandirla, presiona con papel seco y aplica alcohol isopropílico o de 70° sobre un paño blanco dando toques suaves de fuera hacia dentro. En esmalte de uñas, retira el exceso sin frotar, prueba un quitaesmalte sin acetona en una esquina oculta y transfiere el pigmento a toques antes de aclarar.",
+  "products": [
+    {
+      "name": "Dr. Beckmann Cepillo Limpia Alfombras 2 en 1 (650 ml)",
+      "badge": "Remate final antimanchas",
+      "bestFor": "Eliminar el halo residual después de levantar el pigmento de tinta o esmalte con disolvente suave.",
+      "materialSpec": "Fórmula con oxígeno activo sin cloro ni fosfatos",
+      "careSpec": "Dejar actuar 3 min y retirar con paño húmedo limpio",
+      "priceRange": "5 – 9 €/$",
+      "keySpecs": [
+        "Cabezal cepillo suave",
+        "No destiñe tintes estables"
+      ],
+      "pros": [
+        "Remata la limpieza evitando cercos amarillentos alrededor de la mancha tratada"
+      ],
+      "cons": [
+        "No disuelve por sí solo la resina seca del esmalte de uñas"
+      ],
+      "analysis": "Primero se extrae el pigmento oleoso o acrílico con alcohol o quitaesmalte seguro, y luego Dr. Beckmann unifica el tono final de la zona.",
+      "queryES": "Dr. Beckmann quitamanchas alfombras cepillo",
+      "queryUS": "Dr. Beckmann carpet stain remover brush"
+    },
+    {
+      "name": "Bissell SpotClean HydroSteam 3700N",
+      "badge": "Extracción en manchas grandes",
+      "bestFor": "Aclarar y extraer restos disueltos cuando el derrame de tinta o esmalte ocupa más de unos centímetros.",
+      "materialSpec": "Lava-aspiradora portátil de inyección y extracción",
+      "careSpec": "Solo usar agua fría/tibia para el aclarado final (no meter disolventes)",
+      "priceRange": "249 – 329 €/$",
+      "keySpecs": [
+        "Extrae líquido hacia el fondo",
+        "Evita aureolas de secado"
+      ],
+      "pros": [
+        "Impide que el pigmento diluido baje y vuelva a subir días después (efecto mecha)"
+      ],
+      "cons": [
+        "Jamás llenes el depósito con alcohol ni quitaesmalte inflamable"
+      ],
+      "analysis": "Cuando terminas de aflojar tinta con alcohol en paño, un enjuague rápido con agua clara y extracción deja el pelo limpio de verdad.",
+      "queryES": "Bissell SpotClean HydroSteam 3700N",
+      "queryUS": "Bissell SpotClean portable carpet cleaner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-no-frotar-y-prueba-previa",
+      "heading": "Por qué frotar convierte un punto de bolígrafo en una mancha enorme",
+      "level": 2,
+      "paragraphs": [
+        "Tanto la tinta de bolígrafo clásica (base aceite o alcohol) como el esmalte de uñas (polímero con resinas y pigmentos concentrados) se transfieren por disolución. Si echas líquido directo desde la botella o frotas en círculos con una servilleta, empujas el color hacia los lados y hacia el reverso de la alfombra creando un cerco cinco veces mayor imposible de ocultar.",
+        "Antes de tocar la mancha visible con cualquier producto, haz una prueba obligatoria en una esquina escondida bajo el sofá: humedece un bastoncillo de algodón y presiona cinco segundos sobre el pelo. Si el color original de la alfombra mancha el algodón o el hilo se endurece, detente y acude a limpieza profesional."
+      ],
+      "bullets": [
+        "Trabaja siempre con paños blancos limpios o papel de cocina sin dibujos para no transferir tintes.",
+        "Presiona desde el borde exterior hacia el centro para ir acorralando la tinta.",
+        "Ventila bien la estancia cuando utilices alcohol isopropílico o quitaesmalte."
+      ]
+    },
+    {
+      "id": "compatibilidad-disolventes-por-fibra",
+      "heading": "Qué disolvente usar según la mancha y el material de tu alfombra",
+      "level": 2,
+      "paragraphs": [
+        "El error más grave frente a un bote de esmalte volcado es usar acetona pura a ciegas: sobre fibras sintéticas de poliéster barato, rayón, viscosa o triacetato puede derretir literalmente el hilo dejándolo soldado como plástico duro."
+      ],
+      "table": {
+        "headers": [
+          "Mancha y fibra",
+          "Disolvente más seguro",
+          "Riesgo si usas acetona pura",
+          "Aclarado final"
+        ],
+        "rows": [
+          [
+            "Bolígrafo en poliéster/polipropileno",
+            "Alcohol isopropílico o 70° en paño",
+            "Riesgo bajo-medio (innecesaria)",
+            "Agua fría + jabón neutro"
+          ],
+          [
+            "Bolígrafo en lana o algodón",
+            "Alcohol 70° a toques muy secos",
+            "Puede resecar y desteñir",
+            "Paño húmedo bien escurrido"
+          ],
+          [
+            "Esmalte en sintético resistente",
+            "Quitaesmalte SIN acetona",
+            "Alto en viscosa/acetato (funde)",
+            "Agua fría y secado rápido"
+          ],
+          [
+            "Tinta o esmalte en yute / seda",
+            "Ningún casero agresivo",
+            "Daño irreversible",
+            "Solo tintorería especializada"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-tinta-y-esmalte",
+      "heading": "Técnica de transferencia a toques para ambos accidentes",
+      "level": 2,
+      "paragraphs": [
+        "Para tinta de bolígrafo: empapa una esquina de un paño blanco con alcohol (nunca viertas el chorro encima de la alfombra), presiona sobre el trazo durante cinco segundos sin deslizar y levanta verticalmente. Verás pasar la tinta azul o negra al trapo. Cambia siempre a una zona limpia del paño antes de volver a apoyar para no re-manchar.",
+        "Para esmalte de uñas fresco: recoge con cuidado la gota gruesa con el filo romo de una cuchara sin esparcirla. Si ya está medio seco, evita arrancarlo tirando de las fibras; ve reblandeciendo la costra superficial con bastoncillos humedecidos en quitaesmalte sin acetona, levantando capa por capa hasta llegar al fondo. Remata ambas limpiezas con un toque de agua fría y jabón neutro para eliminar olor y residuos químicos."
+      ],
+      "callout": {
+        "label": "Precaución crítica con lava-aspiradoras y calor",
+        "text": "Nunca metas alcohol ni quitaesmalte en el depósito de una lava-aspiradora (riesgo de dañar bombas y vapores inflamables), ni apliques secador caliente sobre restos de esmalte o tinta sin aclarar."
+      }
+    },
+    {
+      "id": "prevenir-manchas-en-zona-estudio",
+      "heading": "Diferencias con rotuladores escolares y cómo proteger la madera debajo",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de rayones de bolígrafo ocurren al lado de escritorios escolares y los botes de esmalte se vuelcan cerca de tocadores o sofás. En esas zonas compensa elegir una alfombra plana de polipropileno económico con dibujo jaspeado o un tapete protector transparente de policarbonato bajo el escritorio en lugar de exponer lana clara.",
+        "A diferencia de la tinta aceitosa de bolígrafo o del rotulador permanente, muchos rotuladores escolares infantiles tienen base acuosa: bastan agua fría y unas gotas de jabón neutro antes de recurrir a alcohol. Si en cambio tratas esmalte o tinta penetrante sobre una alfombra delgada apoyada en parquet, desliza antes una hoja gruesa de papel absorbente o bandeja plástica debajo para impedir que el disolvente traspase y marque el barniz de la madera.",
+        "Tras terminar el aclarado final, seca con un paño limpio presionando con el peso de la mano y coloca un libro envuelto en papel blanco durante una hora para extraer la humedad profunda hacia arriba."
+      ],
+      "bullets": [
+        "Nunca mezcles alcohol con lejía ni productos clorados en la misma mancha.",
+        "Guarda los envases de tinta y quitaesmalte cerrados lejos del borde de la mesa de centro.",
+        "Si tras dos rondas el esmalte sigue brillante, detente antes de abrir el hilo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Funciona la laca para el pelo para quitar tinta de bolígrafo en una alfombra?",
+      "answer": "Antiguamente funcionaba solo porque contenía mucho alcohol, pero las lacas actuales añaden polímeros fijadores y resinas que dejan la alfombra pegajosa atrapando polvo. Es mucho más limpio usar alcohol isopropílico o de 70° directamente sobre un paño."
+    },
+    {
+      "question": "¿Qué hago si la mancha de tinta ya lleva meses seca?",
+      "answer": "Suele seguir saliendo parcialmente con alcohol isopropílico a toques pacientes (varias tandas de paño limpio). Es posible que quede una sombra tenue que luego puedes atenuar aplicando un limpiador con oxígeno activo como Dr. Beckmann."
+    },
+    {
+      "question": "¿La acetona pura derrite todas las alfombras de poliéster?",
+      "answer": "No afecta por igual a todas: el polipropileno y el nailon la toleran mejor que el acetato o la viscosa, pero los revestimientos traseros de látex o los tintes impresos sí pueden dañarse. Por eso conviene probar primero sin acetona y siempre en una esquina oculta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-aspiradoras-lava-alfombras-tapicerias",
+    "mejores-quitamanchas-limpiadores-enzimaticos-alfombras",
+    "bissell-spotclean-hydrosteam-3700n-analisis-opiniones"
+  ]
+}

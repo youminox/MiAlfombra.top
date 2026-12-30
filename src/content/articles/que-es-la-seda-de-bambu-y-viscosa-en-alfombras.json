@@ -1,0 +1,190 @@
+{
+  "id": 253,
+  "slug": "que-es-la-seda-de-bambu-y-viscosa-en-alfombras",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-persas-vintage",
+  "title": "Seda de bambú y viscosa en alfombras: brillo y cuidados delicados",
+  "metaDescription": "Qué es la seda de bambú y la viscosa en alfombras frente a la seda natural: brillo, reacción al agua, tabla comparativa y cómo limpiarlas sin dañarlas.",
+  "primaryKeyword": "seda de bambú vs seda natural alfombra",
+  "secondaryKeywords": [
+    "seda de bambú guía práctica",
+    "seda de bambú trucos casa",
+    "alfombras persas vintage consejos",
+    "cuidados seda de bambú"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "160×230 a 240×340 cm (5'3\"×7'7\" – 7'10\"×11'2\")",
+    "material": "Viscosa, lyocell o seda de bambú",
+    "careOrBacking": "Solo limpieza en seco · Evitar agua"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "5 min de lectura",
+  "wordCount": 1027,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La seda de bambú y la viscosa son fibras semisintéticas de celulosa regenerada que imitan el brillo aterciopelado de la seda natural por una fracción del precio. Sin embargo, son mucho más frágiles ante la humedad: un derrame de agua o un limpiador húmedo puede endurecerlas, amarillearlas y dejar cercos permanentes. Conviene reservarlas para dormitorios o zonas de poco tránsito.",
+  "products": [
+    {
+      "name": "Loloi II Layla Olive / Charcoal",
+      "badge": "Alternativa práctica",
+      "bestFor": "Conseguir estética persa con reflejos sedosos sin sufrir la extrema delicadeza de la viscosa.",
+      "materialSpec": "100% poliéster de bajo relieve",
+      "careSpec": "Tolera limpieza puntual con paño húmedo",
+      "priceRange": "95 – 240 €/$",
+      "keySpecs": [
+        "Sin riesgo de cercos por agua",
+        "Perfil bajo antidesgaste"
+      ],
+      "pros": [
+        "Mucho más segura en hogares con niños, café o mascotas"
+      ],
+      "cons": [
+        "No reproduce exactamente el tacto frío y cambiante de la celulosa real"
+      ],
+      "analysis": "Si te atrae el juego de luces claro-oscuro de una alfombra de viscosa pero no quieres vivir pendiente de cada vaso de agua, el poliéster estampado vintage imita esa profundidad cromática sin el estrés de la fibra celulósica.",
+      "queryES": "Loloi II Layla alfombra vintage",
+      "queryUS": "Loloi II Layla vintage area rug"
+    },
+    {
+      "name": "Safavieh Adirondack ADR108",
+      "badge": "Resistencia diaria",
+      "bestFor": "Salones muy transitados que buscan dibujo medallón clásico sin manchas por humedad.",
+      "materialSpec": "Polipropileno, yute y poliéster",
+      "careSpec": "Aspirado regular y jabón neutro localizado",
+      "priceRange": "80 – 220 €/$",
+      "keySpecs": [
+        "Certificación OEKO-TEX",
+        "Altura aprox. 9,5 mm"
+      ],
+      "pros": [
+        "Soporta pisadas intensas y no se vuelve rígida tras limpiar una gota"
+      ],
+      "cons": [
+        "Brillo más discreto que la seda de bambú"
+      ],
+      "analysis": "Frente a la fragilidad estructural de la viscosa pura, la mezcla sintética de Safavieh ofrece un acabado ligeramente satinado en los trazos claros pero soporta sin problemas la rutina de una sala familiar.",
+      "queryES": "Safavieh Adirondack ADR108 alfombra",
+      "queryUS": "Safavieh Adirondack ADR108 rug"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-se-fabrica-la-seda-de-bambu",
+      "heading": "Qué es realmente la seda de bambú (y por qué es un tipo de viscosa)",
+      "level": 2,
+      "paragraphs": [
+        "El nombre comercial «seda de bambú» suele llevar a confusión en tiendas de decoración. No procede de ningún gusano de seda ni es un tejido natural sin procesar: se trata de rayón o viscosa obtenida al disolver químicamente pulpa de bambú para convertirla en filamentos brillantes. Por su parte, la viscosa convencional suele partir de celulosa de haya, pino o eucalipto mediante un proceso muy similar.",
+        "Cuando el vendedor anuncia «seda artificial», «art silk» o «Tencel/lyocell», habla de la misma familia de fibras regeneradas. El lyocell o Tencel se hila en un circuito químico más limpio y ofrece algo más de resistencia en húmedo, pero sigue lejos de la tenacidad natural de la lana o de la auténtica seda de morera."
+      ]
+    },
+    {
+      "id": "comparativa-seda-bambu-viscosa-natural",
+      "heading": "Seda natural vs seda de bambú vs viscosa vs poliéster sedoso",
+      "level": 2,
+      "paragraphs": [
+        "Compara en esta tabla cómo reacciona cada fibra brillante ante el roce diario, los líquidos accidentales y la inversión aproximada en una pieza de salón de 200×300 cm (6'7\"×9'10\")."
+      ],
+      "table": {
+        "headers": [
+          "Característica",
+          "Seda natural",
+          "Seda de bambú / Lyocell",
+          "Viscosa estándar",
+          "Poliéster efecto seda"
+        ],
+        "rows": [
+          [
+            "Origen de la fibra",
+            "Proteína natural (gusano)",
+            "Celulosa de bambú / eucalipto",
+            "Celulosa de madera",
+            "Polímero sintético"
+          ],
+          [
+            "Brillo direccional",
+            "Profundo y orgánico",
+            "Alto y aterciopelado",
+            "Muy alto y especular",
+            "Moderado, más uniforme"
+          ],
+          [
+            "Resistencia al agua",
+            "Media (pierde brillo si se satura)",
+            "Baja (riesgo de cercos)",
+            "Muy baja (se endurece)",
+            "Alta"
+          ],
+          [
+            "Resistencia al roce",
+            "Alta si el nudo es denso",
+            "Media-baja (se aplasta)",
+            "Baja (pierde pelo pronto)",
+            "Alta"
+          ],
+          [
+            "Precio orientativo 200×300 cm",
+            "2.500 – 10.000+ €/$",
+            "550 – 1.800 €/$",
+            "250 – 900 €/$",
+            "90 – 320 €/$"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-el-agua-deja-cercos-amarillos",
+      "heading": "Por qué un simple vaso de agua puede estropear una alfombra de viscosa",
+      "level": 2,
+      "paragraphs": [
+        "La celulosa regenerada absorbe agua con una rapidez extrema y, al mojarse, pierde hasta la mitad de su resistencia mecánica. Los filamentos se hinchan, se retuercen y cambian su ángulo respecto a la luz: cuando se secan, la zona queda rígida, apelmazada y con aspecto sucio o amarillento aunque el líquido fuera agua mineral limpia.",
+        "Otro fenómeno típico es el cambio de tono por dirección de pisada (efecto sombreado o «shading»). Dependiendo de hacia dónde mire el pelo tras caminar o pasar el aspirador, la misma alfombra puede parecer beige plateado desde la puerta y gris topo oscuro desde el sofá. No es un defecto de fábrica, sino una propiedad óptica intrínseca de la fibra."
+      ],
+      "callout": {
+        "label": "Prohibición absoluta en viscosa y bambú",
+        "text": "Jamás uses vaporetas, máquinas de inyección-extracción domésticas, sprays quitamanchas alcalinos ni trucos caseros con bicarbonato húmedo o vinagre sobre viscosa: fijarán el cerco y abrirán las puntas del hilo."
+      }
+    },
+    {
+      "id": "protocolo-limpieza-y-donde-colocarla",
+      "heading": "Cómo cuidarla correctamente y en qué habitaciones sí funciona",
+      "level": 2,
+      "paragraphs": [
+        "Estas alfombras lucen espectaculares en dormitorios principales de adultos, vestidores o salones de lectura donde se entra descalzo y no se come ni se sirve café. En comedores, recibidores húmedos o cuartos infantiles terminan envejeciendo mal en menos de un año.",
+        "Para el mantenimiento semanal usa un aspirador de potencia media únicamente con boquilla lisa sin cepillo rotatorio y pasa siempre en el sentido del pelo para evitar tirones y pelusa flotante. Si cae un líquido accidental, seca de inmediato presionando papel absorbente blanco sin frotar, peina suavemente la fibra aún ligeramente húmeda con un cepillo de cerdas blandas y sécala con aire frío de ventilador. Ante manchas de vino, grasa o mascotas, acude directamente a una tintorería especializada en limpieza en seco con solventes seguros o espuma seca controlada."
+      ],
+      "bullets": [
+        "Aplica una rotación semestral de 180 grados para que el tráfico y la luz solar no marquen zonas mates permanentes.",
+        "Solicita un tratamiento protector antimanchas hidrofugante de fábrica o profesional si decides usarla en un salón.",
+        "Busca mezclas de 70% lana con 30% seda de bambú si quieres conservar brillo localizado con el aguante diario de la lana."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cómo saber si una alfombra tiene viscosa o seda natural sin etiqueta?",
+      "answer": "La seda natural ofrece un brillo sutil que nunca resulta excesivamente plateado y se recupera bien al frotar suavemente la yema del dedo; la viscosa suele sentirse fría, pesada, extremadamente sedosa y si cae una microgota de agua deja la fibra ligeramente acartonada."
+    },
+    {
+      "question": "¿Es normal que una alfombra de viscosa nueva suelte mucha pelusa?",
+      "answer": "Sí, especialmente en alfombras tejidas a mano (hand-tufted), donde las fibras cortadas sobrantes emergen durante los primeros dos o tres meses. Aspira con boquilla lisa sin batidor para retirarlas poco a poco."
+    },
+    {
+      "question": "¿Puedo poner un protector de silla de oficina sobre seda de bambú?",
+      "answer": "No es recomendable, ya que la presión repetida de las ruedas y el roce de los tacos inferiores aplastarán los filamentos celulósicos dejando marcas irreversibles."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-persas-orientales-amazon",
+    "mejores-alfombras-vintage-desgastadas-salon",
+    "loloi-ii-layla-olive-charcoal-analisis"
+  ]
+}

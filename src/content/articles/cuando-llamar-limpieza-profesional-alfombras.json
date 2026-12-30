@@ -1,0 +1,166 @@
+{
+  "id": 360,
+  "slug": "cuando-llamar-limpieza-profesional-alfombras",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "limpieza-cuidado-alfombras",
+  "title": "Cuándo compensa llevar una alfombra a limpieza profesional",
+  "metaDescription": "Guía para saber cuándo compensa llevar una alfombra a tintorería profesional frente a limpiarla en casa: materiales delicados, olores, costes y frecuencia.",
+  "primaryKeyword": "cuándo lavar alfombra en tintorería",
+  "secondaryKeywords": [
+    "cuándo lavar alfombra guía práctica",
+    "cuándo lavar alfombra trucos casa",
+    "limpieza cuidado alfombras consejos",
+    "cuidados cuándo lavar alfombra"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Piezas 160×230 cm en adelante o artesanales",
+    "material": "Lana persa, seda, viscosa y pelo largo",
+    "careOrBacking": "Inmersión / limpieza en seco especializada"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-29",
+  "publishedAt": "2027-04-29",
+  "updatedAt": "2027-04-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 996,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Compensa llevar una alfombra a limpieza profesional cuando es de lana anudada, seda, viscosa o yute valioso, mide más de 200×300 cm, sufrió inundación o plaga de polillas, o mantiene olores profundos de orina de mascota tras limpiar en casa. En sintéticas económicas de menos de 100 €/$, suele salir más rentable el cuidado doméstico.",
+  "products": [
+    {
+      "name": "BISSELL SpotClean HydroSteam 3700N",
+      "badge": "Alternativa para mantenimiento doméstico",
+      "bestFor": "Alargar los intervalos entre tintorerías en alfombras sintéticas de salón, sofás y escaleras con manchas frecuentes.",
+      "dimensionsSpec": "Portátil compacto · 5,9 kg",
+      "materialSpec": "Inyección-extracción doméstica con vapor",
+      "pileSpec": "Sintéticas y tapicerías resistentes al calor",
+      "careSpec": "No usar en lana fina, seda ni viscosa",
+      "priceRange": "250 – 330 €/$",
+      "keySpecs": [
+        "Limpieza localizada ágil",
+        "Secado rápido en modo vapor",
+        "Ahorra visitas anuales en piezas sintéticas"
+      ],
+      "pros": [
+        "Se amortiza en dos o tres limpiezas frente a servicios profesionales a domicilio en piezas modernas"
+      ],
+      "cons": [
+        "No sustituye el lavado por inmersión en alfombras persas de colección"
+      ],
+      "analysis": "Reservar la tintorería especializada únicamente para tus piezas naturales valiosas y gestionar las alfombras sintéticas de uso diario en casa con una máquina de extracción propia optimiza muchísimo el presupuesto familiar.",
+      "queryES": "BISSELL SpotClean HydroSteam 3700N",
+      "queryUS": "BISSELL SpotClean HydroSteam"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-taller-vs-casa",
+      "heading": "Qué hace un taller especializado que no puedes replicar en casa",
+      "level": 2,
+      "paragraphs": [
+        "Una buena tintorería de alfombras no se limita a pasar una máquina de alquiler más potente. El proceso comienza con una sacudida mecánica o mesa vibradora que extrae kilos de arena invisible alojada en la raíz del nudo —algo que ningún aspirador doméstico logra en piezas densas—. Después comprueban la solidez de los tintes vegetales para evitar migraciones de color.",
+        "Por último, lavan por inmersión controlada o espuma seca según la fibra, enjuagan sin dejar restos pegajosos y secan en cámara ventilada con temperatura y humedad reguladas. En una alfombra persa de lana o en una pieza con orina de mascota profunda, ese aclarado total y secado rápido marca la diferencia entre salvarla o pudrir la urdimbre de algodón."
+      ]
+    },
+    {
+      "id": "matriz-decision-tintoreria",
+      "heading": "Cuándo llamar al profesional y cuándo resolverlo tú mismo",
+      "level": 2,
+      "paragraphs": [
+        "Cruza el valor de tu alfombra con la gravedad del problema para decidir sin gastar de más ni arriesgar piezas heredadas."
+      ],
+      "table": {
+        "headers": [
+          "Situación / Tipo de alfombra",
+          "¿Profesional o casa?",
+          "Motivo principal",
+          "Frecuencia sugerida"
+        ],
+        "rows": [
+          [
+            "Alfombra persa, oriental o seda/viscosa",
+            "Siempre profesional",
+            "Riesgo alto de desteñido, encogimiento o daño irreversible",
+            "Cada 2 – 4 años"
+          ],
+          [
+            "Orina de mascota penetrada en base",
+            "Profesional (si persiste olor)",
+            "Exige lavado profundo neutralizador de la urdimbre",
+            "Cuando ocurra incidente grave"
+          ],
+          [
+            "Inundación, humo de incendio o moho",
+            "Profesional urgente",
+            "Secado rápido deshumidificado y desinfección real",
+            "Inmediato (<48 h)"
+          ],
+          [
+            "Polipropileno / poliéster (<100–120 €/$)",
+            "En casa (máquina o espuma)",
+            "El coste del taller iguala casi una alfombra nueva",
+            "Anual en casa"
+          ],
+          [
+            "Algodón lavable (140×200 cm sin base)",
+            "En casa / lavandería 14 kg",
+            "Diseñada expresamente para tambor a 30 °C",
+            "Cada 2 – 6 meses"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "regla-del-coste-proporcional",
+      "heading": "La regla matemática rápida para no pagar más que la alfombra",
+      "level": 2,
+      "paragraphs": [
+        "En España y buena parte de Latinoamérica, el lavado profesional en taller oscila habitualmente entre 12 y 28 €/$ por metro cuadrado (más recogida y entrega si la pieza es grande, y tarifas superiores en seda o viscosa). Eso sitúa el lavado de un formato clásico de 160×230 cm (3,68 m²) entre unos 45 y 105 €/$, y el de una 200×300 cm (6 m²) entre 75 y 165 €/$ según la ciudad y el estado.",
+        "La regla práctica es sencilla: si el presupuesto del taller supera el 40% o 50% del precio de compra de una alfombra sintética normal que ya lleva varios años de uso, suele compensar más hacer una limpieza doméstica aceptable y ahorrar ese importe para renovarla cuando toque. Si hablamos de lana buena, piezas vintage auténticas o recuerdos familiares, la tintorería es siempre una inversión rentable."
+      ],
+      "callout": {
+        "label": "Tres preguntas antes de entregar tu alfombra",
+        "text": "Pregunta siempre si limpian realmente con recogida en taller especializado (no en lavadora industrial común), si hacen prueba previa de tinte en colores oscuros y si el secado se realiza en horizontal con control de humedad."
+      }
+    },
+    {
+      "id": "como-preparar-y-senales-alerta",
+      "heading": "Señales claras de que tu alfombra pide una limpieza a fondo este mes",
+      "level": 2,
+      "paragraphs": [
+        "No hace falta esperar a un desastre visible. Hay cuatro pistas sensoriales muy claras: cuando los flecos naturales antes marfil se han vuelto grises, cuando al pisar sientes una textura ligeramente pegajosa (restos viejos de champú mal aclarado), cuando reaparece un olor agrio los días de lluvia o humedad ambiental, y cuando las zonas junto al sofá pierden definición incluso después de aspirar despacio.",
+        "Al entregar la pieza, pide por escrito los desperfectos previos —flecos rotos, deshilachados o decoloraciones solares— para que valoren si conviene un simple ribeteado o refuerzo antes del lavado. Muchas veces un lavado profesional seguido de una pequeña reparación del borde alarga la vida de una buena pieza otros quince años."
+      ],
+      "bullets": [
+        "No envuelvas una alfombra húmeda en plástico esperando al repartidor: en 24 horas puede aparecer moho.",
+        "Si hay sospecha de polillas (pequeños agujeros o tubos blancos tras el sofá), avisa antes de que la introduzcan al taller.",
+        "En hogares con alergias severas al polvo o mascotas, un ciclo profesional cada 12–18 meses en alfombras gruesas mejora notablemente la calidad del aire."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Conviene la limpieza a domicilio o llevar la alfombra al taller?",
+      "answer": "En piezas pequeñas o medias muy delicadas (lana anudada, seda, olores profundos de mascota), el taller siempre logra mejores resultados porque permite enjuague completo y secado controlado sin arriesgar el parquet debajo. A domicilio resulta práctico solo para moquetas fijas o piezas sintéticas gigantes."
+    },
+    {
+      "question": "¿Pueden quitar todas las manchas viejas en una tintorería profesional?",
+      "answer": "No existe garantía del 100% en manchas antiguas de lejía (es pérdida química de color), tinta permanente, orina oxidada durante meses o tintes de vino fijados con agua caliente. Un profesional honesto te advertirá antes de empezar."
+    },
+    {
+      "question": "¿Cuánto tarda habitualmente la devolución tras el lavado en taller?",
+      "answer": "Entre cinco y diez días hábiles según la estación del año (en primavera y otoño suelen acumular más encargos) y el grosor de la fibra, ya que el secado lento controlado es clave para no encoger la base."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-aspiradoras-lava-alfombras-tapicerias",
+    "mejores-quitamanchas-limpiadores-enzimaticos-alfombras",
+    "bissell-spotclean-hydrosteam-3700n-analisis-opiniones"
+  ]
+}

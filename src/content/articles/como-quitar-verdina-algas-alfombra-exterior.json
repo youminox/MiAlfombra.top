@@ -1,0 +1,180 @@
+{
+  "id": 306,
+  "slug": "como-quitar-verdina-algas-alfombra-exterior",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-exterior-oficina",
+  "title": "Cómo eliminar manchas verdes y verdín en alfombras de patio",
+  "metaDescription": "Descubre cómo eliminar manchas verdes, verdín y algas de una alfombra de exterior sin dañar el color: remedios seguros, cepillado y secado.",
+  "primaryKeyword": "quitar verdín alfombra exterior",
+  "secondaryKeywords": [
+    "quitar verdín alfombra guía práctica",
+    "quitar verdín alfombra trucos casa",
+    "alfombras exterior oficina consejos",
+    "cuidados quitar verdín alfombra"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Todas las tallas de patio",
+    "material": "Polipropileno plano y PET reciclado",
+    "careOrBacking": "Cepillo medio · Secado solar total"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "5 min de lectura",
+  "wordCount": 1047,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para eliminar verdín y algas de una alfombra de exterior sin decolorarla, barre primero la suciedad seca, aplica una mezcla a partes iguales de agua tibia y vinagre blanco con unas gotas de jabón neutro, frota con cepillo de cerdas medias siguiendo la trama, deja actuar veinte minutos, aclara con manguera abundante y sécala al sol por ambas caras.",
+  "products": [
+    {
+      "name": "Cepillo de Raíz / Cerdas Medias con Mango Largo",
+      "badge": "Herramienta clave sin agachar la espalda",
+      "bestFor": "Desincrustar algas secas y barro pegado en alfombras grandes de terraza de polipropileno.",
+      "materialSpec": "Cerdas sintéticas de dureza media + madera o aluminio",
+      "careSpec": "Enjuagar tras cada uso",
+      "priceRange": "12 – 22 €/$",
+      "keySpecs": [
+        "No levanta hilos del tejido plano",
+        "Permite frotar de pie con firmeza"
+      ],
+      "pros": [
+        "Ahorra esfuerzo físico y llega al interior de las ranuras trenzadas"
+      ],
+      "cons": [
+        "No usar cerdas metálicas que desgarran el plástico"
+      ],
+      "analysis": "Un cepillo firme pero no abrasivo multiplica la eficacia del vinagre o jabón en exteriores húmedos.",
+      "queryES": "cepillo suelos exterior cerdas medias mango",
+      "queryUS": "outdoor deck scrub brush long handle"
+    },
+    {
+      "name": "HG Limpiador de Verdín / Exterior (Sin Cloro)",
+      "badge": "Refuerzo para manchas rebeldes",
+      "bestFor": "Alfombras sintéticas en terrazas muy sombrías donde el verdín lleva meses incrustado.",
+      "materialSpec": "Fórmula biodegradable anti-algas para patio",
+      "careSpec": "Diluir según etiqueta y aclarar con agua",
+      "priceRange": "9 – 16 €/$",
+      "keySpecs": [
+        "Acción prolongada en suelos porosos",
+        "Seguro sobre piedra, madera y sintéticos"
+      ],
+      "pros": [
+        "Rinde más frente a musgos persistentes que el vinagre solo"
+      ],
+      "cons": [
+        "Asegurar aclarado total si juegan mascotas o niños"
+      ],
+      "analysis": "Úsalo únicamente tras probar primero en una esquina y comprobar que la etiqueta no contenga cloro agresivo.",
+      "queryES": "HG eliminador verdin algas exterior",
+      "queryUS": "outdoor mold algae remover fabric safe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-aparece-verdin-en-patios",
+      "heading": "Por qué aparece el verdín y el moho incluso en alfombras 'impermeables'",
+      "level": 2,
+      "paragraphs": [
+        "El polipropileno no absorbe agua ni se pudre por dentro, pero eso no lo hace inmune a la biología. Cuando una alfombra de patio queda bajo sombra húmeda, rodeada de macetas que drenan tierra o acumula polen y hojas podridas entre los nudos, las esporas de algas y musgo encuentran un sustrato perfecto para agarrarse y teñir de verde la superficie.",
+        "Por eso, quitar verdín alfombra exterior no consiste únicamente en borrar la mancha verde visible, sino en arrancar las esporas orgánicas atrapadas en el reverso y dejar que el aire y la radiación solar sequen por completo ambos lados."
+      ],
+      "bullets": [
+        "Las zonas bajo mesas de jardín y maceteros pesados son los focos más rápidos de algas.",
+        "El invierno húmedo con hojas caídas multiplica el riesgo si la alfombra permanece extendida.",
+        "El olor a tierra mojada desaparece en cuanto mueren las esporas con vinagre o peróxido."
+      ]
+    },
+    {
+      "id": "metodo-exacto-segun-material-exterior",
+      "heading": "Qué solución utilizar según el tipo de alfombra exterior",
+      "level": 2,
+      "paragraphs": [
+        "No todas las terrazas usan la misma fibra: una estera de tubos de plástico aguanta mucho más que una alfombra exterior de aspecto textil con pelo corto o una de sisal sintético."
+      ],
+      "table": {
+        "headers": [
+          "Tipo de alfombra",
+          "Limpiador seguro",
+          "¿Hidrolimpiadora?",
+          "Secado correcto"
+        ],
+        "rows": [
+          [
+            "Polipropileno plano / camping",
+            "Vinagre 1:1 + jabón neutro",
+            "Sí (presión baja a 40 cm)",
+            "Colgada sobre valla al sol"
+          ],
+          [
+            "PET reciclado / textil boho",
+            "Agua tibia + jabón o peróxido suave",
+            "Evitar chorro fuerte",
+            "Vertical o inclinada al viento"
+          ],
+          [
+            "Yute o fibra natural (bajo porche)",
+            "Mínima humedad · Cepillo seco",
+            "No (deforma y mancha)",
+            "Sombra seca con ventilación"
+          ],
+          [
+            "Césped artificial / moqueta exterior",
+            "Anti-algas sin cloro diluido",
+            "Solo boquilla ancha suave",
+            "Al aire libre hasta base seca"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "precaucion-con-lejia-e-hidrolimpiadora",
+      "heading": "Por qué evitar lejía pura y chorros a máxima presión",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la lejía mata las algas con rapidez, en alfombras de patio suele provocar dos desastres: cerco decolorado irreversible en tonos terracota, verde o azul marino, y residuo corrosivo para las patas metálicas del mobiliario o plantas cercanas. En polipropileno virgen teñido en masa existe algo más de margen, pero solo con dilución mínima (una parte de lejía por diez de agua) y nunca como primera opción.",
+        "Igual cuidado requiere la hidrolimpiadora tipo Kärcher: acercar la lanza giratoria a diez centímetros abre el trenzado, deshilacha el ribete termosellado y convierte una mancha temporal en una rotura definitiva. Mantén siempre la boquilla en abanico a más de 40 cm."
+      ],
+      "callout": {
+        "label": "Truco definitivo para evitar que vuelva",
+        "text": "Después de aclarar y secar por completo el reverso, coloca la alfombra sobre suelo totalmente limpio (no sobre restos verdes del suelo de barro o madera) y elévala del pavimento con dos listones o retírala enrollada durante los meses más lluviosos."
+      }
+    },
+    {
+      "id": "secado-en-ambas-caras-y-prevencion",
+      "heading": "El paso decisivo que alarga dos veranos más tu alfombra de terraza",
+      "level": 2,
+      "paragraphs": [
+        "El verdín regresa en menos de tres semanas si vuelves a extender la pieza húmeda por abajo sobre unas baldosas frías. Cuélgala siempre sobre una barandilla, respaldo de sillas o tendedero exterior de modo que el aire circule por ambas caras durante todo un día soleado.",
+        "Además, cambiar de posición las macetas una vez al mes y barrer las hojas secas tras los días de viento corta de raíz el alimento que permite crecer a las algas en balcones y jardines.",
+        "Ten en cuenta también el drenaje del pavimento inferior. Sobre tarima exterior de madera o suelos cerámicos con pendiente suave, el agua de riego o lluvia escurre rápido y el verdín tarda meses en aparecer. En patios de cemento poroso o terrazas sin inclinación donde se forman pequeños charcos, conviene elegir siempre alfombras de pajilla trenzada de trama hueca en lugar de tejidos planos tupidos para reducir la humedad retenida.",
+        "Si el verdín ha aparecido solo en una esquina cercana a la manguera o al desagüe del aire acondicionado, puedes actuar de forma localizada sin frotar toda la pieza. Aplica la mezcla tibia de agua y vinagre con un pulverizador, cepilla suavemente la zona afectada y aclara hacia fuera del borde para evitar que la suciedad verde corra hacia las partes limpias."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El vinagre blanco puede dañar el color de una alfombra de polipropileno?",
+      "answer": "No. El polipropileno teñido en masa resiste perfectamente la acidez suave del vinagre diluido al 50% con agua tibia sin perder brillo ni tonalidad."
+    },
+    {
+      "question": "¿Se puede usar agua oxigenada si el verdín dejó una sombra verde pálida?",
+      "answer": "En tonos claros o crema, el agua oxigenada doméstica (3%) aplicada tras el lavado ayuda a aclarar la mancha residual orgánica sin la agresividad del cloro; realiza siempre una prueba previa en un borde."
+    },
+    {
+      "question": "¿Cada cuánto tiempo conviene lavar la alfombra de la terraza en verano?",
+      "answer": "Con un barrido semanal y un manguerazo ligero al mes suele mantenerse impecable. Una limpieza profunda con vinagre y cepillo al inicio y al final de la temporada evita acumulaciones persistentes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-exterior-impermeables-terraza-jardin",
+    "mejores-alfombras-protectoras-silla-oficina-parquet",
+    "safavieh-courtyard-cy6258-exterior-analisis"
+  ]
+}

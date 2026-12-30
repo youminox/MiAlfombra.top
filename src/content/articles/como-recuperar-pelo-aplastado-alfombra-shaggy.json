@@ -1,0 +1,150 @@
+{
+  "id": 228,
+  "slug": "como-recuperar-pelo-aplastado-alfombra-shaggy",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-dormitorio-pelo-largo",
+  "title": "Cómo levantar el pelo aplastado por muebles con hielo y vapor",
+  "metaDescription": "Aprende a recuperar el pelo aplastado de una alfombra shaggy o de lana usando hielo y vapor sin quemar la fibra: tiempos, peinado y qué trucos evitar.",
+  "primaryKeyword": "recuperar pelo aplastado alfombra",
+  "secondaryKeywords": [
+    "recuperar pelo aplastado guía práctica",
+    "recuperar pelo aplastado trucos casa",
+    "alfombras dormitorio pelo largo consejos",
+    "cuidados recuperar pelo aplastado"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Pelo medio a shaggy (12 – 50 mm)",
+    "material": "Lana, nailon, poliéster y polipropileno",
+    "careOrBacking": "Hielo lento o vapor a distancia"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para levantar las marcas de patas pesadas en una alfombra, el método más seguro es el hielo: coloca un cubito sobre cada hendidura y deja que se derrita lentamente durante 4 a 6 horas mientras las fibras absorben humedad y recuperan elasticidad. Luego absorbe el agua sobrante con una toalla seca y levanta los mechones con un tenedor o cuchara sin punta.",
+  "products": [
+    {
+      "name": "Rowenta Access Steam / Plancha vapor vertical",
+      "badge": "Método vapor controlado",
+      "bestFor": "Zonas grandes aplastadas en alfombras de lana y nailon donde el hielo tarda demasiado.",
+      "materialSpec": "Vapor continuo ~25–30 g/min",
+      "careSpec": "Mantener a 8–10 cm de la fibra",
+      "priceRange": "42 – 79 €/$",
+      "keySpecs": ["Sin contacto de suela caliente", "Calentamiento en 40 s"],
+      "pros": ["Controla mucho mejor la distancia térmica que una plancha horizontal"],
+      "cons": ["No se debe acercar a menos de 5 cm en polipropileno de bajo punto de fusión"],
+      "analysis": "El vapor vertical libera la tensión interna del pelo comprimido durante meses; resulta rapidísimo cuando reorganizas el salón completo y aparecen cuatro marcas a la vez.",
+      "queryES": "Rowenta plancha vapor vertical",
+      "queryUS": "Conair Turbo ExtremeSteam handheld steamer"
+    },
+    {
+      "name": "Safavieh Carpet Rake / Rastrillo de goma",
+      "badge": "Peinado recuperador",
+      "bestFor": "Devolver volumen a senderos completos de paso en alfombras shaggy densas.",
+      "materialSpec": "Cerdas elásticas de silicona/TPR",
+      "careSpec": "Uso en seco o ligeramente húmedo",
+      "priceRange": "15 – 28 €/$",
+      "keySpecs": ["Dientes anchos anti-enganchón", "Mango telescópico"],
+      "pros": ["Separa mechones apelmazados sin arrancar fibras de la base"],
+      "cons": ["No sustituye al aspirado previo de arena fina"],
+      "analysis": "Pasar un rastrillo de goma justo después del secado del hielo o del vapor permite fijar la orientación vertical del pelo mientras aún conserva algo de flexibilidad.",
+      "queryES": "rastrillo cepillo alfombra pelo largo goma",
+      "queryUS": "carpet rake brush for shag rugs"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-detras-del-aplastamiento",
+      "heading": "Por qué se quedan hendiduras bajo las patas del sofá y la cama",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un sofá de 90 kilos o un somier de madera descarga su peso sobre cuatro patas estrechas de 4×4 cm, la presión supera fácilmente los 1,4 kg/cm². Con el paso de las semanas, las fibras se doblan sobre sí mismas y quedan bloqueadas en esa postura por una combinación de memoria mecánica y micro-puentes de humedad ambiental.",
+        "La capacidad de rebote depende directamente de la resiliencia del polímero o proteína textil. La lana natural y el nailon recuperan casi todo su volumen en cuanto recuperan hidratación o calor suave. El poliéster y el polipropileno sufren una fatiga algo mayor tras años de compresión, mientras que la viscosa y el bambú pueden perder su brillo original si se mojan en exceso durante el proceso de levantado."
+      ]
+    },
+    {
+      "id": "hielo-vs-vapor-comparativa-materiales",
+      "heading": "Hielo frente a vapor: qué método elegir según el tipo de alfombra",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos trucos persiguen relajar el enlace interno de la fibra doblada, no reaccionan igual sobre todos los materiales ni sobre todas las superficies de suelo. Esta comparativa te evita dañar el parquet o fundir accidentalmente un pelo sintético."
+      ],
+      "table": {
+        "headers": ["Material de alfombra", "Método recomendado", "Tiempo o distancia", "Riesgo si abusas", "Herramienta de peinado"],
+        "rows": [
+          ["Lana 100 % natural", "Hielo lento o vapor suave", "Hielo 4–6 h · vapor a 8 cm", "Encogimiento con calor alto", "Tenedor o cepillo blando"],
+          ["Nailon (poliamida)", "Vapor vertical o plancha con paño", "10–15 s a 5 cm", "Muy bajo (alta memoria)", "Cuchara o rastrillo suave"],
+          ["Polipropileno (shaggy)", "Hielo preferentemente", "Hielo 3–5 h en plato pequeño", "Fusión de puntas (>140 °C)", "Dedos o rastrillo de goma"],
+          ["Poliéster / Microfibra", "Hielo o vapor muy suave", "Hielo 4–6 h · toalla húmeda", "Apelmazamiento si rozas metal", "Cepillo de púas anchas"],
+          ["Viscosa / Seda artificial", "Seco + masaje manual (sin hielo)", "Solo aire y cepillado leve", "Cercos oscuros y rigidez", "Paño microfibra seco"]
+        ]
+      }
+    },
+    {
+      "id": "tecnica-del-hielo-paso-a-paso",
+      "heading": "Cómo ejecutar la técnica del cubito de hielo sin mojar el parquet",
+      "level": 2,
+      "paragraphs": [
+        "La ventaja del hielo frente a echar agua directamente con un vaso es la dosificación por goteo. Cada mililitro tarda horas en fundirse, de modo que la fibra lo absorbe por capilaridad desde la punta hasta el cuello sin saturar de golpe el adhesivo inferior.",
+        "Antes de empezar, coloca una bandeja fina de plástico o una lámina de film transparente debajo de la alfombra si descansa sobre tarima laminada, madera aceitada o parquet antiguo. Así previenes marcas de humedad en las juntas aunque la pieza sea fina."
+      ],
+      "bullets": [
+        "Coloca un cubito estándar (unos 20–30 ml) en marcas pequeñas de sillas o dos cubitos juntos en huellas profundas de sofá.",
+        "Deja que se derrita por completo sin aplastarlo ni acelerarlo con secador caliente (entre 4 y 6 horas a temperatura ambiente).",
+        "Presiona con papel de cocina o una toalla blanca para absorber el exceso superficial de agua fría.",
+        "Con la fibra todavía húmeda y flexible, levanta los mechones tirando suavemente hacia arriba con las púas de un tenedor, una moneda de canto o el dorso de una cuchara."
+      ]
+    },
+    {
+      "id": "tecnica-del-vapor-y-plancha-con-trapo",
+      "heading": "Cómo usar vapor o plancha doméstica sin quemar fibras sintéticas",
+      "level": 2,
+      "paragraphs": [
+        "Si necesitas recuperar las marcas en diez minutos porque llegan visitas o vas a fotografiar la vivienda, un vaporizador vertical de ropa resuelve la hendidura mucho antes que el hielo. Sostén la boquilla a 8–10 cm sobre la superficie —nunca apoyada— y aplica ráfagas de 10 segundos mientras levantas la base del mechón con la otra mano protegida por un paño limpio.",
+        "Si solo tienes plancha horizontal convencional, coloca un paño grueso de algodón 100 % humedecido y bien escurrido encima de la marca. Selecciona temperatura media-baja con función vapor y apoya la base durante apenas 5 segundos cada vez, comprobando el estado del hilo antes de repetir. En polipropileno o acrílico evita el contacto directo absoluto: una suela a 180 °C funde la punta formando costras plásticas irreversibles."
+      ],
+      "callout": {
+        "label": "Remate con secado en frío",
+        "text": "Una vez levantado el pelo, pasa la aspiradora con boquilla lisa sin cepillo giratorio para peinar la hebra hacia arriba. Termina dejando que el aire termine de secar el interior antes de volver a pisar esa esquina."
+      }
+    },
+    {
+      "id": "como-prevenir-marcas-futuras",
+      "heading": "Cómo evitar que los muebles vuelvan a aplastar la alfombra",
+      "level": 2,
+      "paragraphs": [
+        "Levantar una marca puntual funciona bien dos o tres veces, pero la compresión continua durante cinco años termina fatigando incluso la lana de alta densidad. La prevención más eficaz consiste en ampliar la superficie de apoyo de cada pata colocando topes circulares de goma o policarbonato de 5 a 7 cm de diámetro (o protectores con pinchos cortos diseñados específicamente para alfombras de pelo largo), repartiendo el peso del mueble entre cuatro veces más área textil.",
+        "Asimismo, desplazar la mesa de centro o el sofá apenas tres centímetros cada trimestre durante la limpieza profunda impide que el pliegue se grabe en la misma línea de nudos, manteniendo un aspecto mullido y uniforme durante mucho más tiempo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El cubito de hielo deja cerco o humedad permanente en el suelo de madera?",
+      "answer": "En alfombras gruesas de más de 2.000 g/m² rara vez traspasa hasta el fondo, pero si la pieza es delgada o el parquet es sensible, basta introducir un cuadrado de bolsa plástica o bandeja fina entre la alfombra y la madera durante las horas de deshielo."
+    },
+    {
+      "question": "¿Sirve el secador de pelo en lugar de una plancha de vapor?",
+      "answer": "Sí, pero solo humedeciendo antes ligeramente el pelo con un pulverizador de agua fría y usando aire templado a 15 cm de distancia mientras peinas hacia arriba con un tenedor. El aire seco caliente por sí solo tiende a resecar y fijar la postura aplastada."
+    },
+    {
+      "question": "¿Por qué no funciona bien el hielo en alfombras de viscosa o tencel?",
+      "answer": "La viscosa absorbe agua rápidamente y sus filamentos de celulosa se encogen, acartonan y amarillean al secar de forma desigual. En esas piezas conviene levantar el pelo en seco con masaje suave y consultar a un limpiador profesional si la marca es severa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-pelo-largo-shaggy-dormitorio",
+    "mejores-alfombras-lana-natural-salon-dormitorio",
+    "safavieh-hudson-shag-sgh281-analisis"
+  ]
+}

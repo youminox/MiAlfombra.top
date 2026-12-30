@@ -1,0 +1,149 @@
+{
+  "id": 317,
+  "slug": "que-base-antideslizante-no-dana-suelo-madera",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bases-antideslizantes-fijacion",
+  "title": "Por qué algunas mallas baratas manchan o pegan el barniz del parquet",
+  "metaDescription": "Por qué las mallas antideslizantes de PVC manchan o pegan el barniz del parquet y qué base elegir (caucho natural + fieltro) para proteger tu madera.",
+  "primaryKeyword": "base antideslizante no daña madera",
+  "secondaryKeywords": [
+    "base antideslizante no guía práctica",
+    "base antideslizante no trucos casa",
+    "bases antideslizantes fijacion consejos",
+    "cuidados base antideslizante no"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Espesor 2 – 6 mm transpirable",
+    "material": "100 % caucho natural o fieltro",
+    "careOrBacking": "Sin PVC, sin ftalatos ni colas"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "7 min de lectura",
+  "wordCount": 1090,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mallas antideslizantes baratas dañan el parquet porque están fabricadas en PVC blando o goma sintética cargada de plastificantes y aceites volátiles que migran hacia el barniz de poliuretano o aceite, dejando una marca de cuadrícula pegajosa o amarillenta. Para proteger cualquier suelo de madera, elige siempre bases de fieltro prensado con caucho 100 % natural sin pegamentos, ftalatos ni recubrimientos de PVC.",
+  "products": [
+    {
+      "name": "Gorilla Grip Felt + Natural Rubber Rug Pad",
+      "badge": "Segura para parquet",
+      "bestFor": "Tarima natural, parquet barnizado y suelos radiantes que exigen cero transferencia química.",
+      "materialSpec": "Fieltro reciclado + caucho natural",
+      "careSpec": "Sin PVC ni adhesivos químicos",
+      "priceRange": "32 – 79 €/$",
+      "keySpecs": ["Apta maderas nobles", "Espesor ~6 mm"],
+      "pros": ["Transpirable, gruesa y sin el olor químico fuerte del PVC barato"],
+      "cons": ["Inversión inicial superior a un rollo de malla de bazar"],
+      "analysis": "Aporta dos ventajas clave frente a la malla perforada: evita reacciones químicas con el acabado del suelo y reparte el peso de los muebles eliminando microarañazos.",
+      "queryES": "base fieltro caucho natural para parquet sin PVC",
+      "queryUS": "Gorilla Grip felt and rubber pad hardwood safe"
+    },
+    {
+      "name": "Mohawk Home Dual Surface / RugPadUSA",
+      "badge": "Certificada bajas emisiones",
+      "bestFor": "Suelos recién acuchillados, maderas claras (roble/haya) y vinilos de lujo (LVT/SPC).",
+      "materialSpec": "Fieltro 100 % + látex/caucho natural",
+      "careSpec": "CRI Green Label Plus · sin plastificantes",
+      "priceRange": "36 – 85 €/$",
+      "keySpecs": ["Bajas emisiones COV", "No deja marcas de rejilla"],
+      "pros": ["Compatible incluso con suelos vinílicos sensibles a la goma sintética"],
+      "cons": ["Solo limpieza localizada o sacudida en seco"],
+      "analysis": "Recomendada especialmente cuando acabas de barnizar o instalar suelo nuevo y necesitas una garantía certificada contra manchas amarillentas por migración.",
+      "queryES": "base antideslizante alfombra suelo madera certificada",
+      "queryUS": "RugPadUSA felt natural rubber hardwood rug pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "la-quimica-de-la-marca-en-cuadricula",
+      "heading": "Qué ocurre químicamente cuando una malla barata se pega o mancha la madera",
+      "level": 2,
+      "paragraphs": [
+        "Al levantar una alfombra tras uno o dos años sobre parquet, muchos propietarios descubren con horror un dibujo exacto de pequeños rombos amarillentos, mates o pegajosos grabados sobre la madera. No es suciedad ni humedad: es un fenómeno químico real conocido como migración de plastificantes.",
+        "Para que una rejilla barata de PVC (policloruro de vinilo) resulte blanda y adherente al tacto, el fabricante mezcla resinas rígidas con aceites plastificantes —tradicionalmente ftalatos o parafinas ligeras— y aditivos retardantes. Cuando ese PVC queda comprimido bajo el peso de una alfombra y recibe calor del sol de una ventana o de la calefacción por suelo radiante, esos aceites líquidos se exudan lentamente hacia fuera y reaccionan con los polímeros del barniz (poliuretano, laca al agua o aceite natural), reblandeciéndolo o decolorándolo."
+      ]
+    },
+    {
+      "id": "tabla-compatibilidad-bases-suelos",
+      "heading": "Tabla de compatibilidad real: materiales de base frente a cada tipo de suelo",
+      "level": 2,
+      "paragraphs": [
+        "La seguridad de una base depende tanto de su polímero como del acabado concreto de tu suelo. Los barnices recién aplicados, la madera aceitada y los vinílicos LVT/SPC son los más vulnerables a reacciones químicas."
+      ],
+      "table": {
+        "headers": ["Material de la base", "Parquet barnizado", "Madera aceitada / cera", "Vinilo LVT / SPC", "Laminado AC4/AC5"],
+        "rows": [
+          ["Fieltro prensado puro (sin goma)", "Seguro", "Seguro", "Seguro", "Seguro"],
+          ["Fieltro + caucho 100 % natural", "Seguro", "Seguro (ventilar semestral)", "Seguro", "Seguro"],
+          ["Malla PVC espumado barato", "Riesgo alto (marca rejilla)", "Riesgo muy alto", "Riesgo alto (amarillea)", "Riesgo medio"],
+          ["Caucho sintético SBR / látex reciclado", "Riesgo medio-alto (aceites)", "Riesgo alto", "Riesgo alto (reacción)", "Riesgo bajo-medio"],
+          ["Lámina autoadhesiva con cola fuerte", "Peligroso (arranca laca)", "Peligroso", "Riesgo residuo", "Riesgo al despegar"]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-entre-caucho-natural-y-sintetico",
+      "heading": "Caucho natural frente a látex sintético o PVC: cómo leer la etiqueta",
+      "level": 2,
+      "paragraphs": [
+        "El mercado confunde deliberadamente al consumidor utilizando expresiones como goma ecológica o respaldo de látex. Muchas mallas anunciadas simplemente como espuma de goma son en realidad PVC reciclado espumado o caucho sintético SBR (compuesto con derivados del petróleo y aceites aromáticos que dejan el mismo cerco que el PVC).",
+        "El auténtico caucho natural procede de la savia del árbol del caucho (Hevea brasiliensis), carece de plastificantes aceitosos volátiles y presenta un tacto seco y mate —no aceitoso ni pegajoso como un plástico de juguete—. Si pasas un papel absorbente blanco por la base nueva apretando con el pulgar y notas cualquier rastro oleoso o aroma fuerte a neumático o disolvente, descártala de inmediato para madera."
+      ],
+      "callout": {
+        "label": "Cuidado extra con suelos recién barnizados",
+        "text": "Después de acuchillar y barnizar un parquet, espera siempre el tiempo de curado químico completo del fabricante (normalmente 14 a 30 días, aunque parezca seco al tacto en 24 h) antes de colocar encima cualquier alfombra o base antideslizante."
+      }
+    },
+    {
+      "id": "la-ventilacion-y-los-acaros-de-la-rejilla",
+      "heading": "Por qué las bases sólidas de fieltro protegen además de los rayones",
+      "level": 2,
+      "paragraphs": [
+        "Las mallas abiertas con agujeros tienen otra desventaja silenciosa en parquet: permiten que la arena fina y las partículas silíceas atraviesen la alfombra y caigan directamente a los huecos de la rejilla. Cada vez que caminas, esa arenilla queda atrapada entre el reverso y la madera como un papel de lija continuo.",
+        "Una base maciza de fieltro prensado de 700 a 1.100 g/m² unida a caucho natural crea una barrera continua transpirable: retiene el polvo en su cara superior textil, absorbe el impacto de las pisadas y evita la fricción directa contra el barniz."
+      ],
+      "bullets": [
+        "Comprueba que no contenga colas visibles: las mejores bases unen el fieltro al caucho mediante termosellado o prensado mecánico en calor, no con pegamento acrílico amarillo.",
+        "Para suelos vinílicos (LVT/SPC), evita especialmente las gomas sintéticas SBR: los antioxidantes de ese caucho reaccionan con el PVC del vinilo creando manchas oscuras imborrables.",
+        "Si ya tienes manchas leves en el barniz causadas por una malla antigua, prueba primero con un paño seco de microfibra y limpiador específico neutro para parquet (nunca disolventes ni acetona)."
+      ]
+    },
+    {
+      "id": "diferencias-de-color-por-sol-vs-mancha-quimica",
+      "heading": "Cómo distinguir un daño químico del oscurecimiento normal por la luz solar",
+      "level": 2,
+      "paragraphs": [
+        "Es normal que al mover una alfombra al cabo de dos años la madera oculta muestre un tono ligeramente más claro o más rojizo que el pasillo expuesto al sol. Eso es fotooxidación natural de la madera (muy marcada en cerezo, merbau y roble) y no un defecto de la base antideslizante.",
+        "En cambio, si aprecias la textura pegajosa de los rombos de la malla, opacidad en el brillo o transferencia de color pardo justo bajo los cordones de espuma, estás ante un daño químico del plastificante. En casos leves basta un limpiador desengrasante específico de madera y esperar; cuando el barniz se ha reblandecido en profundidad, lamentablemente la única reparación definitiva es lijar y rebarnizar la zona."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué en las mallas baratas pone aptas para suelo de madera si luego manchan?",
+      "answer": "Muchos fabricantes de gama baja ensayan sus mallas únicamente a temperatura ambiente durante pocos días sobre laminado melamínico duro, no durante dos años sobre barniz de poliuretano o bajo el calor de suelo radiante y luz solar directa, donde se dispara la migración química."
+    },
+    {
+      "question": "¿Sirve el fieltro puro sin goma debajo de una alfombra grande de salón?",
+      "answer": "Sí, si la alfombra pesa mucho o queda anclada bajo el sofá y las butacas. El fieltro prensado 100 % resulta completamente inerte para la madera y los vinilos, pero por sí solo ofrece poca fricción si se trata de una pieza pequeña o ligera de pasillo."
+    },
+    {
+      "question": "¿Cada cuánto conviene levantar la base para comprobar el estado del parquet?",
+      "answer": "Basta revisar y aspirar por debajo cada cuatro a seis meses (o cada tres meses si tienes mascotas o calefacción radiante), aprovechando además para girar la alfombra 180 grados y equilibrar la exposición a la luz natural."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-mallas-antideslizantes-bajo-alfombra",
+    "mejores-cintas-tensores-esquinas-fijar-alfombras",
+    "gorilla-grip-felt-rubber-rug-pad-analisis"
+  ]
+}

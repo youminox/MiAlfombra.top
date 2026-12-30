@@ -1,0 +1,140 @@
+{
+  "id": 181,
+  "slug": "como-lavar-alfombra-lavadora-sin-encoger",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-lavables",
+  "title": "Cómo lavar una alfombra en lavadora sin encoger ni dañar",
+  "metaDescription": "Aprende cómo lavar una alfombra en lavadora sin encoger, destiñer ni estropear la base antideslizante: programa, temperatura, jabón y secado.",
+  "primaryKeyword": "cómo lavar alfombra en lavadora",
+  "secondaryKeywords": [
+    "programa lavadora para alfombras",
+    "a cuantos grados lavar alfombra algodon",
+    "lavar alfombra sin danar base goma",
+    "secado alfombra lavada en casa"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Según kg de lavadora",
+    "material": "Algodón, poliéster y chenilla",
+    "careOrBacking": "Ciclo delicado · 30 °C máx."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lavar una alfombra en la lavadora sin encogerla ni dañar su base, sacúdela y aspírala primero en seco, dóblala con la cara tejida hacia afuera y usa un programa delicado con agua fría o a un máximo de 30 °C, jabón líquido neutro sin suavizante y centrifugado suave (400–600 rpm). Sécala siempre extendida a la sombra sobre un tendedero ventilado, evitando la secadora caliente y las pinzas de ropa que dejan marcas.",
+  "products": [
+    {
+      "name": "Lorena Canals Bereber Lavable",
+      "badge": "Referencia lavable",
+      "bestFor": "Alfombras de algodón diseñadas específicamente para lavado doméstico frecuente.",
+      "materialSpec": "100% algodón",
+      "careSpec": "Lavado suave 30 °C",
+      "priceRange": "165 – 249 €/$",
+      "keySpecs": ["Sin respaldo rígido", "Tintes naturales"],
+      "pros": ["Diseñada para no perder estructura tras lavados repetidos"],
+      "cons": ["Conviene añadir base antideslizante aparte"],
+      "analysis": "Si aún estás pensando en comprar una pieza preparada para aguantar decenas de lavados sin cuartearse, los modelos de algodón sin base pegada facilitan muchísimo el plegado dentro del tambor.",
+      "queryES": "Lorena Canals alfombra lavable algodon",
+      "queryUS": "Lorena Canals washable rug"
+    }
+  ],
+  "sections": [
+    {
+      "id": "antes-de-meterla-en-el-tambor",
+      "heading": "Preparación previa imprescindible antes de pulsar inicio",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente es meter la alfombra directamente del salón al tambor. La arena fina, el polvo acumulado y los pelos de mascota se convierten en una pasta abrasiva en contacto con el agua que ensucia los desagües y apelmaza la fibra.",
+        "Revisa siempre la etiqueta de lavado del fabricante: las alfombras con reverso rígido de yute pegado, lana no tratada o viscosa jamás deben entrar en la lavadora. Si el tejido es apto, sacude la pieza en el exterior y pasa el aspirador por ambas caras para retirar suciedad sólida."
+      ],
+      "bullets": [
+        "Trata previamente manchas puntuales de café, grasa o barro con agua fría y jabón neutro a toques.",
+        "Si la alfombra tiene flecos largos, recógelos con un lazo de tela suave o mete piezas pequeñas dentro de una bolsa de malla.",
+        "Comprueba que el tambor permita al menos un palmo libre superior al introducirla doblada; si va a presión, usa una lavandería autoservicio."
+      ]
+    },
+    {
+      "id": "parametros-exactos-por-material",
+      "heading": "Temperatura, programa y centrifugado según el tejido",
+      "level": 2,
+      "paragraphs": [
+        "Cada fibra responde de manera distinta al agua caliente y a la fricción mecánica. El algodón encoge con calor y la base antideslizante de látex o TPR se agrieta con centrifugados agresivos de 1.200 rpm."
+      ],
+      "table": {
+        "headers": ["Material de alfombra", "Temperatura máx.", "Programa", "Centrifugado", "Secadora"],
+        "rows": [
+          ["Algodón natural (Lorena Canals)", "30 °C (o frío)", "Delicado / Lana", "400 – 600 rpm", "No recomendada"],
+          ["Poliéster / Chenilla (Lahome)", "Frío (20–30 °C)", "Sintéticos suave", "400 – 600 rpm", "No (protege TPR)"],
+          ["Funda 2 piezas (Ruggable)", "30 °C", "Normal suave", "600 – 800 rpm", "Baja temperatura"],
+          ["Polipropileno plano / Lana / Viscosa", "No lavadora", "Limpieza localizada", "No", "No"]
+        ]
+      }
+    },
+    {
+      "id": "por-que-evitar-suavizante-y-lejia",
+      "heading": "Qué detergente usar y por qué el suavizante arruina la fibra",
+      "level": 2,
+      "paragraphs": [
+        "Emplea siempre detergente líquido neutro en la mitad de la dosis que usarías para una colada completa de ropa. El exceso de espuma resulta difícil de aclarar en una pieza textil densa y deja residuos pegajosos que atraen nueva suciedad en pocos días.",
+        "Evita tajantemente el suavizante, la lejía y los quitamanchas clorados. El suavizante recubre las fibras reduciendo la capacidad natural de repeler líquidos y aplasta el pelo; el cloro destiñe los bordes y debilita los hilos de unión de la base."
+      ],
+      "callout": {
+        "label": "Truco para manchas y olores de mascota",
+        "text": "Añade un chorro pequeño de vinagre blanco de limpieza únicamente en el cajetín del aclarado si buscas neutralizar olores suaves en alfombras sintéticas lavables."
+      }
+    },
+    {
+      "id": "como-secarla-plana-sin-deformaciones",
+      "heading": "Cómo secar una alfombra lavada sin marcas ni olor a humedad",
+      "level": 2,
+      "paragraphs": [
+        "Saca la alfombra nada más terminar el ciclo para evitar arrugas profundas y olores a cerrado. Sacúdela suavemente para devolver volumen al pelo y extiéndela a lo ancho sobre dos alas paralelas de un tendedero grande en una habitación ventilada o terraza a la sombra.",
+        "Nunca la cuelgues verticalmente con pinzas en un solo borde porque el peso del agua estirará esa esquina deformando el rectángulo. Si necesitas acelerar el secado en invierno, un ventilador oscilante apuntando en diagonal reduce el tiempo de secado a la mitad sin aplicar calor dañino.",
+        "Comprueba siempre que tanto el pelo superficial como la trama inferior estén completamente secos antes de volver a colocarla sobre madera o parquet. La humedad residual atrapada debajo de la alfombra favorece malos olores y puede dejar cercos oscuros en tarimas sensibles."
+      ]
+    },
+    {
+      "id": "capacidad-tambor-y-errores-comunes",
+      "heading": "Cuándo conviene usar lavandería autoservicio en lugar de casa",
+      "level": 2,
+      "paragraphs": [
+        "Incluso cuando una etiqueta autoriza lavadora, conviene respetar el límite físico del tambor. Si para cerrar la puerta tienes que empujar la alfombra con fuerza, el motor trabajará sobrecargado durante el centrifugado y el agua apenas circulará por el centro de la pieza.",
+        "En alfombras de 160×230 cm gruesas o de 200×300 cm en una sola pieza, acudir una o dos veces al año a una lavandería autoservicio con tambores de 14 a 18 kg garantiza un aclarado impecable, cuida las suspensiones de tu máquina doméstica y alarga notablemente la vida útil del tejido."
+      ],
+      "bullets": [
+        "Lava siempre la alfombra sola, sin mezclarla con toallas ni sábanas que enganchen los flecos.",
+        "Revisa antes de iniciar el ciclo que las esquinas con goma queden protegidas en el interior de los dobleces.",
+        "Si persiste un olor húmedo tras secar, ventila una tarde entera y espolvorea bicarbonato en seco antes de aspirar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no debo meter una alfombra antideslizante en agua caliente?",
+      "answer": "El agua a más de 40 °C ablanda el adhesivo y cuartea las microventosas o puntos de goma TPR/látex, haciendo que la base se despegue y deje polvo en el suelo."
+    },
+    {
+      "question": "¿Cómo quitar la pelusa del tambor después de lavar una alfombra de algodón?",
+      "answer": "Tras retirar la alfombra, limpia el borde de goma de la puerta con un paño húmedo, revisa el filtro inferior de desagüe y realiza un aclarado rápido vacío antes de lavar ropa oscura."
+    },
+    {
+      "question": "¿Cada cuánto tiempo conviene lavar la alfombra del salón?",
+      "answer": "En un hogar sin mascotas basta una o dos veces al año combinando aspirado semanal. Si conviven perros o niños pequeños, una frecuencia trimestral o cada 6–8 semanas mantiene la higiene óptima."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-lavables-lavadora-calidad-precio",
+    "mejores-alfombras-lavables-mascotas-perros-gatos",
+    "lorena-canals-bereber-criss-cross-analisis-opiniones"
+  ]
+}

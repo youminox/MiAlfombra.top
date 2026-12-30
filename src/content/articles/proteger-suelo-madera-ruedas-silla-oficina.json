@@ -1,0 +1,148 @@
+{
+  "id": 296,
+  "slug": "proteger-suelo-madera-ruedas-silla-oficina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-exterior-oficina",
+  "title": "Cómo evitar rayones de la silla de oficina en parquet y laminado",
+  "metaDescription": "Cómo proteger el parquet y suelo laminado de las ruedas de la silla de oficina: policarbonato vs PVC, alfombra de pelo bajo y ruedas de poliuretano.",
+  "primaryKeyword": "proteger parquet ruedas silla oficina",
+  "secondaryKeywords": [
+    "proteger parquet ruedas guía práctica",
+    "proteger parquet ruedas trucos casa",
+    "alfombras exterior oficina consejos",
+    "cuidados proteger parquet ruedas"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "90×120 a 120×150 cm",
+    "material": "Policarbonato · Tejido plano · PU",
+    "careOrBacking": "Base lisa (sin pinchos en madera)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1080,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La protección más eficaz para parquet y suelo laminado frente a una silla de oficina combina dos medidas: colocar una alfombrilla protectora rígida de policarbonato transparente (con base lisa, nunca con pinchos) o una alfombra textil plana de bajo perfil (~4–6 mm), y sustituir las ruedas duras de nailon de fábrica por ruedas blandas tipo rollerblade de poliuretano (PU).",
+  "products": [
+    {
+      "name": "Floortex Cleartex Ultimat (Policarbonato)",
+      "badge": "Transparente rígida",
+      "bestFor": "Despachos que quieren proteger el parquet manteniendo visible la veta natural de la madera.",
+      "materialSpec": "Policarbonato 100 % · 1,8–2,0 mm",
+      "careSpec": "Base lisa suelos duros · sin ftalatos",
+      "priceRange": "55 – 99 €/$",
+      "keySpecs": ["No se curva ni amarillea", "Apta suelo radiante"],
+      "pros": ["Mucho más rígida y plana que las alfombrillas finas de PVC enrolladas"],
+      "cons": ["Si entra arena debajo conviene limpiar mensual para no rayar el barniz"],
+      "analysis": "A diferencia del vinilo barato que se agrieta y levanta esquinas a los seis meses, el policarbonato resiste años de carga puntual bajo sillas ergonómicas pesadas.",
+      "queryES": "Floortex alfombrilla silla oficina policarbonato parquet",
+      "queryUS": "Floortex polycarbonate chair mat hardwood floor"
+    },
+    {
+      "name": "Stealtho / The Office Oasis (Ruedas PU)",
+      "badge": "Cambio rápido 11 mm",
+      "bestFor": "Sillas giratorias con ruedas de plástico duro que marcan el laminado incluso con poco uso.",
+      "materialSpec": "Poliuretano blando · rodamientos ABEC",
+      "careSpec": "Vástago universal 11×22 mm (no IKEA)",
+      "priceRange": "29 – 42 €/$",
+      "keySpecs": ["Silenciosas", "No dejan rayas negras"],
+      "pros": ["Mejoran muchísimo el deslizamiento y permiten prescindir de esterillas feas"],
+      "cons": ["No evitan abolladuras si cae polvo grueso entre rueda y madera"],
+      "analysis": "Sustituir las 5 ruedas cuesta menos de cinco minutos sin herramientas y elimina el chasquido áspero típico de las ruedas negras de plástico sobre tarima.",
+      "queryES": "ruedas silicona poliuretano silla oficina parquet",
+      "queryUS": "Stealtho rollerblade office chair wheels hardwood"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-las-ruedas-destruyen-el-parquet",
+      "heading": "Por qué una silla de oficina arruina la madera incluso sin parecer afilada",
+      "level": 2,
+      "paragraphs": [
+        "El daño en un escritorio doméstico no procede de un único arrastrón, sino de la fatiga repetida por concentración de carga. Una persona de 80 kg sentada en una silla de 18 kg reparte casi 100 kg sobre cinco estrechos cilindros de plástico duro: en cada rueda actúan cerca de 20 kg sobre una franja de contacto menor de un centímetro cuadrado.",
+        "Cuando esa rueda pasa cientos de veces al día sobre partículas invisibles de arena o polvo silíceo traídas en las zapatillas, actúa como un rodillo de lija que decapa el barniz mate del parquet, marca micro-surcos en las juntas del laminado AC4/AC5 y termina dejando un cerco blanquecino o grisáceo imposible de ocultar con ceras domésticas."
+      ]
+    },
+    {
+      "id": "comparativa-soluciones-proteccion-suelo",
+      "heading": "Comparativa real: policarbonato, PVC, alfombra plana y ruedas de poliuretano",
+      "level": 2,
+      "paragraphs": [
+        "No todas las soluciones ofrecen el mismo nivel de estética, facilidad de deslizamiento y seguridad frente a hundimientos en maderas blandas como pino o roble cepillado."
+      ],
+      "table": {
+        "headers": ["Solución", "Estética en salón/estudio", "Deslizamiento silla", "Durabilidad media", "Precaución clave"],
+        "rows": [
+          ["Alfombrilla policarbonato (lisa)", "Invisible / neutra", "Excelente", "6 – 10+ años", "Elegir versión SIN pinchos traseros"],
+          ["Esterilla PVC / vinilo barata", "Visible (tiende a amarillear)", "Media (se marca rueda)", "1 – 2 años", "Evitar ftalatos y bordes enrollados"],
+          ["Alfombra textil plana (4–6 mm)", "Cálida y decorativa", "Buena (en pelo ultrabajo)", "4 – 8 años", "Añadir base antideslizante segura"],
+          ["Ruedas PU (tipo rollerblade)", "Limpia (sin tapete extra)", "Sobresaliente y silenciosa", "5 – 8 años", "Barrer arena frecuente bajo el escritorio"],
+          ["Alfombra de pelo medio/shaggy", "Acogedora pero poco práctica", "Mala (frena ruedas)", "Se apelmaza rápido", "Rompe la fibra y fatiga las lumbares"]
+        ]
+      }
+    },
+    {
+      "id": "policarbonato-vs-pvc-en-alfombrillas",
+      "heading": "Alfombrilla de policarbonato frente a PVC enrollado: por qué no son iguales",
+      "level": 2,
+      "paragraphs": [
+        "Las esterillas transparentes económicas suelen fabricarse en PVC fino enrollado en caja. Al desenrollarlas conservan curvas en los bordes durante semanas, amarillean con el sol de la ventana y bajo el calor estival se deforman dejando marcas permanentes de las cinco ruedas.",
+        "El policarbonato rígido (suministrado plano, no en rollo) presenta el mismo polímero transparente de los visores de seguridad: no se agrieta, soporta cargas altas sin ahuecarse y reparte la presión de cada rueda sobre un área muchísimo mayor. Asegúrate únicamente de comprobar el acabado inferior: los modelos para moqueta incluyen cientos de pinchos cónicos que destrozarían en segundos el barniz de un parquet."
+      ],
+      "callout": {
+        "label": "Advertencia para suelos de madera aceitada",
+        "text": "Tanto con PVC como con policarbonato, levanta la alfombrilla una vez al mes para aspirar la arena fina atrapada en el perímetro y permitir que la madera respire sin diferencias de coloración por exposición solar."
+      }
+    },
+    {
+      "id": "alfombra-decorativa-de-oficina-que-funciona",
+      "heading": "Cómo elegir una alfombra textil de verdad apta para ruedas giratorias",
+      "level": 2,
+      "paragraphs": [
+        "Si tu escritorio forma parte del salón o dormitorio y te disgusta el aspecto de oficina de un plástico transparente, una alfombra decorativa funciona muy bien siempre que cumpla tres especificaciones técnicas estrictas."
+      ],
+      "bullets": [
+        "Espesor total entre 3 y 6 mm (tejido plano tight weave, fieltro prensado, lana densa baja o vinilo trenzado tipo Chilewich) para que las ruedas rueden sin esfuerzo.",
+        "Medida generosa (mínimo 120×170 cm o 140×200 cm) para que las cinco ruedas no se salgan nunca del borde ni queden montadas a medio escalón al echar la silla atrás.",
+        "Base inferior de caucho natural o fieltro fino sin PVC plastificado que pueda reaccionar químicamente con el barniz de poliuretano del parquet."
+      ]
+    },
+    {
+      "id": "cambio-de-ruedas-medida-y-mantenimiento",
+      "heading": "Cómo comprobar la medida del vástago antes de cambiar las ruedas de tu silla",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las sillas ergonómicas estándar del mercado (Herman Miller, Steelcase, Secretlab, sillas gaming y de oficina europeas) usan un vástago metálico a presión de 11 mm de diámetro por 22 mm de longitud. La gran excepción histórica es IKEA, que emplea pasadores de 10 mm en muchos de sus modelos clásicos: mide siempre el perno con una regla o pie de rey antes de comprar el juego de ruedas de poliuretano.",
+        "Ten en cuenta también que las ruedas tipo patín en línea elevan el asiento entre 1 y 2 cm respecto a las ruedas dobles pequeñas originales. Si ya trabajabas en el límite superior de tu mesa, verifica la altura libre para las rodillas. Combinadas con un buen barrido semanal bajo el escritorio, ofrecen el confort acústico y la protección más limpia posible."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Con las ruedas de poliuretano ya no necesito alfombrilla en el parquet?",
+      "answer": "En suelos laminados duros (clase AC4 o AC5) y parquet recién barnizado, unas buenas ruedas de PU blando suelen bastar si aspiras la arenilla con regularidad. En maderas naturales muy blandas (pino, abeto, roble antiguo aceitado) es más seguro sumar además policarbonato rígido o alfombra plana."
+    },
+    {
+      "question": "¿Qué tamaño de alfombrilla protectora necesito para una mesa de escritorio estándar?",
+      "answer": "La medida mínima cómoda suele ser 90×120 cm, pero si tienes una silla ergonómica amplia o te desplazas lateralmente hacia una cajonera, el formato de 120×150 cm evita que las ruedas traseras tropiecen constantemente con el escalón del borde."
+    },
+    {
+      "question": "¿Sirve una esterilla de vinilo con pinchos si la pongo boca abajo en parquet?",
+      "answer": "No es recomendable: los pinchos mirando hacia arriba resbalan peligrosamente bajo las ruedas y la base trasera sin textura tampoco garantiza estabilidad ni seguridad para el barniz. Compra siempre versión específica lisa para suelos duros."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-exterior-impermeables-terraza-jardin",
+    "mejores-alfombras-protectoras-silla-oficina-parquet",
+    "safavieh-courtyard-cy6258-exterior-analisis"
+  ]
+}

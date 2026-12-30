@@ -1,0 +1,301 @@
+{
+  "id": 44,
+  "slug": "alfombras-geometricas-nordicas-japandi",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "alfombras-salon-modernas",
+  "title": "Mejores alfombras estilo Japandi y nórdico cálido",
+  "metaDescription": "Guía de compra de alfombras estilo Japandi y nórdico cálido: comparamos JONATHAN Y Skagen, Paco Home 3D, Benuta Sia y nuLOOM Rigo con medidas.",
+  "primaryKeyword": "alfombras estilo japandi nórdico",
+  "secondaryKeywords": [
+    "alfombras estilo japandi opiniones",
+    "JONATHAN Y Skagen amazon",
+    "alfombras salon modernas comparativa",
+    "medidas alfombras estilo japandi"
+  ],
+  "searchIntentSummary": "Guía de compra enfocada en un tipo específico de producto, estancia, material o presupuesto.",
+  "amazonBrandsModels": [
+    "JONATHAN Y Skagen",
+    "Paco Home 3D",
+    "Benuta Sia",
+    "nuLOOM Rigo"
+  ],
+  "rugSpecBadge": {
+    "dimensionsRange": "120×170 a 240×340 cm (4'×5'7\" a 7'10\"×11'2\")",
+    "material": "Polipropileno alto-bajo, poliéster 3D y yute trenzado",
+    "pileHeightMm": "6 – 18 mm (relieve táctil o flatweave)",
+    "densityGsmOrPower": "1.600 – 2.800 g/m² según tejido",
+    "careOrBacking": "Tonos crudo, topo y arena · Apta para suelo radiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El estilo Japandi une el minimalismo funcional escandinavo con la serenidad wabi-sabi japonesa, apoyándose en paletas de crudo, avena, topo y fibras vegetales mate. Para un salón de uso diario con niños o mascotas, la JONATHAN Y Skagen ofrece la mejor resistencia geométrica; si buscas relieve arquitectónico mullido destaca Paco Home 3D; Benuta Sia resuelve presupuestos contenidos en pelo corto lavable y nuLOOM Rigo aporta la textura orgánica más auténtica en yute trenzado a mano.",
+  "comparisonTable": {
+    "caption": "Comparativa de las 4 mejores alfombras estilo Japandi y nórdico cálido disponibles en Amazon.",
+    "headers": [
+      "Modelo",
+      "Material y construcción",
+      "Grosor / relieve",
+      "Limpieza recomendada",
+      "Encaje ideal"
+    ],
+    "rows": [
+      [
+        "JONATHAN Y Skagen",
+        "100% polipropileno · telar mecánico",
+        "6 – 8 mm alto-bajo",
+        "Aspirado sin cepillo · manguera suave",
+        "Salones muy transitados y terrazas cubiertas"
+      ],
+      [
+        "Paco Home 3D (Escandinava)",
+        "100% poliéster · efecto esculpido",
+        "12 – 18 mm relieve 3D",
+        "Aspirado suave y paño húmedo neutro",
+        "Zonas de sofá cálidas y dormitorios"
+      ],
+      [
+        "Benuta Sia",
+        "Fibra sintética PP · tejido corto",
+        "7 – 9 mm plano suave",
+        "Fácil mantenimiento · apta lavado puntual",
+        "Presupuestos ajustados y pasillos claros"
+      ],
+      [
+        "nuLOOM Rigo",
+        "100% yute natural trenzado a mano",
+        "12 – 15 mm grueso",
+        "Solo aspirado seco y absorción inmediata",
+        "Salones serenos y superposición de capas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "JONATHAN Y Skagen Minimalist Curve",
+      "badge": "Mejor resistencia geométrica",
+      "bestFor": "Salones modernos luminosos, comedores informales y porches cubiertos que buscan líneas curvas discretas sin pelusa.",
+      "dimensionsSpec": "91×152, 122×183, 152×244 y 244×305 cm (3'×5' a 8'×10')",
+      "materialSpec": "100% polipropileno hidrófobo de grado interior/exterior",
+      "pileSpec": "6 mm aprox. (0,25\") con dibujo alto-bajo",
+      "careSpec": "Aspirado liso · Limpieza con jabón neutro y agua fría",
+      "priceRange": "55 – 179 €/$",
+      "keySpecs": [
+        "Tejida en Turquía en telar mecánico",
+        "Curvas orgánicas bicolor crema y gris/arena",
+        "No suelta pelusa ni absorbe humedad",
+        "Compatible con puertas bajas y robots"
+      ],
+      "pros": [
+        "Las líneas curvas suavizan mesas rectangulares y sofás modulares de estética rígida",
+        "Aguanta derrames accidentales de café o barro mucho mejor que el algodón claro",
+        "Perfil fino que no crea tropiezos ni atrapa sillas al arrastrarlas"
+      ],
+      "cons": [
+        "Sin respaldo antideslizante propio: exige malla fina en parquet pulido",
+        "Tacto más firme y técnico que una alfombra mullida de dormitorio"
+      ],
+      "analysis": "La Skagen captura con precisión el trazo escandinavo minimalista de trazos finos sobre fondo marfil sin caer en estampados recargados. Su gran baza frente a las alfombras nórdicas tradicionales de lana o algodón es la versatilidad de su polipropileno de pelo bajo: no amarillea con rapidez junto a ventanales, soporta perros y niños pequeños y permite manguerear suciedad rebelde en exteriores si algún día la mudas a la terraza.",
+      "queryES": "JONATHAN Y Skagen alfombra geometrica nordica",
+      "queryUS": "JONATHAN Y Skagen minimalist curve area rug"
+    },
+    {
+      "name": "Paco Home Alfombra Relieve 3D Nórdica",
+      "badge": "Mejor calidez táctil",
+      "bestFor": "Salones de descanso y dormitorios donde apetece caminar descalzo sobre una geometría con volumen real.",
+      "dimensionsSpec": "80×150, 120×170, 160×230, 200×290 y 240×340 cm",
+      "materialSpec": "100% poliéster con certificado OEKO-TEX Standard 100",
+      "pileSpec": "12 – 18 mm en doble altura esculpida",
+      "careSpec": "Aspirado suave sin rodillo agresivo · Espuma seca",
+      "priceRange": "49 – 189 €/$",
+      "keySpecs": [
+        "Motivos geométricos tallados en relieve alto-bajo",
+        "Gama de colores crema, beige, arena y gris piedra",
+        "Apta para sistemas de suelo radiante",
+        "Amplio stock en medidas europeas estándar"
+      ],
+      "pros": [
+        "El contraste mate del relieve crea sombras elegantes con la luz natural",
+        "Aísla notablemente del frío en suelos de porcelánico o mármol",
+        "Buena relación impacto visual/precio en 200×290 cm"
+      ],
+      "cons": [
+        "Los surcos profundos acumulan migas bajo la mesa de comedor",
+        "Los tonos crema claros exigen aspirado semanal constante"
+      ],
+      "analysis": "En interiorismo Japandi la textura sustituye al color fuerte. Paco Home ofrece arcos, rombos y líneas talladas en fibra densa que aportan profundidad acústica y pisada acolchada en salones blancos.",
+      "queryES": "Paco Home alfombra 3D beige geometrica nordica",
+      "queryUS": "Paco Home 3D sculpted cream geometric rug"
+    },
+    {
+      "name": "Benuta Sia Pelo Corto Minimalista",
+      "badge": "Mejor compra económica",
+      "bestFor": "Primeras viviendas, despachos o pisos de alquiler que buscan estética neutra con bajo gasto.",
+      "dimensionsSpec": "80×150, 120×170, 160×230, Ø120 y Ø160 cm",
+      "materialSpec": "Fibra sintética de polipropileno de fácil cuidado",
+      "pileSpec": "7 – 9 mm uniforme",
+      "careSpec": "Paño húmedo · Aspirador diario o robot",
+      "priceRange": "32 – 99 €/$",
+      "keySpecs": [
+        "Rectangulares, pasilleras y redondas",
+        "Acabado mate sin brillos plásticos",
+        "Buena resistencia al roce cotidiano"
+      ],
+      "pros": [
+        "Cubre zonas medianas por menos de la mitad que piezas artesanales",
+        "Ligera para levantarla y sacudirla al aire libre"
+      ],
+      "cons": [
+        "Conviene añadir base antideslizante sobre tarima",
+        "Densidad media menos mullida que Paco Home 3D"
+      ],
+      "analysis": "Benuta Sia actúa como lienzo discreto donde lucen muebles de madera y cerámica artesanal. Su perfil corto impide que las sillas se atasquen y facilita la navegación de robots aspiradores.",
+      "queryES": "Benuta Sia alfombra crema beige pelo corto",
+      "queryUS": "Benuta Sia minimalist neutral rug"
+    },
+    {
+      "name": "nuLOOM Rigo Yute Trenzado a Mano",
+      "badge": "Mejor fibra orgánica auténtica",
+      "bestFor": "Salones wabi-sabi, comedores secos y estancias luminosas que priorizan materia cruda real.",
+      "dimensionsSpec": "122×183, 152×244, 183×274 y 244×305 cm (4'×6' a 8'×10')",
+      "materialSpec": "100% fibra vegetal de yute trenzado sin tintes",
+      "pileSpec": "12 – 15 mm cordón grueso reversible",
+      "careSpec": "Solo limpieza en seco · Evitar agua abundante",
+      "priceRange": "85 – 245 €/$",
+      "keySpecs": [
+        "Trenzado artesanal reversible",
+        "Tono dorado natural sin blanqueadores",
+        "Ideal para capas (layering)"
+      ],
+      "pros": [
+        "Calidez orgánica difícil de imitar con fibras sintéticas",
+        "Reversible: duplica su vida útil al voltearla"
+      ],
+      "cons": [
+        "No tolera líquidos coloreados ni lavado en máquina",
+        "Suelta pequeñas briznas las primeras semanas"
+      ],
+      "analysis": "La nuLOOM Rigo destaca por sus trenzas regulares y bordes rematados, más amables al pie que el sisal puro. Es muy usada en formato 244×305 cm como base bajo una alfombra clara más pequeña.",
+      "queryES": "nuLOOM Rigo alfombra yute trenzado natural",
+      "queryUS": "nuLOOM Rigo braided jute area rug"
+    }
+  ],
+  "sections": [
+    {
+      "id": "claves-visuales-japandi-en-suelos",
+      "heading": "Qué define realmente una alfombra Japandi frente a una nórdica clásica",
+      "level": 2,
+      "paragraphs": [
+        "Frente al nórdico de rombos negros sobre blanco puro, el Japandi rebaja la saturación con tonos tierra pálidos —avena, arena, caliza y topo— y dibujos inspirados en surcos zen, arcos o trenzados manuales.",
+        "La textura sustituye al color intenso: un relieve alto-bajo o un trenzado de cordón grueso aporta calma visual dejando respirar sofás de lino y mesas de roble natural."
+      ],
+      "bullets": [
+        "Paleta: crudo cálido, topo, greige y madera tostada.",
+        "Acabado mate o aterciopelado seco, sin brillos plásticos."
+      ]
+    },
+    {
+      "id": "material-segun-uso-y-transito",
+      "heading": "Cómo elegir entre polipropileno, poliéster 3D y yute natural",
+      "level": 2,
+      "paragraphs": [
+        "Con niños pequeños o mascotas, el yute puro resulta delicado ante derrames o uñas que enganchen lazadas; allí gana JONATHAN Y Skagen porque conserva el dibujo escandinavo y repele humedad.",
+        "Si priorizas confort acústico y caminar descalzo junto al sofá, el poliéster esculpido de Paco Home 3D abriga mejor. Reserva el yute para zonas secas o superpón otra pieza clara encima."
+      ],
+      "table": {
+        "caption": "Matriz rápida de elección según tu ritmo de hogar.",
+        "headers": [
+          "Prioridad",
+          "Fibra",
+          "Modelo",
+          "Precaución"
+        ],
+        "rows": [
+          [
+            "Mascotas y alto paso",
+            "Polipropileno plano",
+            "JONATHAN Y Skagen",
+            "Añadir base antideslizante"
+          ],
+          [
+            "Pisada mullida 3D",
+            "Poliéster esculpido",
+            "Paco Home 3D",
+            "Aspirar ranuras semanales"
+          ],
+          [
+            "Alquiler económico",
+            "Sintética corta",
+            "Benuta Sia",
+            "Talla 160×230 cm mínimo"
+          ],
+          [
+            "Autenticidad orgánica",
+            "Yute trenzado",
+            "nuLOOM Rigo",
+            "Evitar humedad directa"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "medidas-proporciones-salon-japandi",
+      "heading": "Medidas exactas en cm y pies para respetar el aire del espacio",
+      "level": 2,
+      "paragraphs": [
+        "Un fallo habitual en salones minimalistas es elegir una alfombra demasiado pequeña que flota frente al sofá. Para un sofá de 200–220 cm (6'7\"–7'3\"), empieza en 160×230 cm (5'3\"×7'6\") apoyando las patas delanteras encima; en salas mayores sube a 200×290 cm o 244×305 cm (8'×10')."
+      ],
+      "callout": {
+        "label": "Regla de los 30 cm perimetrales",
+        "text": "Deja entre 30 y 45 cm de suelo visible hacia las paredes para realzar la serenidad japonesa y evitar sensación de moqueta pesada."
+      }
+    },
+    {
+      "id": "mantenimiento-tonos-claros-sin-estres",
+      "heading": "Cuidados esenciales para que el crudo y el arena no grisaceen",
+      "level": 2,
+      "paragraphs": [
+        "Aspira dos veces por semana con cabezal liso en yute y relieve 3D para frenar el polvo fino antes de que penetre en el nudo. Girar la alfombra 180 grados cada cuatro o cinco meses iguala desgaste y sol junto a ventanales."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué alfombra Japandi comprar según tu presupuesto y suelo",
+    "paragraphs": [
+      "Si buscas la pieza más práctica para vivir sin miedo a las manchas y encajar líneas curvas minimalistas en cualquier salón o comedor, la JONATHAN Y Skagen lidera por resistencia y fácil mantenimiento. En cambio, para crear un rincón acogedor de tardes descalzas donde la textura sea protagonista bajo la luz lateral, Paco Home 3D aporta el volumen que las alfombras planas no alcanzan.",
+      "Los amantes de los materiales vivos disfrutarán la calidez artesanal de la nuLOOM Rigo de yute trenzado, especialmente brillante en casas secas y luminosas, mientras que Benuta Sia ofrece el punto de entrada más sensato en precio para dormitorios secundarios, despachos o viviendas de alquiler."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Una alfombra de yute como nuLOOM Rigo encaja en suelo radiante?",
+      "answer": "Sí, pero conviene vigilar la humedad ambiental y no superar temperaturas moderadas en el circuito. El yute es una fibra natural transpirable que transmite calor de forma progresiva, aunque resecarlo en exceso durante el invierno puede hacerlo más rígido."
+    },
+    {
+      "question": "¿Cómo evitar que los robots aspiradores se atasquen en alfombras con relieve 3D?",
+      "answer": "Mantén el cepillo lateral en velocidad media y evita colocar muebles muy bajos que obliguen al robot a subir diagonalmente por los bordes. Los modelos de pelo corto como JONATHAN Y Skagen y Benuta Sia suelen ofrecer una navegación mucho más fluida."
+    },
+    {
+      "question": "¿Queda bien combinar una alfombra grande de yute con una pequeña geométrica encima?",
+      "answer": "Es uno de los recursos más efectivos del estilo Japandi. Usar una base de yute de 244×305 cm (8'×10') y superponer una pieza clara de 120×170 cm o 152×244 cm suma aislamiento acústico, enmarca la mesa de centro y reduce el gasto total."
+    },
+    {
+      "question": "¿Qué tono claro disimula mejor las huellas en un salón muy usado?",
+      "answer": "Los tonos avena, arena moteada y topo claro aguantan mucho mejor el paso diario que el blanco marfil liso. Los diseños con trazos curvos o cambios sutiles de altura ayudan a camuflar pelusas y sombras entre aspirados."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-salon-modernas-calidad-precio",
+    "mejores-alfombras-yute-fibras-naturales-salon",
+    "nuloom-rigo-alfombra-yute-trenzado-analisis"
+  ]
+}

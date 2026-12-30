@@ -1,0 +1,192 @@
+{
+  "id": 349,
+  "slug": "vinagre-bicarbonato-agua-oxigenada-cuando-si-no",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "limpieza-cuidado-alfombras",
+  "title": "Vinagre, bicarbonato y agua oxigenada: en qué fibras sí y no",
+  "metaDescription": "Descubre en qué fibras de alfombra sí o no usar vinagre blanco, bicarbonato y agua oxigenada: riesgos de pH, decoloración, tabla práctica y alternativas.",
+  "primaryKeyword": "vinagre bicarbonato limpiar alfombra",
+  "secondaryKeywords": [
+    "vinagre bicarbonato limpiar guía práctica",
+    "vinagre bicarbonato limpiar trucos casa",
+    "limpieza cuidado alfombras consejos",
+    "cuidados vinagre bicarbonato limpiar"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Limpieza puntual doméstica",
+    "material": "Sintéticas, algodón, lana, seda y yute",
+    "careOrBacking": "Prueba previa en esquina oculta"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "readTime": "5 min de lectura",
+  "wordCount": 1013,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El vinagre blanco diluido y el bicarbonato en seco son útiles en alfombras sintéticas y algodón resistente, pero conviene evitarlos o limitarlos en lana teñida, seda, viscosa y yute por sensibilidad al pH y la humedad. El agua oxigenada al 3% solo debe usarse en manchas orgánicas sobre fibras sintéticas claras tras hacer prueba de color en un rincón oculto.",
+  "products": [
+    {
+      "name": "Bissell SpotClean HydroSteam 3700N",
+      "badge": "Alternativa segura sin residuos",
+      "bestFor": "Hogares con mascotas o niños que quieren extraer manchas profundas y restos de bicarbonato con agua limpia y vapor.",
+      "dimensionsSpec": "Portátil compacto (depósito 1,9 L limpia / 1,5 L sucia)",
+      "materialSpec": "Sistema inyección-extracción con vapor",
+      "careSpec": "Usar únicamente fórmulas compatibles de baja espuma",
+      "priceRange": "189 – 259 €/$",
+      "keySpecs": [
+        "Extrae humedad evitando cercos oscuros",
+        "Elimina residuos alcalinos o jabonosos acumulados"
+      ],
+      "pros": [
+        "Sustituye mezclas caseras imprecisas y reduce drásticamente el tiempo de secado"
+      ],
+      "cons": [
+        "No es apta para empapar yute natural ni viscosa delicada"
+      ],
+      "analysis": "Cuando ya se ha aplicado bicarbonato varias veces sobre el mismo rincón, una máquina de extracción recupera los microgranos alojados en la base del tejido que una aspiradora doméstica estándar no logra levantar.",
+      "queryES": "Bissell SpotClean HydroSteam 3700N limpia alfombras",
+      "queryUS": "Bissell SpotClean HydroSteam portable carpet cleaner"
+    },
+    {
+      "name": "Dr. Beckmann Quitamanchas Alfombras Pet",
+      "badge": "Fórmula con pH controlado",
+      "bestFor": "Manchas puntuales de café, barro o mascotas en polipropileno, poliéster y algodón teñido estable.",
+      "dimensionsSpec": "Botella 650 ml con cepillo aplicador suave",
+      "materialSpec": "Oxígeno activo y neutralizador de olores sin cloro",
+      "careSpec": "Dejar actuar 3 minutos y retirar con paño húmedo",
+      "priceRange": "6 – 12 €/$",
+      "keySpecs": [
+        "Fórmula probada dermatológicamente",
+        "Incluye cepillo suave de silicona/cerdas"
+      ],
+      "pros": [
+        "Controla mejor la concentración que el agua oxigenada casera abierta hace meses"
+      ],
+      "cons": [
+        "Evitar en lana virgen sin comprobar etiqueta, seda y yute"
+      ],
+      "analysis": "Para manchas recientes, un quitamanchas formulado específicamente para tapicería aporta estabilidad química y evita sorpresas de sangrado cromático.",
+      "queryES": "Dr Beckmann quitamanchas alfombras mascotas cepillo",
+      "queryUS": "Dr Beckmann carpet stain remover brush"
+    }
+  ],
+  "sections": [
+    {
+      "id": "la-trampa-quimica-del-vinagre-con-bicarbonato",
+      "heading": "El mito de mezclar vinagre y bicarbonato a la vez",
+      "level": 2,
+      "paragraphs": [
+        "En vídeos de limpieza doméstica abunda la receta mágica de verter bicarbonato y acto seguido vinagre blanco para contemplar espuma blanca efervescente sobre una alfombra manchada. Aunque la reacción parece muy potente a simple vista, en términos químicos se neutralizan mutuamente: el ácido acético del vinagre (pH ~2,5) reacciona con el bicarbonato alcalino (pH ~8,5) generando gas CO₂, agua y una sal de acetato de sodio con poder detergente muy limitado.",
+        "Lo realmente eficaz es emplear cada ingrediente por separado según su función concreta. El vinagre diluido en agua tibia sirve para ablandar residuos minerales y rebajar restos alcalinos de otros jabones, mientras que el bicarbonato seco actúa como absorbente mecánico de olores y grasa leve antes de aspirar."
+      ]
+    },
+    {
+      "id": "matriz-compatibilidad-fibras-quimicos",
+      "heading": "En qué fibras sí funcionan y dónde pueden causar daños irreversibles",
+      "level": 2,
+      "paragraphs": [
+        "Antes de aplicar cualquier remedio de despensa, identifica la composición exacta en la etiqueta trasera. Una solución inofensiva sobre poliéster puede desencadenar amarilleo por celulosa o pérdida de brillo en pocos minutos sobre viscosa o lana delicada."
+      ],
+      "table": {
+        "headers": [
+          "Fibra de alfombra",
+          "Vinagre diluido (1:2)",
+          "Bicarbonato en seco",
+          "Agua oxigenada 3%"
+        ],
+        "rows": [
+          [
+            "Polipropileno / Poliéster claro",
+            "Sí, seguro y eficaz",
+            "Sí (aspirar bien)",
+            "Sí, previa prueba oculta"
+          ],
+          [
+            "Poliéster / Nylon oscuro",
+            "Sí, aclarando después",
+            "Sí, con moderación",
+            "Riesgo de aclarar tinte"
+          ],
+          [
+            "Algodón natural lavable",
+            "Sí, dosis suave puntual",
+            "Sí, sin humedecer",
+            "Solo sobre blanco/crudo"
+          ],
+          [
+            "Lana virgen o anudada",
+            "Solo muy diluido (1:4)",
+            "Evitar uso repetido (reseca)",
+            "No: daña proteína y tinte"
+          ],
+          [
+            "Yute, sisal y fibras vegetales",
+            "No (genera cercos oscuros)",
+            "Con cautela, cepillo seco",
+            "No: decoloración y manchas"
+          ],
+          [
+            "Seda y viscosa / rayón",
+            "No (pérdida de lustre)",
+            "No (apelmaza la fibra)",
+            "No: daño permanente"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Regla de la prueba en 10 minutos",
+        "text": "Empapa un bastoncillo de algodón con la solución elegida y frótalo suavemente en una esquina trasera poco visible. Presiona con un paño blanco seco: si se transfiere color o la textura cambia al tacto, detén el uso de inmediato."
+      }
+    },
+    {
+      "id": "como-usar-cada-ingrediente-con-seguridad",
+      "heading": "Protocolo seguro paso a paso para los tres productos",
+      "level": 2,
+      "paragraphs": [
+        "El agua oxigenada de farmacia (peróxido de hidrógeno al 3%) rompe pigmentos orgánicos como sangre reciente, café claro o vino en alfombras sintéticas claras. Jamás emplees versiones concentradas de peluquería ni mezcles peróxido con vinagre en el mismo frasco, ya que generan ácido peracético irritante para ojos y vías respiratorias.",
+        "Cuando recurras al bicarbonato en seco para quitar olores suaves, espolvorea una capa muy ligera —como azúcar glas, nunca montones gruesos— y espera entre 20 y 40 minutos antes de aspirar lentamente en varias pasadas. Las partículas finas en exceso son abrasivas y acortan la vida útil del motor y los filtros HEPA de muchas aspiradoras ciclónicas."
+      ],
+      "bullets": [
+        "Vinagre blanco de limpieza: diluye siempre 1 parte de vinagre por 2 o 3 de agua fría o tibia; aplica con pulverizador fino sin empapar el reverso de látex o yute.",
+        "Bicarbonato sódico: utilízalo únicamente sobre alfombra completamente seca; si toca una zona húmeda se convierte en una pasta rígida difícil de retirar.",
+        "Agua oxigenada al 3%: seca primero la mancha con papel blanco, rocía una pulverización medida, deja actuar 5 a 10 minutos protegida del sol directo y aclara con paño húmedo."
+      ]
+    },
+    {
+      "id": "cuando-abandonar-remedios-caseros",
+      "heading": "Cuándo dejar los remedios caseros y pasar a enzimas o limpieza profesional",
+      "level": 2,
+      "paragraphs": [
+        "Los ingredientes de cocina tienen un techo claro frente a problemas biológicos reales. La orina de perro o gato contiene ácido úrico en cristales insolubles que el vinagre apenas enmascara durante unas horas; en cuanto sube la humedad ambiental, el olor reaparece y el animal vuelve a marcar. Ahí solo funciona un limpiador enzimático con bacterias activas que digieren los cristales en profundidad.",
+        "Tampoco experimentes con manchas de tinta permanente, grasa de cocina incrustada o moho antiguo en piezas de lana persa, kilim artesanal o viscosa brillante. En esos casos, el coste de un taller especializado resulta muy inferior al valor que perderías tras un cerco oxidado irreversible."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El bicarbonato puede estropear una aspiradora robot o sin cable?",
+      "answer": "Sí si se usa con frecuencia o en grandes cantidades. El polvo mineral fino atraviesa los prefiltros de espuma, obstruye los filtros plisados y acelera el desgaste de los rodamientos del cepillo rotatorio. Si necesitas aspirarlo, utiliza una aspiradora de trineo con bolsa o limpia los filtros inmediatamente."
+    },
+    {
+      "question": "¿El vinagre deja olor agrio permanente en la alfombra?",
+      "answer": "No si se aplica diluido y sin saturar el relleno interior. El olor ácido desaparece completamente en unas pocas horas cuando la pieza se seca por completo en una habitación ventilada."
+    },
+    {
+      "question": "¿Puedo usar agua oxigenada en una alfombra de lana blanca?",
+      "answer": "No es recomendable. Aunque la fibra sea clara, el peróxido ataca la queratina natural de la lana, la vuelve áspera y puede generar un cerco amarillento tras exponerse a la luz del día."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-aspiradoras-lava-alfombras-tapicerias",
+    "mejores-quitamanchas-limpiadores-enzimaticos-alfombras",
+    "bissell-spotclean-hydrosteam-3700n-analisis-opiniones"
+  ]
+}

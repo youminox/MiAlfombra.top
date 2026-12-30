@@ -1,0 +1,192 @@
+{
+  "id": 182,
+  "slug": "capacidad-kg-lavadora-segun-medida-alfombra",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-lavables",
+  "title": "Qué tamaño de alfombra cabe según los kg de tu lavadora",
+  "metaDescription": "Descubre qué tamaño de alfombra cabe según los kg de tu lavadora (6 a 18 kg), tabla de medidas cm y pies, señales de sobrecarga y cuándo ir a lavandería.",
+  "primaryKeyword": "qué tamaño de alfombra cabe en lavadora",
+  "secondaryKeywords": [
+    "qué tamaño de guía práctica",
+    "qué tamaño de trucos casa",
+    "alfombras lavables consejos",
+    "cuidados qué tamaño de"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "60×90 a 200×300 cm (lavadora 6–18 kg)",
+    "material": "Algodón, poliéster y fundas 2 piezas",
+    "careOrBacking": "Regla de tambor con 10–15 cm libres"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "5 min de lectura",
+  "wordCount": 1055,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En una lavadora doméstica de 6–7 kg caben alfombras lavables de hasta 120×160 o 140×200 cm finas; en 8–9 kg entran formatos de 160×230 cm de poliéster ligero o 140×200 cm de algodón grueso; y para piezas de 200×300 cm (6'7\"×9'10\") hace falta un tambor de 12–18 kg de lavandería autoservicio. Debe quedar siempre un palmo libre superior.",
+  "products": [
+    {
+      "name": "Paco Home Lavable Boho Antideslizante",
+      "badge": "Fácil de encajar en 7 kg",
+      "bestFor": "Hogares con lavadoras compactas de 6 a 8 kg que quieren lavar formatos medianos sin forzar el tambor.",
+      "materialSpec": "100% poliéster de perfil fino con base antideslizante",
+      "careSpec": "Lavado delicado 30 °C",
+      "priceRange": "45 – 99 €/$",
+      "keySpecs": [
+        "Volumen plegado reducido",
+        "Secado rápido",
+        "Sin pelusa de algodón"
+      ],
+      "pros": [
+        "Ocupa menos espacio mojada que el algodón artesanal grueso"
+      ],
+      "cons": [
+        "Menos mullida que una alfombra de algodón denso"
+      ],
+      "analysis": "Si tu lavadora es de 7 kg y necesitas vestir un salón estándar de 160×230 cm, el poliéster fino de bajo gramaje reduce drásticamente el volumen en húmedo frente al algodón pesado.",
+      "queryES": "Paco Home alfombra lavable fina",
+      "queryUS": "Paco Home thin washable rug"
+    },
+    {
+      "name": "Ruggable Clásica (Sistema 2 piezas)",
+      "badge": "Óptima para formatos XXL",
+      "bestFor": "Salones amplios donde solo se mete la funda textil fina en la lavadora y la base queda en el suelo.",
+      "materialSpec": "Funda superior de poliéster impermeable + base aparte",
+      "careSpec": "Lavadora 30 °C (hasta 245×305 cm en 9–10 kg)",
+      "priceRange": "179 – 490 €/$",
+      "keySpecs": [
+        "Separa tejido y base antideslizante",
+        "Reduce peso en mojado"
+      ],
+      "pros": [
+        "Permite lavar medidas de salón grandes sin acudir a lavandería"
+      ],
+      "cons": [
+        "Inversión inicial bastante superior a modelos de una sola pieza"
+      ],
+      "analysis": "El concepto desmontable resuelve el gran límite de las lavadoras domésticas: al no meter goma pesada ni acolchado en el tambor, una funda de salón grande abulta menos que un edredón de verano.",
+      "queryES": "Ruggable alfombra lavable 2 piezas",
+      "queryUS": "Ruggable two piece washable rug"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-mas-el-volumen-que-el-peso-seco",
+      "heading": "Por qué una alfombra ligera puede sobrecargar tu lavadora al mojarse",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente consiste en pesar la alfombra seca en la báscula del baño y pensar que una pieza de 4 kg entra sobrada en una lavadora de 7 kg. El problema real no es el peso en seco, sino la absorción de agua y el volumen que ocupa al plegarse dentro del tambor.",
+        "Una alfombra de algodón grueso de 140×200 cm puede multiplicar su peso por dos o tres en cuanto se empapa durante el aclarado. Si el tejido llena todo el cilindro impidiendo que caiga con el giro, el agua jabonosa no atravesará el centro de la pieza y los rodamientos sufrirán durante el centrifugado."
+      ],
+      "bullets": [
+        "Deja siempre un hueco de unos 10 a 15 cm (un palmo) entre la alfombra doblada y el techo del tambor.",
+        "Las alfombras de poliéster plano o chenilla absorben bastante menos agua que las de algodón de pelo alto.",
+        "Las lavadoras americanas de carga superior con agitador central no sirven para piezas grandes porque retuercen la trama."
+      ]
+    },
+    {
+      "id": "tabla-capacidad-kg-segun-medida",
+      "heading": "Tabla exacta: qué tamaño cabe según los kg de tu lavadora",
+      "level": 2,
+      "paragraphs": [
+        "Usa esta referencia orientativa según el material y la capacidad nominal de tu máquina de carga frontal. Ante la duda entre dos rangos, escoge siempre el tambor mayor."
+      ],
+      "table": {
+        "headers": [
+          "Capacidad lavadora",
+          "Algodón artesanal (grueso)",
+          "Poliéster / Chenilla (fino)",
+          "Funda desmontable (2 piezas)"
+        ],
+        "rows": [
+          [
+            "6 – 7 kg (doméstica compacta)",
+            "Hasta 120×160 cm (4'×5'3\")",
+            "Hasta 140×200 cm (4'7\"×6'7\")",
+            "Hasta 150×215 cm (5'×7')"
+          ],
+          [
+            "8 – 9 kg (doméstica estándar)",
+            "Hasta 140×200 cm (4'7\"×6'7\")",
+            "Hasta 160×230 cm (5'3\"×7'6\")",
+            "Hasta 185×275 cm (6'×9')"
+          ],
+          [
+            "10 – 11 kg (doméstica XL)",
+            "Hasta 170×240 cm (5'7\"×7'10\")",
+            "Hasta 200×290 cm (6'7\"×9'6\")",
+            "Hasta 245×305 cm (8'×10')"
+          ],
+          [
+            "14 – 18 kg (autoservicio)",
+            "200×300 cm (6'7\"×9'10\")",
+            "240×340 cm (7'10\"×11'2\")",
+            "275×365 cm (9'×12')"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-doblar-la-alfombra-para-aprovechar-el-tambor",
+      "heading": "Cómo plegar la alfombra antes de introducirla para evitar golpes",
+      "level": 2,
+      "paragraphs": [
+        "Hacer una bola apretada con la alfombra desequilibra el tambor en segundos. Lo correcto es doblarla en acordeón o en tercios largos dejando la cara con pelo hacia fuera para que reciba el chorro de agua y detergente, y las zonas con base antideslizante protegidas hacia el interior.",
+        "Después, enróllala floja formando una C alrededor del perímetro interior del tambor en lugar de comprimirla en el fondo. Esta distribución circular ayuda a que la máquina se equilibre al arrancar el centrifugado suave de 400–600 rpm."
+      ],
+      "callout": {
+        "label": "Señal clara de sobrecarga",
+        "text": "Si tienes que empujar la alfombra con ambas manos para conseguir cerrar el pestillo de la puerta, NO inicies el ciclo: acude a una lavandería autoservicio cercana y protege los amortiguadores de tu lavadora."
+      }
+    },
+    {
+      "id": "lavanderias-autoservicio-cuanto-cuestan-y-como-usarlas",
+      "heading": "Cuándo compensa la lavandería autoservicio y cómo preparar la visita",
+      "level": 2,
+      "paragraphs": [
+        "Para alfombras de 170×240 cm gruesas o 200×300 cm en una sola pieza, usar una máquina industrial de 14 a 18 kg una o dos veces al año resulta sorprendentemente barato y mucho más higiénico. Al sobrar espacio real dentro del tambor, el aclarado elimina cada resto de jabón y pelos de mascota.",
+        "Comprueba antes las normas del local, porque algunas lavanderías reservan tambores específicos para textiles de mascota o artículos voluminosos. Lleva tu propio detergente líquido neutro en un bote pequeño si no sabes si el dosificador automático incluye suavizante, y selecciona el programa frío o de 30 °C con centrifugado suave."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-que-danan-la-maquina",
+      "heading": "Tres errores frecuentes que arruinan alfombra y lavadora a la vez",
+      "level": 2,
+      "paragraphs": [
+        "Incluso cuando el tamaño es compatible, ciertos descuidos disparan las averías domésticas. Revisa estos puntos antes de cada lavado profundo para alargar la vida de la pieza y del electrodoméstico."
+      ],
+      "bullets": [
+        "Meter la alfombra junto con toallas o sábanas para 'equilibrar': los flecos se enganchan y el aclarado empeora.",
+        "Olvidar aspirar arena, tierra o pelos antes de lavar: obstruyen el filtro inferior de la bomba de desagüe.",
+        "Elegir centrifugado de 1.200 rpm: desequilibra la suspensión y cuartea los puntos de goma TPR del reverso."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cabe una alfombra de 160×230 cm en una lavadora de 8 kg?",
+      "answer": "Si es de poliéster plano o chenilla ligera de una sola pieza, normalmente sí entra justita en 8 kg. Si es de algodón grueso artesanal o lleva respaldo acolchado rígido, conviene subir a 9–10 kg o usar una lavandería autoservicio."
+    },
+    {
+      "question": "¿Puedo lavar una alfombra redonda de 150 cm en una lavadora de 7 kg?",
+      "answer": "Sí, las alfombras redondas de algodón lavable de Ø 150 cm tienen una superficie similar a un rectángulo de 120×150 cm y suelen lavarse cómodamente solas en tambores frontales de 6 a 7 kg."
+    },
+    {
+      "question": "¿Qué hago si la lavadora vibra mucho o no quiere centrifugar?",
+      "answer": "Detén el ciclo, abre la puerta cuando desbloquee, recoloca la alfombra en forma de anillo pegada al borde del tambor y programa únicamente aclarado más centrifugado bajo a 400 rpm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-lavables-lavadora-calidad-precio",
+    "mejores-alfombras-lavables-mascotas-perros-gatos",
+    "lorena-canals-bereber-criss-cross-analisis-opiniones"
+  ]
+}

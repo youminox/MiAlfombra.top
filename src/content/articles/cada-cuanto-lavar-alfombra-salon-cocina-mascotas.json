@@ -1,0 +1,184 @@
+{
+  "id": 189,
+  "slug": "cada-cuanto-lavar-alfombra-salon-cocina-mascotas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-lavables",
+  "title": "Cada cuánto lavar una alfombra según mascotas, niños y uso",
+  "metaDescription": "Descubre cada cuánto lavar una alfombra de salón, dormitorio, cocina o entrada según si tienes mascotas, niños pequeños o alergias, con tabla guía.",
+  "primaryKeyword": "cada cuánto lavar una alfombra",
+  "secondaryKeywords": [
+    "cada cuánto lavar guía práctica",
+    "cada cuánto lavar trucos casa",
+    "alfombras lavables consejos",
+    "cuidados cada cuánto lavar"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Salón, dormitorio, cocina y entrada",
+    "material": "Lavables, sintéticas y lana",
+    "careOrBacking": "Calendario realista según tránsito"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "5 min de lectura",
+  "wordCount": 959,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En un salón sin mascotas basta lavar la alfombra a fondo cada 12 a 18 meses combinando aspirado semanal. Con niños pequeños o perros conviene acortar el ciclo a cada 3 o 6 meses; en alfombras lavables de cocina o junto a puertas de calle, el lavado mensual o quincenal mantiene a raya grasa, olores y alérgenos.",
+  "products": [
+    {
+      "name": "Paco Home Lavable Boho antideslizante",
+      "badge": "Lavado frecuente económico",
+      "bestFor": "Cocinas, salones con mascotas o zonas infantiles que necesitan lavadora cada pocas semanas sin sufrir desgaste.",
+      "materialSpec": "100% poliéster OEKO-TEX con base antideslizante",
+      "careSpec": "Lavado suave 30 °C · Secado rápido",
+      "priceRange": "45 – 99 €/$",
+      "keySpecs": [
+        "Resiste lavados trimestrales sin perder forma",
+        "Secado en pocas horas al aire"
+      ],
+      "pros": [
+        "Mantenimiento autónomo económico durante todo el año"
+      ],
+      "cons": [
+        "Tacto más fino que una alfombra de algodón gruesa o lana"
+      ],
+      "analysis": "Si sabes que tendrás que lavar con frecuencia por perros o cocina diaria, una pieza sintética de secado rápido ahorra muchísimo tiempo.",
+      "queryES": "Paco Home alfombra lavable antideslizante salon",
+      "queryUS": "Paco Home washable non slip area rug"
+    },
+    {
+      "name": "Kärcher SE 4001 / SE 4 inyección-extracción",
+      "badge": "Para alfombras grandes fijas",
+      "bestFor": "Higienizar cada 6 o 12 meses alfombras de salón no lavables en lavadora junto con sofás y colchones.",
+      "materialSpec": "Sistema inyección-extracción 4 L",
+      "careSpec": "Detergente baja espuma · Secado 4–8 h",
+      "priceRange": "219 – 289 €/$",
+      "keySpecs": [
+        "No requiere sacar piezas pesadas de casa",
+        "Elimina ácaros y grasa acumulada"
+      ],
+      "pros": [
+        "Amortizable rápidamente frente a tintorerías de alfombras"
+      ],
+      "cons": [
+        "Requiere espacio para guardarla todo el año"
+      ],
+      "analysis": "Es la opción más realista para mantener higiénicas las alfombras de 200×300 cm que no entran en la máquina doméstica.",
+      "queryES": "Karcher SE 4001 limpia alfombras tapicerias",
+      "queryUS": "Karcher SE 4001 carpet extraction cleaner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-aspirado-vs-lavado-profundo",
+      "heading": "Por qué lavar demasiado a menudo también puede acortar la vida útil de la alfombra",
+      "level": 2,
+      "paragraphs": [
+        "Conviene distinguir entre el aspirado rutinario —que elimina arena abrasiva capaz de cortar los hilos desde la base— y el lavado completo con agua y detergente. Abusar del lavado en máquina cada dos semanas en alfombras que no lo requieren desgasta prematuramente los tintes, aplasta la torsión de la fibra y reseca las bases antideslizantes de goma TPR o látex.",
+        "La clave no está en aplicar una cifra única a toda la casa, sino en ajustar la frecuencia a la estancia, al número de habitantes y a la sensibilidad respiratoria de tu familia."
+      ],
+      "bullets": [
+        "Aspirado regular (1–3 veces/semana): evita el 80 % de la suciedad visible y alarga el tiempo entre lavados.",
+        "Ventilación y rotación semestral: ayuda a eliminar olores encerrados y equilibrar el desgaste solar.",
+        "Limpieza localizada inmediata: impide que una mancha puntual obligue a lavar toda la pieza antes de tiempo."
+      ]
+    },
+    {
+      "id": "tabla-calendario-lavado-realista",
+      "heading": "Frecuencia recomendada según estancia, mascotas y presencia de niños",
+      "level": 2,
+      "paragraphs": [
+        "Utiliza este calendario orientativo como referencia equilibrada entre higiene doméstica real y conservación textil."
+      ],
+      "table": {
+        "headers": [
+          "Estancia / perfil del hogar",
+          "Aspirado semanal",
+          "Lavado profundo / lavadora",
+          "Método ideal"
+        ],
+        "rows": [
+          [
+            "Salón adultos sin mascotas",
+            "1 vez por semana",
+            "Cada 12 – 18 meses",
+            "Extracción o tintorería"
+          ],
+          [
+            "Salón con perros o gatos",
+            "2 – 4 veces por semana",
+            "Cada 3 – 6 meses",
+            "Lavadora 30 °C o SE 4001"
+          ],
+          [
+            "Dormitorio con alérgicos",
+            "2 veces por semana",
+            "Cada 2 – 3 meses",
+            "Algodón/sintética lavable"
+          ],
+          [
+            "Alfombra lavable de cocina",
+            "Barrido / aspirado diario",
+            "Cada 3 – 4 semanas",
+            "Ciclo frío sin suavizante"
+          ],
+          [
+            "Cuarto infantil / gateo",
+            "2 – 3 veces por semana",
+            "Cada 1 – 2 meses",
+            "Lavado delicado 30 °C"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "senales-de-que-toca-lavar-ya",
+      "heading": "Cinco señales inequívocas de que no debes esperar al próximo calendario",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de los meses marcados en el calendario, la propia alfombra te avisa cuando la suciedad profunda se ha acumulado. Un olor suave a humedad o a mascota nada más cerrar la ventana, zonas de paso que se ven notablemente más apagadas que el área escondida bajo el sofá, o estornudos repetidos al sentarte a jugar con niños indican que el aspirado superficial ya no es suficiente.",
+        "También conviene adelantar la limpieza cuando una alfombra se siente ligeramente áspera o pegajosa al caminar descalzo: suelen ser restos invisibles de jabón mal aclarado, grasa ambiental de cocina o aerosoles acumulados durante el invierno que atrapan polvo nuevo con el doble de rapidez."
+      ],
+      "callout": {
+        "label": "Truco rápido entre lavados",
+        "text": "Para refrescar olores ligeros sin mojar la pieza, espolvorea una capa fina de bicarbonato sódico en seco, déjala actuar 20 minutos y aspira lentamente en dos direcciones."
+      }
+    },
+    {
+      "id": "mejor-epoca-del-ano-para-lavar",
+      "heading": "El mejor momento del año para hacer la limpieza anual en casa",
+      "level": 2,
+      "paragraphs": [
+        "Salvo en accidentes urgentes de mascotas o comida, programa los lavados profundos en primavera tardía o inicios de otoño. En esas semanas hay menos polvo de verano, la calefacción no reseca el ambiente en exceso y las temperaturas suaves con brisa permiten secar cualquier pieza horizontalmente a la sombra en menos de un día sin malos olores.",
+        "Si acostumbras a retirar las alfombras gruesas durante julio y agosto, lávalas o límpialas con inyección-extracción justo antes de guardarlas y espera a que estén totalmente secas por ambas caras. Almacenar una alfombra ligeramente húmeda o con restos orgánicos de comida dentro de un plástico sellado favorece manchas de moho y olores persistentes difíciles de recuperar al regreso del otoño. En las piezas de cocina que se lavan cada mes, usa siempre la mitad de detergente líquido neutro recomendado y realiza un aclarado extra para impedir que los residuos atraigan grasa ambiental y oscurezcan el dibujo en pocos días."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Conviene lavar una alfombra de lana cada pocos meses?",
+      "answer": "No. La lana contiene lanolina natural que repele manchas y polvo. Con aspirado suave semanal y una limpieza profesional o profunda cada 18 a 24 meses suele mantenerse en excelente estado."
+    },
+    {
+      "question": "¿Qué hago si tengo mascotas pero mi alfombra no es lavable en lavadora?",
+      "answer": "Combina aspirado frecuente con cepillo antienredos, bicarbonato en seco para olores suaves y una limpieza de inyección-extracción cada 4 a 6 meses sobre las zonas de descanso."
+    },
+    {
+      "question": "¿Las alfombras lavables en cocina aguantan lavado mensual todo el año?",
+      "answer": "Sí, siempre que utilices agua fría o máximo 30 °C, programa delicado sin suavizante ni lejía y secado al aire lejos de la secadora caliente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-lavables-lavadora-calidad-precio",
+    "mejores-alfombras-lavables-mascotas-perros-gatos",
+    "lorena-canals-bereber-criss-cross-analisis-opiniones"
+  ]
+}

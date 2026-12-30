@@ -1,0 +1,140 @@
+{
+  "id": 196,
+  "slug": "cuanto-dura-alfombra-lavable-con-lavados-frecuentes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-lavables",
+  "title": "Cuántos lavados aguanta una alfombra lavable antes de deformarse",
+  "metaDescription": "Descubre cuántos lavados aguanta una alfombra lavable antes de deformarse o perder base TPR: vida útil real por material, señales de desgaste y trucos.",
+  "primaryKeyword": "duración alfombra lavable",
+  "secondaryKeywords": [
+    "duración alfombra lavable guía práctica",
+    "duración alfombra lavable trucos casa",
+    "alfombras lavables consejos",
+    "cuidados duración alfombra lavable"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "120×170 a 200×300 cm",
+    "material": "Algodón, poliéster TPR y sistemas de 2 piezas",
+    "careOrBacking": "15 a 50+ lavados según construcción"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 1007,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una alfombra lavable de buena construcción suele soportar entre 15 y 50 lavados domésticos antes de mostrar deformación visible, pérdida de color o deterioro de la base. Los modelos económicos con respaldo TPR resisten unos 12–20 ciclos en frío; el algodón artesanal sin goma y las fundas de dos piezas alcanzan con facilidad los 30–50 lavados si se secan siempre extendidas al aire.",
+  "products": [
+    {
+      "name": "Ruggable Funda Lavable 2 Piezas",
+      "badge": "Mayor resistencia a lavados",
+      "bestFor": "Hogares con perros o niños donde se lava la superficie cada pocas semanas sin dañar la base.",
+      "materialSpec": "Funda de poliéster plano sin respaldo de goma",
+      "careSpec": "Lavado en frío 30 °C y secadora baja",
+      "priceRange": "189 – 380 €/$",
+      "keySpecs": ["Base separada con velcro", "Sin agrietado de látex", "Bordes termosellados"],
+      "pros": ["Al lavar solo la cubierta superior desaparece el desgaste del reverso adherente", "Soporta decenas de lavados conservando las esquinas rectas"],
+      "cons": ["Coste inicial elevado frente a modelos de una sola pieza"],
+      "analysis": "Separar la capa textil de la base resuelve el punto débil más habitual en el lavado mecánico: el calor y el rozamiento ya no degradan ninguna goma trasera.",
+      "queryES": "Ruggable alfombra lavable dos piezas",
+      "queryUS": "Ruggable two piece washable rug"
+    },
+    {
+      "name": "Lorena Canals Algodón Natural Lavable",
+      "badge": "Larga vida en fibra natural",
+      "bestFor": "Dormitorios y zonas infantiles con lavados trimestrales y cuidado suave.",
+      "materialSpec": "100% algodón trenzado sin colas sintéticas",
+      "careSpec": "Ciclo delicado 30 °C y secado plano a la sombra",
+      "priceRange": "159 – 249 €/$",
+      "keySpecs": ["Sin adhesivos ocultos", "Tintes naturales", "Fácil doblado en 7–9 kg"],
+      "pros": ["Envejece con naturalidad sin soltar polvo blanco de respaldo", "Recupera la suavidad tras cada lavado suave"],
+      "cons": ["Puede encoger un 2–3% si se usa agua caliente por error"],
+      "analysis": "Al carecer de base plástica rígida, sus lavados no dependen de un pegamento que se deshaga: la única precaución es mantener agua fría y secado horizontal.",
+      "queryES": "Lorena Canals alfombra algodon lavable",
+      "queryUS": "Lorena Canals cotton washable rug"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-se-estropea-primero",
+      "heading": "Qué parte de una alfombra lavable falla primero y por qué",
+      "level": 2,
+      "paragraphs": [
+        "En la práctica diaria, rara vez se rompe el tejido de la cara superior; el envejecimiento llega por otros tres puntos: el agrietamiento de la base antideslizante TPR/látex, el ondulado de las esquinas tras centrifugados fuertes y la pérdida de nitidez en estampados impresos sobre poliéster fino.",
+        "Por eso una alfombra económica lavada cada diez días con agua tibia y centrifugado a 1.200 rpm puede perder forma en menos de un año, mientras la misma pieza lavada en frío a 400–600 rpm cada dos meses supera holgadamente los tres o cuatro años en perfecto estado."
+      ],
+      "bullets": [
+        "El agua por encima de 30 °C debilita el adhesivo entre la cara impresa y el reverso de goma.",
+        "Meter una pieza grande apretada en un tambor pequeño retuerce las costuras perimetrales.",
+        "Colgarla empapada con pinzas estira definitivamente la esquina superior por efecto del peso."
+      ]
+    },
+    {
+      "id": "vida-util-por-construccion",
+      "heading": "Estimación realista de ciclos por tipo de alfombra lavable",
+      "level": 2,
+      "paragraphs": [
+        "Las cifras siguientes suponen lavado doméstico en frío o 30 °C con jabón líquido neutro, centrifugado suave y secado al aire."
+      ],
+      "table": {
+        "headers": ["Sistema / material", "Lavados antes de desgaste", "Años (uso trimestral)", "Fallo más frecuente"],
+        "rows": [
+          ["Poliéster económico 1 pieza + base TPR", "12 – 20 ciclos", "3 – 5 años", "Despegue leve de bordes o arrugas"],
+          ["Chenilla lavable calidad media", "20 – 30 ciclos", "5 – 7 años", "Pérdida de relieve en zona de paso"],
+          ["Algodón artesanal sin base (Lorena Canals)", "30 – 45 ciclos", "7 – 10 años", "Encogimiento mínimo 2–3% o flecos sueltos"],
+          ["Sistema 2 piezas (funda tipo Ruggable)", "40 – 60+ ciclos", "8 – 10+ años", "Desgaste muy lento del dibujo impreso"]
+        ]
+      }
+    },
+    {
+      "id": "como-multiplicar-su-duracion",
+      "heading": "Cinco hábitos sencillos para acercarte al máximo de ciclos",
+      "level": 2,
+      "paragraphs": [
+        "Limitar los lavados completos a cuando realmente hacen falta alarga muchísimo la vida útil de cualquier alfombra. Muchas manchas diarias —huellas de patio, café o papilla— salen perfectamente con paño húmedo, jabón neutro y secado puntual sin someter el conjunto al estrés mecánico del tambor.",
+        "Cuando sí toque lavadora, dobla la alfombra en acordeón dejando la cara impresa hacia el exterior en tejidos sintéticos (o hacia dentro en bases TPR sensibles al roce con el cristal), usa media dosis de detergente líquido y elimina siempre el suavizante. Sacúdela vigorosamente antes de tenderla en horizontal sobre dos alas paralelas."
+      ],
+      "callout": {
+        "label": "Señal clara de jubilación",
+        "text": "Si el reverso empieza a soltar polvillo blanco o gomoso bajo la alfombra, o si las esquinas vuelven a curvarse hacia arriba 24 horas después de plancharlas en frío con peso, la base ha agotado su ciclo."
+      }
+    },
+    {
+      "id": "lavados-frecuentes-con-mascotas",
+      "heading": "Qué esperar si lavas la alfombra una vez al mes por mascotas o alergias",
+      "level": 2,
+      "paragraphs": [
+        "En hogares con perros alérgicos al polvo o cachorros en aprendizaje, doce lavados al año cambian por completo la ecuación económica. Comprar una alfombra de 45 €/$ cada dieciocho meses termina costando más y generando más residuo textil que invertir una vez en un sistema de dos piezas desmontable o en una pieza de algodón sin respaldo.",
+        "Además, rotar la alfombra dos veces al año e incluir un aspirado semanal en modo suave evita que la arena incrustada actúe como papel de lija dentro del tambor cada vez que pulsas el programa delicado.",
+        "Cuando no puedas esperar a un lavado completo tras un accidente puntual, trata la esquina afectada en el fregadero o con paño húmedo frío antes de decidir si merece la pena someter los seis metros cuadrados al ciclo entero. Reservar la lavadora para las limpiezas estacionales suele duplicar el número de años en que los bordes y el estampado lucen firmes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Lavar una alfombra lavable solo con agua fría reduce el desgaste?",
+      "answer": "Sí: el agua fría o a 20–30 °C protege tanto las fibras de algodón como los pegamentos y tintas de las alfombras de poliéster impreso, reduciendo encogimientos y deformaciones."
+    },
+    {
+      "question": "¿Una alfombra arrugada tras la lavadora puede volver a quedar plana?",
+      "answer": "Cuando los pliegues son recientes, basta extenderla ligeramente húmeda bajo peso plano en las esquinas durante 24 a 48 horas. No apliques plancha directa sobre reversos de goma TPR."
+    },
+    {
+      "question": "¿Cada cuánto merece la pena lavarla en lavadora frente a limpieza puntual?",
+      "answer": "Lo óptimo es reservar el tambor para cada 2 a 4 meses en casas con niños o mascotas, y cada 6 a 12 meses en hogares adultos, apoyándote entre medias en aspirado regular y quitamanchas localizado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-lavables-lavadora-calidad-precio",
+    "mejores-alfombras-lavables-mascotas-perros-gatos",
+    "lorena-canals-bereber-criss-cross-analisis-opiniones"
+  ]
+}

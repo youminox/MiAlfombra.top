@@ -1,0 +1,192 @@
+{
+  "id": 190,
+  "slug": "como-evitar-que-tinte-alfombra-lavable-oscuros",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-lavables",
+  "title": "Cómo evitar que destiña una alfombra lavable en el primer lavado",
+  "metaDescription": "Cómo evitar que destiña una alfombra lavable de tonos oscuros o contrastados en la lavadora: prueba del paño, agua fría, toallitas atrapacolor y secado.",
+  "primaryKeyword": "evitar destiña alfombra lavable",
+  "secondaryKeywords": [
+    "evitar destiña alfombra guía práctica",
+    "evitar destiña alfombra trucos casa",
+    "alfombras lavables consejos",
+    "cuidados evitar destiña alfombra"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Alfombras algodón y sintéticas lavables",
+    "material": "Tintes naturales o impresión reactiva",
+    "careOrBacking": "Lavado sola · Agua fría máx. 30 °C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "readTime": "5 min de lectura",
+  "wordCount": 1025,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evitar que destiña una alfombra lavable en el primer lavado, realiza antes la prueba del paño húmedo sobre los colores intensos, lávala completamente sola con agua fría (20 °C o máx. 30 °C), detergente neutro sin oxígeno activo ni suavizante y añade dos toallitas atrapacolor en el tambor. Sécala extendida en horizontal a la sombra.",
+  "products": [
+    {
+      "name": "Lorena Canals Bereber Lavable",
+      "badge": "Tintes naturales testados",
+      "bestFor": "Quienes desean algodón artesanal en tonos contrastados preparado para lavado doméstico controlado.",
+      "materialSpec": "100% algodón con tintes no tóxicos",
+      "careSpec": "Ciclo delicado 30 °C · sola en el tambor",
+      "priceRange": "165 – 249 €/$",
+      "keySpecs": [
+        "Certificado AITEX",
+        "Sin blanqueadores químicos"
+      ],
+      "pros": [
+        "Diseñada específicamente para minimizar transferencia en uso familiar"
+      ],
+      "cons": [
+        "En tonos oscuros intensos sigue requiriendo lavado frío inicial sin remojo"
+      ],
+      "analysis": "Respetar el lavado en frío y sin remojo prolongado mantiene intacto el contraste crema y grafito de las piezas artesanales.",
+      "queryES": "Lorena Canals alfombra lavable algodon",
+      "queryUS": "Lorena Canals washable cotton rug"
+    },
+    {
+      "name": "Toallitas atrapacolor para lavadora",
+      "badge": "Protección extra económica",
+      "bestFor": "Capturar exceso de pigmento flotante en el primer lavado de alfombras granates, azul marino o mostaza.",
+      "materialSpec": "Microfibra absorbente de tintes sueltos",
+      "careSpec": "Añadir 2 hojas por colada fría",
+      "priceRange": "6 – 12 €/$",
+      "keySpecs": [
+        "Pack ahorro 40–60 hojas",
+        "Aptas agua fría"
+      ],
+      "pros": [
+        "Ayudan a proteger los bordes crema claros durante el aclarado"
+      ],
+      "cons": [
+        "No sustituyen el lavado en frío ni salvan tintes de mala calidad en agua caliente"
+      ],
+      "analysis": "Una precaución barata que te permite comprobar visualmente cuánta carga de tinte sobrante soltó la pieza nueva.",
+      "queryES": "toallitas atrapacolor lavadora ropa oscura",
+      "queryUS": "color catcher sheets laundry"
+    }
+  ],
+  "sections": [
+    {
+      "id": "prueba-del-pano-humedo",
+      "heading": "La prueba de 30 segundos antes de arriesgar toda la alfombra",
+      "level": 2,
+      "paragraphs": [
+        "Los tintes oscuros —especialmente rojos burdeos, azul índigo, negro carbón y mostaza— suelen soltar excedente superficial de color durante su primer contacto con el agua, sobre todo en piezas de algodón teñidas en tina o en modelos artesanales económicos sin fijación industrial agresiva.",
+        "Antes de meter la pieza entera en la lavadora, empapa un paño de algodón blanco o papel de cocina en agua fría, escúrrelo bien y presiona firmemente durante 15 segundos sobre la zona más oscura del estampado. Si el papel sale teñido con claridad, sabes que debes extremar las precauciones en ese primer ciclo."
+      ],
+      "bullets": [
+        "Si apenas mancha o sale limpio: procede con lavado frío normal y toallitas atrapacolor.",
+        "Si tiñe intensamente: evita por completo el remojo y acorta el programa al mínimo tiempo posible.",
+        "Saca la pieza en el instante en que acabe el ciclo para que los flecos blancos no descansen sobre zonas oscuras mojadas."
+      ]
+    },
+    {
+      "id": "tabla-riesgo-destenido-por-fibra",
+      "heading": "Riesgo real de sangrado de color según tejido y temperatura",
+      "level": 2,
+      "paragraphs": [
+        "No todas las alfombras lavables reaccionan igual ante el pigmento. El poliéster sublimado fija el color en caliente de forma muy distinta al algodón absorbente."
+      ],
+      "table": {
+        "headers": [
+          "Fibra y tipo de tinte",
+          "Riesgo de sangrado",
+          "Temperatura segura",
+          "Consejo clave en 1.er lavado"
+        ],
+        "rows": [
+          [
+            "Algodón tintes naturales",
+            "Medio (oscuros/rojos)",
+            "Fría / 20–30 °C máx.",
+            "Sola, sin remojo y 2 atrapacolor"
+          ],
+          [
+            "Poliéster efecto lana impreso",
+            "Muy bajo",
+            "30 °C ciclo suave",
+            "Evitar blanqueadores con oxígeno"
+          ],
+          [
+            "Algodón artesanal sin certificar",
+            "Alto en tonos intensos",
+            "Solo agua fría (20 °C)",
+            "Hacer prueba previa + lavado corto"
+          ],
+          [
+            "Funda sintética 2 piezas",
+            "Bajo",
+            "30 °C suave",
+            "Cerrar cremalleras o doblar vista fuera"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "detergentes-que-arrancan-tinte",
+      "heading": "Qué productos jamás debes echar en el cajetín",
+      "level": 2,
+      "paragraphs": [
+        "Incluso un detergente doméstico habitual para ropa blanca puede arruinar el contraste de una alfombra lavable de salón. Estos productos suelen incluir blanqueadores ópticos, enzimas agresivas o percarbonato (oxígeno activo) diseñados para aclarar camisas grises, pero que debilitan los pigmentos oscuros y agrisan las franjas crema.",
+        "Utiliza exclusivamente detergente líquido para ropa oscura o prendas delicadas en la mitad de la dosis habitual. Evita el agua caliente por encima de 30 °C, el suavizante y las pausas largas de remojo dentro del tambor."
+      ],
+      "callout": {
+        "label": "Mito del vinagre o la sal en lavadora",
+        "text": "Añadir un puñado de sal común apenas fija los tintes reactivos modernos y puede dejar residuos minerales en los conductos. En cambio, un chorro pequeño de vinagre blanco en el aclarado ocasional sí ayuda a equilibrar el pH en algodón sin dañar la máquina."
+      }
+    },
+    {
+      "id": "secado-sin-transferencia-color",
+      "heading": "Cómo tenderla para evitar que los colores oscuros manchen los claros",
+      "level": 2,
+      "paragraphs": [
+        "Muchas transferencias de tinte no ocurren durante el lavado en movimiento, sino después, cuando la alfombra empapada permanece doblada una hora en un barreño o colgada en vertical de modo que el agua oscura gotea hacia el borde claro o los flecos.",
+        "Retírala en cuanto pite la lavadora, sacúdela y extiéndela completamente abierta sobre dos alas paralelas de un tendedero grande a la sombra. Al quedar horizontal y con circulación de aire por abajo, cada zona seca en su propio sitio sin chorreones."
+      ]
+    },
+    {
+      "id": "que-hacer-si-ya-se-transfirio-tinte",
+      "heading": "Plan de emergencia si ya apareció un cerco rosado o azulado",
+      "level": 2,
+      "paragraphs": [
+        "Si al abrir la puerta notas que una franja crema adquirió un leve velo azul o rosa, no la metas en secadora ni la dejes secar al sol porque el calor fija el accidente. Vuelve a ejecutar de inmediato un aclarado corto en agua fría con dos o tres toallitas atrapacolor frescas.",
+        "Si la mancha es muy leve en algodón, repetir un ciclo delicado con jabón neutro suele difuminarla notablemente; en sangrados severos de piezas valiosas, evita remedios agresivos con lejía y consulta a una tintorería textil antes de que el pigmento termine de secar."
+      ],
+      "bullets": [
+        "Revisa siempre el filtro inferior de la lavadora tras el primer lavado de algodón oscuro para retirar pelusa teñida.",
+        "Anota los resultados de la primera colada en una etiqueta o recuerda usar solo agua fría en limpiezas futuras.",
+        "En alfombras de dos piezas tipo funda, protege las zonas blancas separándolas de la base durante el tendido."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo lavar la alfombra oscura con ropa negra para aprovechar la lavadora?",
+      "answer": "No. Por higiene, peso equilibrado y protección de bordes, las alfombras deben lavarse siempre completamente solas, sin toallas, vaqueros ni prendas que enganchen flecos o absorban pelusa."
+    },
+    {
+      "question": "¿Por qué conviene usar programa corto en el primer lavado?",
+      "answer": "Cuanto menos tiempo permanezca el pigmento oscuro sumergido en contacto con la base crema, menor será la migración de tinte. Un ciclo delicado corto de 30 a 40 minutos en frío suele ser más que suficiente."
+    },
+    {
+      "question": "¿A partir de qué lavado deja de soltar color el algodón natural?",
+      "answer": "Si existía exceso de pigmento superficial, habitualmente desaparece por completo tras el segundo lavado en agua fría. A partir de ahí solo requiere mantener jabón neutro y secado a la sombra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-lavables-lavadora-calidad-precio",
+    "mejores-alfombras-lavables-mascotas-perros-gatos",
+    "lorena-canals-bereber-criss-cross-analisis-opiniones"
+  ]
+}

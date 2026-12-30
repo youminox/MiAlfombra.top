@@ -1,0 +1,438 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #100d0c;
+  --paper: #ece0d8;
+  --stage-bg: #e0d4ce;
+  --red: #c8101a;
+  --red-hover: #a90c15;
+  --cobalt: #0a2a9c;
+  --ochre: #7a4a00;
+  --pad: clamp(20px, 2.8vw, 48px);
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: var(--font-hanken-grotesk), "Hanken Grotesk", Arial, sans-serif;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 1.4;
+  background: var(--paper);
+  color: var(--ink);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+p {
+  letter-spacing: -0.015em;
+}
+
+:focus-visible {
+  outline: 3px solid var(--red);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+.wrap {
+  width: 100%;
+  max-width: 1320px;
+  margin-inline: auto;
+  padding-inline: var(--pad);
+}
+
+.ravel-h {
+  font-weight: 900;
+  letter-spacing: -0.055em;
+  line-height: 0.88;
+  color: var(--ink);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 56px;
+  padding: 0 32px;
+  border-radius: 99px;
+  background: var(--red);
+  color: #fff;
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), background-color 0.25s ease;
+  cursor: pointer;
+}
+
+.btn:hover {
+  transform: scale(1.04);
+  background: var(--red-hover);
+}
+
+.more {
+  display: inline-block;
+  padding: 10px 0 4px;
+  border-bottom: 2px solid currentColor;
+  font-size: clamp(17px, 1.5vw, 22px);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.more:hover {
+  color: var(--red);
+  border-bottom-color: var(--red);
+}
+
+/* Ravel Knitwear Scroll Film Stage */
+#top.film-section {
+  position: relative;
+  height: 700svh;
+  background: var(--stage-bg);
+}
+
+#top .stage {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  width: 100%;
+  overflow: hidden;
+  background: var(--stage-bg);
+}
+
+#top canvas#film {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.rail {
+  position: fixed;
+  z-index: 9;
+  right: calc(var(--pad) - 14px);
+  top: 50%;
+  transform: translateY(-50%);
+  width: 28px;
+  height: 34vh;
+  pointer-events: none;
+  display: flex;
+  justify-content: center;
+  transition: opacity 0.4s ease;
+}
+
+.rail-line {
+  position: relative;
+  width: 2px;
+  height: 100%;
+  background: rgba(200, 16, 26, 0.3);
+  border-radius: 2px;
+}
+
+.rail-fill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: var(--red);
+  transform-origin: top center;
+  transform: scaleY(0);
+}
+
+.rail-ball {
+  position: absolute;
+  left: 50%;
+  top: -11px;
+  width: 22px;
+  height: 22px;
+  margin-left: -11px;
+  will-change: transform;
+}
+
+.say {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  visibility: hidden;
+  z-index: 4;
+}
+
+.say a,
+.say button {
+  pointer-events: auto;
+}
+
+.ln {
+  display: block;
+  overflow: hidden;
+  padding: 0.06em 0.08em 0.14em 0;
+  margin-bottom: -0.14em;
+}
+
+.ln > span {
+  display: block;
+  will-change: transform;
+  transform: translateY(112%);
+}
+
+.say h1,
+.say h2 {
+  font-weight: 900;
+  letter-spacing: -0.055em;
+  line-height: 0.88;
+  color: var(--ink);
+}
+
+.say .big {
+  font-size: clamp(54px, 12.2vw, 220px);
+}
+
+.say .sub {
+  font-size: clamp(18px, 1.75vw, 28px);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  margin: 0.7em 0 0.5em;
+  max-width: 18em;
+}
+
+#s0 .say-inner {
+  position: absolute;
+  left: var(--pad);
+  top: 14%;
+  max-width: min(86vw, 900px);
+}
+
+#s0 h1 {
+  font-size: clamp(48px, 7.2vw, 132px);
+}
+
+#s1 .say-inner {
+  position: absolute;
+  left: 45%;
+  top: 34%;
+  max-width: 50vw;
+}
+
+#s1 h2 {
+  color: var(--cobalt);
+}
+
+#s2 .say-inner {
+  position: absolute;
+  left: var(--pad);
+  top: 13%;
+  max-width: 60vw;
+}
+
+#s2 h2 {
+  color: var(--ochre);
+}
+
+#s3 .say-inner {
+  position: absolute;
+  left: 62%;
+  top: 60%;
+}
+
+#s3 .wait-word {
+  color: #fff;
+  font-weight: 900;
+  font-size: clamp(34px, 4.6vw, 84px);
+  letter-spacing: -0.055em;
+  line-height: 0.9;
+  text-shadow: 0 4px 28px rgba(16, 13, 12, 0.35);
+}
+
+#s4 .s4-head {
+  position: absolute;
+  left: var(--pad);
+  right: calc(var(--pad) + 36px);
+  top: 11%;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  font-size: clamp(54px, 11vw, 200px);
+}
+
+#s4 .s4-sub {
+  position: absolute;
+  left: var(--pad);
+  bottom: 36px;
+  max-width: 13em;
+  margin: 0;
+}
+
+#s4 .s4-cta {
+  position: absolute;
+  right: calc(var(--pad) + 36px);
+  bottom: 32px;
+  will-change: opacity;
+}
+
+/* Showcase section with continuous red thread */
+section#knits {
+  position: relative;
+  padding: clamp(110px, 12vw, 200px) var(--pad) clamp(60px, 8vw, 130px);
+  overflow: clip;
+  background: var(--paper);
+}
+
+section#knits svg#yarn {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+section#knits .knits-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 1320px;
+  margin-inline: auto;
+}
+
+section#knits h2.knits-title {
+  font-size: clamp(46px, 8.6vw, 160px);
+  font-weight: 900;
+  letter-spacing: -0.055em;
+  line-height: 0.88;
+}
+
+section#knits article.row {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: clamp(20px, 5vw, 90px);
+  margin-top: clamp(60px, 8vw, 130px);
+}
+
+section#knits article.row .row-img {
+  width: 100%;
+  max-height: 88vh;
+  object-fit: contain;
+  display: block;
+  margin-inline: auto;
+}
+
+section#knits article.row h3 {
+  font-size: clamp(44px, 6.6vw, 122px);
+  font-weight: 900;
+  letter-spacing: -0.055em;
+  line-height: 0.88;
+}
+
+section#knits article.row p {
+  margin-top: 1.1em;
+  max-width: 22em;
+  font-size: clamp(18px, 1.6vw, 25px);
+  line-height: 1.35;
+}
+
+@media (max-width: 760px), (orientation: portrait) {
+  .rail {
+    right: 4px;
+    height: 26vh;
+  }
+
+  #s0 .say-inner,
+  #s1 .say-inner,
+  #s2 .say-inner {
+    left: 20px;
+    right: 40px;
+    top: 92px;
+    max-width: none;
+  }
+
+  #s0 h1 {
+    font-size: min(14.4vw, 96px);
+  }
+
+  .say .big {
+    font-size: min(25vw, 150px);
+  }
+
+  #s3 .say-inner {
+    left: 50%;
+    top: 54%;
+    transform: translateX(-25%);
+  }
+
+  #s3 .wait-word {
+    font-size: 52px;
+  }
+
+  #s4 .s4-head {
+    left: 20px;
+    right: 40px;
+    top: 92px;
+    flex-direction: column;
+    font-size: min(23vw, 140px);
+  }
+
+  #s4 .s4-sub {
+    left: 20px;
+    right: 40px;
+    bottom: auto;
+    top: calc(104px + min(44vw, 270px));
+  }
+
+  #s4 .s4-cta {
+    left: 20px;
+    right: auto;
+    bottom: auto;
+    top: calc(176px + min(44vw, 270px));
+  }
+
+  section#knits article.row {
+    grid-template-columns: 1fr;
+  }
+
+  section#knits article.row#cobalt .row-visual {
+    order: 0 !important;
+  }
+
+  section#knits article.row#cobalt .row-copy {
+    padding-left: 0 !important;
+  }
+}
+
+/* Prunex1-inspired 60fps scroll reveal transitions (GPU accelerated) */
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.6s cubic-bezier(0.2, 0.8, 0.2, 1),
+    transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+[data-reveal].is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .btn {
+    transition: none;
+  }
+  .btn:hover {
+    transform: none;
+  }
+  [data-reveal] {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

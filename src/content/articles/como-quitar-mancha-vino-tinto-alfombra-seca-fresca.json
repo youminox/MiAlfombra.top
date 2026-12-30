@@ -1,0 +1,149 @@
+{
+  "id": 340,
+  "slug": "como-quitar-mancha-vino-tinto-alfombra-seca-fresca",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "limpieza-cuidado-alfombras",
+  "title": "Cómo quitar vino tinto fresco o seco de una alfombra clara",
+  "metaDescription": "Cómo quitar vino tinto fresco o seco de una alfombra blanca o clara sin frotar ni fijar la mancha: agua con gas, oxígeno activo, peróxido y qué evitar.",
+  "primaryKeyword": "quitar vino tinto alfombra",
+  "secondaryKeywords": [
+    "quitar vino tinto guía práctica",
+    "quitar vino tinto trucos casa",
+    "limpieza cuidado alfombras consejos",
+    "cuidados quitar vino tinto"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Vino fresco y mancha seca",
+    "material": "Agua fría + oxígeno activo / Folex",
+    "careOrBacking": "Cero agua caliente · solo toques"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "7 min de lectura",
+  "wordCount": 1085,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para quitar vino tinto fresco de una alfombra clara, absorbe presionando papel blanco sin frotar, diluye con agua fría o agua con gas y aplica jabón neutro con agua oxigenada al 3 % (solo en sintéticas claras) o limpiador de oxígeno activo. Si está seco, rehidrata primero con agua fría.",
+  "products": [
+    {
+      "name": "Folex Instant Carpet Spot Remover",
+      "badge": "Rápido sin lejía",
+      "bestFor": "Atacar vino tinto reciente y cercos morados en alfombras claras de poliéster, nailon o lana.",
+      "materialSpec": "Fórmula acuosa neutra sin disolventes",
+      "careSpec": "Sin aclarado agresivo · no deja residuo",
+      "priceRange": "11 – 18 €/$",
+      "keySpecs": ["Apto múltiples fibras", "Sin olor fuerte ni cloro"],
+      "pros": ["Actúa en segundos disolviendo taninos sin blanquear el color de fondo"],
+      "cons": ["En manchas muy antiguas secas puede necesitar dos o tres aplicaciones"],
+      "analysis": "Uno de los quitamanchas mejor valorados en limpieza textil profesional porque rompe la unión del vino con la fibra evitando los cercos pegajosos que dejan otros esprais.",
+      "queryES": "Folex quitamanchas alfombras vino tinto",
+      "queryUS": "Folex carpet spot remover red wine"
+    },
+    {
+      "name": "Dr. Beckmann Limpiador con Oxígeno Activo",
+      "badge": "Ideal vino seco",
+      "bestFor": "Manchas oxidadas de la noche anterior en alfombras blancas o beige sintéticas.",
+      "materialSpec": "Oxígeno activo / percarbonato suave",
+      "careSpec": "Testado para colores firmes",
+      "priceRange": "6 – 12 €/$",
+      "keySpecs": ["Cabezal esponja/cepillo", "Sin lejía clorada"],
+      "pros": ["Oxida eficazmente los pigmentos morados secos (antocianinas)"],
+      "cons": ["Evitar su uso agresivo sobre viscosa o seda pura"],
+      "analysis": "Cuando descubres la copa derramada al día siguiente y el pigmento ya se volvió gris-púrpura, la oxidación suave con oxígeno activo marca la diferencia.",
+      "queryES": "Dr Beckmann quitamanchas alfombras oxigeno activo",
+      "queryUS": "OxiClean carpet stain remover red wine"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-vino-tinto-es-tan-obstinado",
+      "heading": "Qué ocurre químicamente cuando el vino tinto cae sobre una alfombra clara",
+      "level": 2,
+      "paragraphs": [
+        "El vino tinto tiñe con tanta agresividad por dos familias de moléculas presentes en el hollejo de la uva: las antocianinas (los pigmentos rojo-violáceos) y los taninos (polifenoles astringentes que actúan literalmente como fijadores naturales en los tintes textiles). En los primeros minutos el líquido permanece flotando sobre la tensión superficial de la fibra; pero si tardas horas o aplicas calor, los taninos enlazan químicamente el pigmento al polímero o a la queratina de la lana.",
+        "De ahí la regla número uno de cualquier restaurador textil: jamás uses agua caliente ni secador sobre vino tinto. El calor fija los taninos de forma casi permanente, y frotar en círculos extiende el diámetro de la mancha un 200 % mientras deshila el pelo."
+      ]
+    },
+    {
+      "id": "metodos-comparados-fresco-vs-seco",
+      "heading": "Comparativa de soluciones caseras y comerciales según la fibra",
+      "level": 2,
+      "paragraphs": [
+        "El truco de la abuela que salva una alfombra sintética blanca puede amarillear una lana natural o estropear una viscosa. Comprueba tu material antes de verter nada."
+      ],
+      "table": {
+        "headers": ["Método / Producto", "Vino fresco", "Vino seco antiguo", "¿Seguro en lana?", "Nota crítica"],
+        "rows": [
+          ["Agua fría / con gas + presión", "Muy eficaz (diluye)", "Solo rehidrata", "Sí", "Absorbe siempre hacia adentro"],
+          ["Jabón neutro + peróxido 3 % (2:1)", "Excelente", "Muy bueno", "No (prueba / debilita)", "Solo fibras sintéticas muy claras"],
+          ["Limpiador oxígeno activo / Folex", "Excelente", "Excelente", "Folex sí · oxígeno revisar", "Aclarar restos para evitar cerco"],
+          ["Sal fina en exceso", "Parcial (absorbe algo)", "Inútil en seco", "Riesgo residuos salinos", "Puede atraer humedad después"],
+          ["Vino blanco encima", "Mito peligroso", "Inútil", "No", "Añade más azúcar y volumen líquido"]
+        ]
+      }
+    },
+    {
+      "id": "protocolo-vino-fresco-5-minutos",
+      "heading": "Qué hacer en los primeros 5 minutos si se derrama una copa",
+      "level": 2,
+      "paragraphs": [
+        "Si la mancha está recién hecha y reaccionas con serenidad, en el 90 % de alfombras de polipropileno, poliéster o nailon no quedará ni rastro."
+      ],
+      "bullets": [
+        "1. Absorbe en seco con papel de cocina blanco (o paño de algodón sin tinte): presiona firme de arriba abajo sin arrastrar y cambia el papel hasta que deje de teñirse de rosa intenso.",
+        "2. Diluye con agua fría o agua con gas (sin sal añadida ni limón): vierte un chorrito pequeño alrededor del perímetro hacia el centro para no expandir el anillo.",
+        "3. Vuelve a presionar con toalla seca limpia. Repite dilución y absorción tres o cuatro veces: cada ciclo retira más pigmento suspendido antes de que ancle.",
+        "4. Si persiste halo rosado en alfombra clara sintética: aplica una mezcla de 2 partes de agua oxigenada al 3 % (10 volúmenes) por 1 parte de lavavajillas neutro transparente, deja reposar 10 minutos, seca a toques y aclara ligeramente con un paño humedecido solo en agua fría."
+      ]
+    },
+    {
+      "id": "como-recuperar-mancha-seca-de-ayer",
+      "heading": "Cómo sacar vino tinto seco de hace días o semanas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el vino ya se secó, adopta un tono pardo-violáceo opaco mucho más tenaz. El primer paso consiste en rehidratar la zona con un pulverizador de agua fría o tibia (máx. 30 °C) con dos gotas de jabón neutro y esperar cinco minutos para ablandar los azúcares endurecidos.",
+        "A continuación aplica un quitamanchas específico de oxígeno activo (percarbonato sódico disuelto siguiendo la dosis de la etiqueta, o Folex para tejidos sensibles). Si tu alfombra es blanca 100 % de poliéster o polipropileno y aún ves un matiz lavanda, aplica con bastoncillo o paño blanco agua oxigenada al 3 % únicamente sobre el pigmento, controla cada cinco minutos y enjuaga al terminar con paño húmedo en agua limpia."
+      ],
+      "callout": {
+        "label": "Por qué no recomendamos la montaña de sal ni el vino blanco",
+        "text": "Verter sal en cantidad absorbe algo de humedad superficial, pero deja cristales salinos incrustados en la raíz del pelo que actúan como abrasivo y dificultan la extracción posterior. Echar vino blanco sobre tinto únicamente duplica el volumen de líquido empapando la base de yute."
+      }
+    },
+    {
+      "id": "evitar-efecto-cerco-al-secar",
+      "heading": "Cómo secar la zona tratada para que no vuelva a salir una aureola",
+      "level": 2,
+      "paragraphs": [
+        "Incluso después de borrar la mancha a la vista, al día siguiente puede aparecer un contorno amarillento o rosáceo muy molesto. Ese fenómeno se llama wicking (mecha capilar): al secarse primero las puntas superficiales, el agua sucia que quedó en el fondo de la base asciende lentamente hacia arriba arrastrando trazas de vino y jabón.",
+        "Para impedirlo, una vez aclarado el producto coloca encima una pila de 6 a 8 hojas de papel de cocina blanco plegado, cubre con un plato o libro plano de unos 2 kg y déjalo reposar toda la noche. La presión capilar del papel succiona los últimos mililitros húmedos desde la raíz hacia el papel en lugar de dejarlos cristalizar en la punta visible de tu alfombra clara."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El agua oxigenada decolora una alfombra beige o crema?",
+      "answer": "En concentraciones de farmacia al 3 % (10 volúmenes), el polipropileno y poliéster teñidos en masa apenas sufren cambio, pero la lana, el algodón teñido y los tonos tostados o crema delicados sí pueden aclararse formando una marca más blanca. Haz siempre una prueba previa en una esquina oculta bajo el sofá."
+    },
+    {
+      "question": "¿Funciona el vinagre blanco para el vino tinto en una alfombra?",
+      "answer": "Diluido al 1:3 en agua fría con una gota de detergente neutro puede ayudar a soltar taninos recientes cuando no tienes quitamanchas en casa, pero es bastante menos eficaz que el oxígeno activo o Folex frente a manchas ya oxidadas y secas."
+    },
+    {
+      "question": "¿Qué hago si el vino tinto cayó sobre una alfombra de viscosa o seda?",
+      "answer": "Limítate a absorber suavemente con papel blanco sin empapar ni usar agua oxigenada, bicarbonato o vinagre. La viscosa se daña irreversiblemente con la fricción húmeda y el exceso de agua; en esos materiales conviene llamar cuanto antes a un profesional de limpieza en seco."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-aspiradoras-lava-alfombras-tapicerias",
+    "mejores-quitamanchas-limpiadores-enzimaticos-alfombras",
+    "bissell-spotclean-hydrosteam-3700n-analisis-opiniones"
+  ]
+}

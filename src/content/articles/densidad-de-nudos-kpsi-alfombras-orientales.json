@@ -1,0 +1,178 @@
+{
+  "id": 255,
+  "slug": "densidad-de-nudos-kpsi-alfombras-orientales",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-persas-vintage",
+  "title": "Qué son los nudos por pulgada (KPSI) y cuánto influyen en calidad",
+  "metaDescription": "Qué significa el KPSI en alfombras persas y orientales: cómo calcular nudos por pulgada, rangos de calidad y cuándo no es el único criterio.",
+  "primaryKeyword": "qué es KPSI nudos alfombra persa",
+  "secondaryKeywords": [
+    "qué es KPSI guía práctica",
+    "qué es KPSI trucos casa",
+    "alfombras persas vintage consejos",
+    "cuidados qué es KPSI"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Medición por 2,54×2,54 cm (1\"×1\")",
+    "material": "Lana, algodón y seda anudada",
+    "careOrBacking": "Calidad = KPSI + fibra + tintes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "5 min de lectura",
+  "wordCount": 1003,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El índice KPSI (Knots Per Square Inch) mide cuántos nudos caben en una pulgada cuadrada (6,45 cm²) en una alfombra tejida a mano. Un valor de 80 a 150 KPSI ya ofrece gran resistencia doméstica; entre 200 y 400 define piezas finas de salón y más de 500 indica seda o colección. Aun así, importa tanto la calidad de la lana como el tinte.",
+  "products": [
+    {
+      "name": "Safavieh Evoke EVK220 (alternativa mecánica)",
+      "badge": "Estética persa accesible",
+      "bestFor": "Lograr dibujo oriental definido en salón sin pagar el coste de una pieza anudada a mano de alto KPSI.",
+      "materialSpec": "100% polipropileno tejido en telar mecánico",
+      "careSpec": "Aspirado regular · Limpieza localizada",
+      "priceRange": "89 – 269 €/$",
+      "keySpecs": [
+        "Alta densidad mecánica expresada en puntos/m²",
+        "No requiere cuidados delicados de museo"
+      ],
+      "pros": [
+        "Relación estética-precio insuperable para uso familiar diario"
+      ],
+      "cons": [
+        "No es una pieza artesanal de inversión ni revalorizable"
+      ],
+      "analysis": "En alfombras industriales de Amazon no se mide KPSI real sino puntos por metro cuadrado; sirven para decoración práctica diaria a una fracción del precio artesanal.",
+      "queryES": "Safavieh Evoke alfombra oriental pelo corto",
+      "queryUS": "Safavieh Evoke oriental medallion rug"
+    },
+    {
+      "name": "Lupa textil cuentahilos 10× metálica",
+      "badge": "Para verificar autenticidad",
+      "bestFor": "Comprobar nudos reales por pulgada en el reverso antes de comprar una alfombra antigua o persa.",
+      "materialSpec": "Lente óptica acromática 10× con regla mm/pulgada",
+      "careSpec": "Plegable con funda protectora",
+      "priceRange": "12 – 28 €/$",
+      "keySpecs": [
+        "Ventana graduada exacta de 1×1 pulgada",
+        "Permite contar nudos sin dañar el tejido"
+      ],
+      "pros": [
+        "Te evita pagar sobreprecio por fichas infladas en mercados o subastas"
+      ],
+      "cons": [
+        "Solo aporta valor al evaluar piezas anudadas a mano"
+      ],
+      "analysis": "Dar la vuelta a la alfombra con una regla simple o un cuentahilos de 2,54 cm permite calcular el KPSI exacto en treinta segundos.",
+      "queryES": "lupa cuentahilos 10x regla pulgadas textil",
+      "queryUS": "10x linen tester magnifying glass inch ruler"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-calcular-kpsi-paso-a-paso",
+      "heading": "Cómo contar los nudos por pulgada cuadrada (KPSI) en casa",
+      "level": 2,
+      "paragraphs": [
+        "La densidad de nudos siempre se inspecciona por el reverso de la alfombra, nunca sobre la cara del pelo. Para obtener un valor fiable basta colocar una regla justo en el centro —evitando los extremos, donde la tensión del telar suele ser algo distinta— y contar cuántos nudos individuales aparecen en una pulgada horizontal (2,54 cm) y cuántos en una pulgada vertical.",
+        "Después multiplica ambos números: por ejemplo, si cuentas 12 nudos a lo ancho y 14 a lo alto, la densidad es de 168 KPSI. En el mercado europeo también verás la medida en nudos por metro cuadrado (que resulta de multiplicar el KPSI por aproximadamente 1.550)."
+      ],
+      "bullets": [
+        "Mide siempre dos zonas distintas (centro y cuarto) para obtener una media honesta.",
+        "En nudos persas asimétricos (Senneh) se logra mayor curvatura en motivos florales que en los simétricos (Ghiordes).",
+        "Desconfía de anuncios de alfombras baratas sintéticas que presumen de 1.000.000 de nudos: eso son puntos mecánicos, no KPSI."
+      ]
+    },
+    {
+      "id": "rangos-kpsi-segun-origen-y-uso",
+      "heading": "Tabla orientativa de KPSI: de piezas tribales robustas a seda de colección",
+      "level": 2,
+      "paragraphs": [
+        "Un número KPSI bajo no significa automáticamente mala calidad. Muchas alfombras tribales Gabbeh o Kazak rondan los 60 a 100 KPSI y duran varias generaciones gracias a la lana gruesa de montaña."
+      ],
+      "table": {
+        "headers": [
+          "Rango KPSI",
+          "Nudos / m² aprox.",
+          "Estilos habituales",
+          "Uso ideal en casa"
+        ],
+        "rows": [
+          [
+            "40 – 90 KPSI",
+            "62.000 – 140.000",
+            "Gabbeh, Ziegler gruesa, tribal",
+            "Salón acogedor, pelo más alto y cálido"
+          ],
+          [
+            "100 – 200 KPSI",
+            "155.000 – 310.000",
+            "Hamadan, Heriz, Shiraz, Kazak",
+            "Alto tránsito familiar diario"
+          ],
+          [
+            "200 – 400 KPSI",
+            "310.000 – 620.000",
+            "Tabriz, Kashan, Nain fina",
+            "Salón formal con detalle floral nítido"
+          ],
+          [
+            "500 – 1.000+ KPSI",
+            "775.000 – 1,5M+",
+            "Isfahán, Qum de seda pura",
+            "Colección, tapiz mural o poco paso"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mitos-mas-kpsi-siempre-es-mejor",
+      "heading": "El gran mito: por qué un mayor KPSI no siempre equivale a más durabilidad",
+      "level": 2,
+      "paragraphs": [
+        "Este es el error más caro al comprar una alfombra oriental. Un KPSI altísimo permite dibujar pájaros, arabescos minúsculos y bordes curvos con resolución fotográfica, y exige meses o años adicionales de mano de obra. Sin embargo, para meter tantos nudos en una pulgada cuadrada el tejedor debe usar hilos muy finos (a menudo seda o lana peinada extremadamente delgada) que generan una alfombra preciosa pero menos tolerante a botas de calle o patas pesadas que una robusta Heriz de 120 KPSI tejida con lana gruesa rica en lanolina.",
+        "La calidad real siempre depende de cuatro variables conjuntas: densidad de nudos, pureza y torsión de la lana, estabilidad de los tintes (vegetales o sintéticos de buena fijación) y equilibrio estético del diseño sin deformaciones."
+      ],
+      "callout": {
+        "label": "Cómo distinguir telar mecánico de nudo real",
+        "text": "En una alfombra hecha a mano, al doblar ligeramente el reverso verás hileras con mínimas irregularidades artesanales y el fleco será una prolongación continua de la propia urdimbre, jamás cosido como un adorno aparte."
+      }
+    },
+    {
+      "id": "que-kpsi-buscar-si-vas-a-decorar",
+      "heading": "Qué rango te conviene realmente según tu presupuesto y estancia",
+      "level": 2,
+      "paragraphs": [
+        "Para disfrutar de una pieza auténtica de lana en un salón vivido por niños y mascotas, el punto dulce suele situarse entre 90 y 180 KPSI: ofrece cuerpo mullido, aguante extraordinario frente al desgaste, buena ocultación de pisadas y precios mucho más razonables que el segmento de colección. Si solo buscas impacto decorativo económico en un piso de alquiler o bajo una mesa de comedor donde caen líquidos, una alfombra mecánica de polipropileno con estética vintage evita arriesgar una inversión artesanal.",
+        "Antes de cerrar la compra de una alfombra anudada, pide siempre fotografía nítida del reverso junto a una regla, comprueba que el pelo se sienta flexible y ligeramente graso al tacto (señal de lanolina intacta en lana buena) y confirma si la trama es de algodón o seda. Un valor de KPSI equilibrado junto a materiales honestos rinde mucho más que perseguir cifras récord sobre papeles dudosos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una alfombra hecha a máquina tiene KPSI?",
+      "answer": "Técnicamente no, porque no se anuda hilo a hilo. Los fabricantes industriales miden 'puntos por metro cuadrado', un parámetro diferente que indica densidad de puntada mecánica (entre 250.000 y 1.000.000 pts/m²)."
+    },
+    {
+      "question": "¿A partir de cuántos KPSI se considera una alfombra persa fina?",
+      "answer": "En términos generales de mercado, a partir de 200–250 KPSI se entra en la categoría de anudado fino, donde el dibujo floral muestra curvas muy definidas y el trabajo artesanal requiere bastante más tiempo."
+    },
+    {
+      "question": "¿Importa si el nudo es persa (asimétrico) o turco (simétrico)?",
+      "answer": "Ambos producen alfombras muy duraderas. El nudo simétrico (Ghiordes) ofrece gran solidez estructural en diseños geométricos, mientras el asimétrico (Senneh) permite densidades extremas y curvas delicadas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-persas-orientales-amazon",
+    "mejores-alfombras-vintage-desgastadas-salon",
+    "loloi-ii-layla-olive-charcoal-analisis"
+  ]
+}

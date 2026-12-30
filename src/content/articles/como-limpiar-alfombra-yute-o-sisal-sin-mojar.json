@@ -1,0 +1,192 @@
+{
+  "id": 212,
+  "slug": "como-limpiar-alfombra-yute-o-sisal-sin-mojar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-salon-modernas",
+  "title": "Cómo limpiar una alfombra de yute o sisal en seco sin arruinarla",
+  "metaDescription": "Cómo limpiar una alfombra de yute o sisal en seco sin cercos amarronados ni moho: aspirado correcto, bicarbonato, polvo en seco y derrames líquidos.",
+  "primaryKeyword": "cómo limpiar alfombra de yute",
+  "secondaryKeywords": [
+    "cómo limpiar alfombra guía práctica",
+    "cómo limpiar alfombra trucos casa",
+    "alfombras salon modernas consejos",
+    "cuidados cómo limpiar alfombra"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Yute, sisal y hierba marina natural",
+    "material": "Fibras vegetales absorbentes",
+    "careOrBacking": "Limpieza exclusivamente en seco · Sin vapor"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-06",
+  "publishedAt": "2027-02-06",
+  "updatedAt": "2027-02-06",
+  "readTime": "5 min de lectura",
+  "wordCount": 1047,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para limpiar una alfombra de yute o sisal sin arruinarla, aspírala semanalmente con boquilla lisa sin rodillo giratorio, retira manchas frescas secando a toques con papel absorbente y desodoriza con bicarbonato o polvo de limpieza en seco cepillado suavemente antes de aspirar. Jamás utilices lavadora, vaporeta ni exceso de agua.",
+  "products": [
+    {
+      "name": "nuLOOM Rigo Hand Woven Jute",
+      "badge": "Yute reversible práctico",
+      "bestFor": "Salones boho y dormitorios que buscan fibra vegetal duradera que se puede girar cuando un lado acusa uso.",
+      "materialSpec": "100% yute trenzado natural",
+      "careSpec": "Solo aspirado suave y polvo en seco",
+      "priceRange": "89 – 249 €/$",
+      "keySpecs": [
+        "Perfil 9 mm",
+        "Doble cara reversible"
+      ],
+      "pros": [
+        "Al poder voltearse duplica la vida útil frente a manchas accidentales"
+      ],
+      "cons": [
+        "Sensible al agua igual que cualquier yute auténtico"
+      ],
+      "analysis": "Un trenzado denso de doble cara te da margen extra: si ocurre un derrame antiguo en una esquina, basta darle la vuelta mientras proteges el parquet.",
+      "queryES": "nuLOOM Rigo alfombra yute trenzado",
+      "queryUS": "nuLOOM Rigo braided jute rug"
+    },
+    {
+      "name": "Polvo limpiador en seco para alfombras",
+      "badge": "Aliado imprescindible",
+      "bestFor": "Refrescar fibras vegetales como sisal, yute o lana delicada absorbiendo grasa ligera y olores sin empapar.",
+      "materialSpec": "Granulado seco absorbente con agente limpiador suave",
+      "careSpec": "Espolvorear, dejar actuar 20–30 min y aspirar",
+      "priceRange": "12 – 22 €/$",
+      "keySpecs": [
+        "Cero humedad excesiva",
+        "Apto para fibras naturales"
+      ],
+      "pros": [
+        "Evita cercos amarronados propios del agua y champús húmedos"
+      ],
+      "cons": [
+        "No borra manchas oscuras profundas de vino o aceite quemado"
+      ],
+      "analysis": "Tener un bote de polvo absorbente en casa te salva de improvisar con fregona o espuma húmeda cuando aparece una mancha cotidiana.",
+      "queryES": "limpiador en seco polvo alfombra sisal yute",
+      "queryUS": "dry carpet cleaning powder for jute sisal"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-agua-estropea-yute-sisal",
+      "heading": "Por qué mojar el yute o el sisal deja manchas marrones permanentes",
+      "level": 2,
+      "paragraphs": [
+        "Las fibras de yute y sisal se comportan como pequeñas esponjas vegetales secas cargadas de lignina natural. Al entrar en contacto con agua abundante o vapor caliente, se hinchan rápidamente, pierden su torsión original formando ondas permanentes y liberan taninos amarronados que dibujan un cerco más oscuro que la propia mancha que intentabas quitar.",
+        "Además, como su estructura trenzada retiene humedad en el núcleo central, si reposa sobre parquet puede favorecer la aparición de moho verdoso invisible desde arriba o estropear el barniz de madera en cuestión de dos días."
+      ],
+      "bullets": [
+        "Prohibidos lavadora, lava-aspiradora de inyección-extracción y mopa a vapor.",
+        "Nunca frotes una mancha fresca en círculos porque deshilachas las hebras vegetales.",
+        "Levanta la alfombra cada dos meses para aspirar el polvillo natural depositado debajo."
+      ]
+    },
+    {
+      "id": "tabla-tratamiento-manchas-en-seco",
+      "heading": "Cómo actuar en seco según el tipo de suciedad o accidente",
+      "level": 2,
+      "paragraphs": [
+        "Actuar con rapidez y mínima humedad marca la diferencia entre salvar la alfombra o marcar el salón para siempre."
+      ],
+      "table": {
+        "headers": [
+          "Tipo de suciedad",
+          "Primer gesto inmediato",
+          "Producto seguro",
+          "Acabado y secado"
+        ],
+        "rows": [
+          [
+            "Polvo y olor a cerrado",
+            "Aspirar con boquilla lisa",
+            "Bicarbonato en seco 30 min",
+            "Aspirar despacio en cruz"
+          ],
+          [
+            "Derrame líquido (agua/café)",
+            "Presionar con papel blanco",
+            "Polvo absorbente o maicena",
+            "Secador aire frío inmediato"
+          ],
+          [
+            "Barro seco o migas",
+            "Dejar secar por completo",
+            "Cepillo blando + aspirador",
+            "Nunca mojar el barro fresco"
+          ],
+          [
+            "Grasa leve o comida",
+            "Retirar sólido con cuchara",
+            "Polvo en seco / agua con gas mínima",
+            "Toques mínimos + aire frío"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "aspirado-sin-rodillo-batidor",
+      "heading": "La regla del aspirado semanal: potencia media y cero cepillo duro",
+      "level": 2,
+      "paragraphs": [
+        "Muchas personas pasan el aspirador en modo turbo con el rodillo giratorio duro sobre el yute y notan a los pocos meses cientos de pelitos erizados que dan aspecto descuidado a la pieza. Los cepillos duros enganchan y rompen las fibras vegetales suaves.",
+        "Utiliza siempre la boquilla lisa sin rodillo (o desactiva el cepillo motorizado) en dirección longitudinal a la trenza. Cada cierto tiempo, aspira también el reverso si la alfombra no tiene base pegada, ya que gran parte de la arena del exterior acaba filtrándose por los huecos hacia el suelo."
+      ],
+      "callout": {
+        "label": "Emergencia con agua o vino tinto",
+        "text": "Si inevitablemente cae un líquido oscuro, coloca una toalla seca debajo del yute para proteger el parquet, absorbe presionando desde arriba sin frotar y seca al momento con un secador de pelo en aire frío o templado suave para impedir la marca del cerco."
+      }
+    },
+    {
+      "id": "desodorizar-y-quitar-moho-superficial",
+      "heading": "Cómo quitar olor a humedad o mascotas sin empapar la trama",
+      "level": 2,
+      "paragraphs": [
+        "Si en una semana lluviosa el yute desprende olor terroso o de mascota, el bicarbonato de sodio funciona de maravilla sin añadir ni una gota de agua. Espolvorea una capa fina homogénea por toda la superficie, déjala reposar al menos dos horas (o toda la noche en una habitación sin paso) y retírala con dos pasadas lentas de aspirador.",
+        "Una vez al trimestre, si dispones de terraza techada a la sombra y viento seco, airearla colgada sobre dos caballetes durante media tarde devuelve frescura natural al tejido."
+      ]
+    },
+    {
+      "id": "cuando-recurrir-a-profesional",
+      "heading": "Cuándo llamar a limpieza profesional especializada",
+      "level": 2,
+      "paragraphs": [
+        "Ante un accidente grave de orina de perro, vómito o una taza entera de salsa de tomate sobre una alfombra costosa de sisal o yute, no intentes encharcarla con quitamanchas líquidos genéricos del supermercado ni con máquinas de vapor doméstico. El exceso de líquido penetra en los nudos interiores y acaba fijando olores difíciles de eliminar.",
+        "Consulta a un taller de limpieza en seco de alfombras naturales que trabaje con microesponjas encapsuladoras de muy baja humedad y secado controlado en cámara. Asimismo, si vives en zonas costeras muy húmedas, colocar un pequeño deshumidificador en verano o evitar zonas junto a salidas de ducha y cocina alarga notablemente la vida útil de cualquier trenzado vegetal."
+      ],
+      "bullets": [
+        "Gira tu alfombra de yute o sisal 180 grados cada seis meses para igualar exposición solar y desgaste de pisadas.",
+        "Coloca posavasos y salvamanteles si se apoya una mesa de centro baja usada habitualmente para tomar café.",
+        "Si detectas hilos levantados tras rozar una silla, recórtalos al ras con tijeras finas en lugar de tirar de ellos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un cepillo suave con agua y jabón solo en una esquina manchada?",
+      "answer": "Solo como último recurso y con humedad mínima: humedece ligeramente un paño blanco (sin gotear), da toques rápidos sin frotar con fuerza y seca inmediatamente con secador en aire frío para evitar que se forme cerco marrón."
+    },
+    {
+      "question": "¿Por qué mi alfombra de yute nueva suelta tanto polvillo marrón debajo?",
+      "answer": "Es normal durante los primeros dos o tres meses debido a las partículas cortas residuales del trenzado artesanal. Una base de fieltro denso debajo contiene ese polvo y protege el parquet hasta que remite."
+    },
+    {
+      "question": "¿Conviene aplicar un protector antimanchas en spray sobre yute?",
+      "answer": "Sí puede ayudar a retrasar la absorción de gotas pequeñas siempre que el espray esté formulado para fibras naturales vegetales. Pruébalo antes en una zona oculta para asegurar que no oscurezca el tono."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-salon-modernas-calidad-precio",
+    "mejores-alfombras-yute-fibras-naturales-salon",
+    "nuloom-rigo-alfombra-yute-trenzado-analisis"
+  ]
+}

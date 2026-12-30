@@ -1,0 +1,160 @@
+{
+  "id": 314,
+  "slug": "elegir-color-alfombra-exterior-no-quema-al-sol",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-exterior-oficina",
+  "title": "Qué color de alfombra exterior se calienta menos bajo el sol directo",
+  "metaDescription": "Descubre qué color y tejido de alfombra exterior se calienta menos bajo el sol directo de verano: tabla térmica por tonos, radiación UV y consejos.",
+  "primaryKeyword": "color alfombra exterior calor",
+  "secondaryKeywords": [
+    "color alfombra exterior guía práctica",
+    "color alfombra exterior trucos casa",
+    "alfombras exterior oficina consejos",
+    "cuidados color alfombra exterior"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "120×170 a 240×300 cm (4'×5'7\" a 7'10\"×9'10\")",
+    "material": "Polipropileno UV o PVC trenzado claro",
+    "careOrBacking": "Colores arena, piedra y marfil"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-28",
+  "publishedAt": "2027-04-28",
+  "updatedAt": "2027-04-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 969,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los colores claros con alto albedo —blanco roto, arena, beige piedra y gris perla— son los que menos se calientan al sol directo porque reflejan gran parte de la radiación solar. Frente al antracita o negro, pueden mantenerse entre 12 y 20 °C más frescos al mediodía en terrazas descubiertas y piscinas.",
+  "products": [
+    {
+      "name": "Safavieh Courtyard CY6258 Natural / Crema",
+      "badge": "Tono claro fresco para terraza",
+      "bestFor": "Terrazas orientadas al sur o bordes de piscina donde se camina descalzo en verano.",
+      "dimensionsSpec": "160×230 cm (5'3\"×7'6\") · 240×300 cm (7'10\"×9'10\")",
+      "materialSpec": "100% polipropileno tejido plano con filtro UV",
+      "pileSpec": "4 – 6 mm",
+      "careSpec": "Manguera y secado al aire en sombra o sol suave",
+      "priceRange": "75 – 175 €/$",
+      "keySpecs": [
+        "Paleta arena/crema reflectante",
+        "No acumula charcos ni moho",
+        "Estable frente a radiación solar"
+      ],
+      "pros": [
+        "Baja sensiblemente la temperatura superficial comparada con baldosas oscuras o madera sintética"
+      ],
+      "cons": [
+        "El tono crema puro puede pedir un manguerazo más seguido en zonas con tierra roja"
+      ],
+      "analysis": "Colocar una pieza en tonos beige claro o marfil sobre cerámica gris oscura o deck composite literalmente rescata una terraza inutilizable en julio y agosto, creando una zona fresca donde niños y perros pueden caminar sin quemarse las plantas.",
+      "queryES": "Safavieh Courtyard alfombra exterior crema beige",
+      "queryUS": "Safavieh Courtyard beige cream outdoor rug"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-albedo-en-terraza",
+      "heading": "Por qué una alfombra antracita quema más rápido que una arena clara",
+      "level": 2,
+      "paragraphs": [
+        "El calentamiento de cualquier superficie bajo el sol depende de su albedo (la fracción de radiación visible e infrarroja que refleja en lugar de absorber). Una alfombra negra o azul marino muy oscuro absorbe cerca del 85–95% de la energía solar incidente y la convierte directamente en calor superficial. Si está hecha de plástico reciclado o polipropileno denso, retiene ese calor durante horas incluso después de pasar a la sombra.",
+        "Por el contrario, un tono arena, piedra o marfil suave refleja entre el 55% y el 75% de esa radiación. Además, una alfombra clara transpirable actúa como escudo entre el sol y el suelo inferior (terracota oscura, pizarra o tarima de composite), que por sí solo puede superar fácilmente los 55 °C a las tres de la tarde en verano."
+      ]
+    },
+    {
+      "id": "escala-termica-por-colores",
+      "heading": "Diferencia térmica estimada por color en una tarde soleada de verano",
+      "level": 2,
+      "paragraphs": [
+        "Esta tabla orientativa muestra cómo responde cada gama cromática en una terraza descubierta con 32–35 °C de temperatura ambiente y sol cenital (valores relativos frente al blanco roto)."
+      ],
+      "table": {
+        "headers": [
+          "Gama cromática exterior",
+          "Absorción solar aprox.",
+          "Sensación descalzo a las 15:00 h",
+          "Disimulo de suciedad"
+        ],
+        "rows": [
+          [
+            "Blanco roto / Marfil / Arena claro",
+            "Baja (25 – 35%)",
+            "Templada / agradable",
+            "Media (se nota barro rojo o ceniza)"
+          ],
+          [
+            "Beige piedra / Gris perla / Salvia claro",
+            "Baja-media (35 – 45%)",
+            "Tibia pero caminable",
+            "Alta (el mejor equilibrio práctico)"
+          ],
+          [
+            "Terracota suave / Azul medio / Mostaza",
+            "Media-alta (55 – 65%)",
+            "Caliente tras 2 horas de sol",
+            "Muy alta"
+          ],
+          [
+            "Antracita / Chocolate / Negro / Marino oscuro",
+            "Muy alta (85 – 95%)",
+            "Muy caliente / quema al pisar",
+            "Engañosa (el polvo claro canta mucho)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "material-tambien-importa",
+      "heading": "El material influye tanto como el tono: polipropileno frente a PET reciclado",
+      "level": 2,
+      "paragraphs": [
+        "No solo el tinte dicta cuántos grados alcanza el tejido. Las alfombras de exterior de tejido plano fino de polipropileno trenzado permiten que circule aire entre los hilos y el suelo inferior, disipando el calor más rápido. En cambio, las esteras muy tupidas de vinilo PVC sólido o de plástico reciclado grueso sin poros se comportan como acumuladores térmicos incluso en tonos medios.",
+        "El color también afecta al envejecimiento por rayos UV: los pigmentos oscuros y los rojos vivos o azules eléctricos suelen decolorarse de manera más evidente cuando les da sol de poniente todo el año, mientras que los tonos arena, cuerda, piedra y gris claro mantienen un aspecto digno incluso si pierden un 10% de intensidad."
+      ],
+      "callout": {
+        "label": "Equilibrio ganador para terrazas con polvo o polen",
+        "text": "Si temes manchar un blanco puro en el jardín, elige una base arena claro o gris perla combinada con un motivo fino geométrico o rayas en topo o azul lavado. Mantendrá el frescor bajo el pie y esconderá polvo, hojas secas y huellas."
+      }
+    },
+    {
+      "id": "orientacion-y-cuidado-estival",
+      "heading": "Cómo colocar y conservar la alfombra en balcones sin toldo",
+      "level": 2,
+      "paragraphs": [
+        "En orientaciones sur y oeste sin pérgola ni toldo vela, el truco profesional es limitar las dimensiones oscuras a pequeños cojines o macetas y reservar toda la base horizontal del suelo a colores claros. De paso, el reflejo lumínico hacia arriba hace que una terraza pequeña parezca más amplia y luminosa sin resultar sofocante.",
+        "Al finalizar la temporada de verano o antes de semanas continuas de lluvia invernal, basta lavarla con manguera y jabón neutro, secarla completamente colgada de una barandilla y guardarla enrollada en interior si quieres alargar la vitalidad de sus fibras tres o cuatro temporadas adicionales."
+      ],
+      "bullets": [
+        "Antes de comprar, confirma que el tejido indique expresamente 'UV stabilized' o 'resistente a rayos UV'.",
+        "Los perros y niños buscan zonas claras en verano; si tienes piscina, evita bordes negros que dañen las almohadillas de sus patas.",
+        "Una vez al mes, levanta la alfombra para barrer el polen acumulado debajo y asegurar drenaje tras las lluvias."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una alfombra de bambú o yute exterior se calienta menos que una de polipropileno?",
+      "answer": "En tonos claros la temperatura superficial es similar, aunque las fibras vegetales como el yute no soportan lluvia directa ni humedad constante y acaban pudriéndose o manchando el suelo en pocos meses."
+    },
+    {
+      "question": "¿Por qué se ven manchas blancas o polvo en alfombras negras de terraza?",
+      "answer": "Porque tanto el polvo fino ambiental como el polen primaveral y la cal del agua de riego dejan halos claros muy visibles sobre fondos antracita o negros, obligando a barrer mucho más a menudo."
+    },
+    {
+      "question": "¿Afecta el color de la alfombra exterior al calor que entra por el ventanal al salón?",
+      "answer": "Indirectamente sí. Reducir en 15 °C la temperatura superficial de una terraza pegada al ventanal evita que el aire inmediato se sobrecaliente y disminuya el efecto horno que irradia hacia el cristal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-exterior-impermeables-terraza-jardin",
+    "mejores-alfombras-protectoras-silla-oficina-parquet",
+    "safavieh-courtyard-cy6258-exterior-analisis"
+  ]
+}

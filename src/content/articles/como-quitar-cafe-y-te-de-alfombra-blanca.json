@@ -1,0 +1,149 @@
+{
+  "id": 341,
+  "slug": "como-quitar-cafe-y-te-de-alfombra-blanca",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "limpieza-cuidado-alfombras",
+  "title": "Cómo sacar manchas de café y té de alfombras sin dejar cerco",
+  "metaDescription": "Cómo quitar manchas de café y té (con o sin leche) de una alfombra blanca sin dejar cerco amarillo: fórmula pH, enzimas, aclarado y secado capilar.",
+  "primaryKeyword": "quitar mancha café alfombra",
+  "secondaryKeywords": [
+    "quitar mancha café guía práctica",
+    "quitar mancha café trucos casa",
+    "limpieza cuidado alfombras consejos",
+    "cuidados quitar mancha café"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Café solo, con leche y té",
+    "material": "Ácido suave / pH neutro + enzima",
+    "careOrBacking": "Secado con peso anticercos"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1070,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para quitar manchas de café o té de una alfombra blanca sin dejar cerco, absorbe primero en seco con papel blanco, diluye con agua fría y aplica una mezcla de agua tibia (250 ml), 1 cucharada de vinagre blanco y 3 gotas de lavavajillas neutro a toques suaves. Si llevaba leche, usa limpiador enzimático frío; termina aclarando y secando bajo papel absorbente con peso.",
+  "products": [
+    {
+      "name": "Folex Instant Carpet Spot Remover",
+      "badge": "Sin residuos ni cerco",
+      "bestFor": "Alfombras blancas, marfil y grises claros donde otros limpiadores dejan aureola oscura.",
+      "materialSpec": "Tensoactivo pH neutro base acuosa",
+      "careSpec": "Sin jabones pegajosos ni perfume",
+      "priceRange": "11 – 18 €/$",
+      "keySpecs": ["Apto poliéster, nailon y lana", "Acción rápida sin frotar"],
+      "pros": ["Elimina el anillo marrón del café evitando reatrapar polvo semanas después"],
+      "cons": ["En café con leche antiguo conviene precederlo de enzimas si huele agrio"],
+      "analysis": "Su mayor ventaja en alfombras blancas es que no deja película jabonosa residual: al secar no se vuelve gris con el paso de las zapatillas.",
+      "queryES": "Folex quitamanchas alfombra blanca cafe",
+      "queryUS": "Folex instant carpet spot remover coffee"
+    },
+    {
+      "name": "BISSELL SpotClean ProHeat (36988)",
+      "badge": "Inyección y aclarado",
+      "bestFor": "Derrames grandes de taza completa sobre alfombras gruesas o pelo shaggy blanco.",
+      "materialSpec": "Inyección-extracción · 330 W",
+      "careSpec": "Recuperación instantánea de líquido",
+      "priceRange": "135 – 179 €/$",
+      "keySpecs": ["Evita efecto mecha (wicking)", "Compacta para guardar"],
+      "pros": ["Extrae el agua coloreada del fondo del mechón antes de que reaparezca en la punta"],
+      "cons": ["Exige usar muy poca solución limpiadora y dar dos pasadas extra de solo agua"],
+      "analysis": "El recurso más seguro frente a una taza de café entero derramada en el salón: impide que el líquido se deposite en el soporte de yute generando un cerco crónico.",
+      "queryES": "BISSELL SpotClean ProHeat 36988",
+      "queryUS": "BISSELL Little Green carpet cleaner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-cafe-y-el-te-dejan-cerco-amarillo",
+      "heading": "La química doble del café y el té (y por qué cambia si llevan leche)",
+      "level": 2,
+      "paragraphs": [
+        "El café solo y el té negro comparten un enemigo textil idéntico: los taninos ácidos. Se trata de pigmentos marrones o ámbar solubles inicialmente en agua fría, pero que se adhieren fuertemente al nailon, la lana y el algodón si se emplean detergentes muy alcalinos o agua hirviendo. Curiosamente, el té suele manchar incluso de forma más tenaz que el café porque contiene una concentración superior de taninos vegetales.",
+        "Cuando además el café lleva leche, nata o bebida vegetal grasa, la mancha pasa a ser mixta: taninos por un lado y proteínas más lípidos por otro. Si atacas un café con leche únicamente con agua caliente, coagulas la proteína de la leche dentro de la fibra y en pocos días brota un olor agrio muy desagradable incluso aunque el color marrón haya desaparecido."
+      ]
+    },
+    {
+      "id": "formula-exacta-segun-bebida-y-alfombra",
+      "heading": "Tratamiento exacto según tipo de infusión y material de alfombra",
+      "level": 2,
+      "paragraphs": [
+        "Elegir el pH y el agente adecuados evita tanto el cerco amarillento como el blanqueo accidental de una alfombra tono hueso o arena."
+      ],
+      "table": {
+        "headers": ["Bebida derramada", "Solución ideal en casa", "Temperatura agua", "Riesgo clave a evitar", "Remate anticercos"],
+        "rows": [
+          ["Café solo / Espresso", "250 ml agua + 1 cda. vinagre + 3 gotas lavavajillas neutro", "Fría / tibia (<25 °C)", "No usar jabón alcalino fuerte", "Aclarado + papel con peso"],
+          ["Té negro / Verde / Matcha", "Misma mezcla ácida suave o quitamanchas taninos", "Fría", "Té verde en lana fijar con calor", "Repetición suave en 2 fases"],
+          ["Café con leche / Capuchino", "Prelavado frío + limpiador enzimático proteasa", "Fría (nunca caliente)", "Coagular proteína y olor agrio", "Extracción o papel pesado"],
+          ["Infusión frutos rojos", "Agua fría inmediata + oxígeno activo suave", "Fría", "Frotar en círculos", "Probar color en esquina oculta"]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-sacar-cafe-sin-cerco",
+      "heading": "Método paso a paso para borrar la mancha y que no reaparezca al secar",
+      "level": 2,
+      "paragraphs": [
+        "El secreto para una alfombra blanca impecable no está en la fuerza del brazo, sino en controlar tres fases: retirada rápida, pH ligeramente ácido y aclarado completo de los restos de jabón."
+      ],
+      "bullets": [
+        "1. Absorbe hacia arriba: apoya varias hojas dobladas de papel de cocina blanco y presiona firme. Recoge desde el borde exterior hacia el centro para no ampliar el diámetro.",
+        "2. Enfría y diluye: si el café cayó recién hecho y ardiendo, aplica de inmediato un chorrito de agua fría limpia para bajar la temperatura del tejido y frenar el anclaje del tanino.",
+        "3. Aplica la solución ácida suave (en sintéticos y algodón blanco): humedece un paño blanco con la mezcla de agua fría, vinagre blanco y unas gotas mínimas de lavavajillas transparente. Da toques verticales esperando 5 minutos.",
+        "4. Retira el jabón (paso decisivo): con un segundo paño humedecido solo en agua fría, enjuaga a toques para sacar cualquier residuo tensioactivo. El jabón seco pegajoso es el responsable del famoso cerco gris que sale dos semanas más tarde.",
+        "5. Secado capilar controlado: coloca un taco de papel absorbente limpio encima, pon un libro plano de unos 2 kg encima y deja que absorba la humedad ascendente durante 6 a 8 horas."
+      ]
+    },
+    {
+      "id": "que-hacer-con-manchas-de-cafe-secas",
+      "heading": "Cómo quitar una mancha vieja de café o té que lleva días seca",
+      "level": 2,
+      "paragraphs": [
+        "Las aureolas secas de hace días pierden su borde nítido pero muestran un tono tostado pálido en las puntas del pelo. Comienza rehidratando suavemente con agua fría durante 5 minutos para ablandar los azúcares y aceites del tueste. Aplica después un limpiador específico pH neutro (como Folex) o solución de vinagre blanco 1:3 en agua.",
+        "Si la alfombra blanca es 100 % poliéster o polipropileno y persiste un leve tono amarillo, humedece únicamente la punta teñida con un bastoncillo impregnado en agua oxigenada al 3 % y supervisa el cambio durante 10 minutos antes de aclarar con agua fría. Abstente por completo de agua oxigenada o vinagre concentrado en lana virgen, seda o viscosa."
+      ],
+      "callout": {
+        "label": "Por qué se forma el aro marrón al secar (efecto wicking)",
+        "text": "Cuando secas una alfombra mojada solo con el aire del salón, el agua del fondo sube arrastrando el pigmento disuelto hasta la punta y lo concentra en el contorno exterior. Un aspirador de extracción o una pila de papel blanco con peso rompen ese flujo vertical."
+      }
+    },
+    {
+      "id": "errores-frecuentes-en-alfombras-blancas",
+      "heading": "Tres errores habituales que convierten una gota de café en un parche gris",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es verter media botella de quitamanchas espumoso directamente sobre la alfombra sin diluir ni aclarar después. Aunque la mancha parezca desaparecer esa tarde, los residuos secos de tensioactivo atraen cada partícula de polvo del salón y al cabo de un mes luce un círculo más oscuro que el café original.",
+        "El segundo error consiste en usar toallas de colores o bayetas amarillas que transfieren su propio tinte sobre la lana blanca al rozarlas con vinagre. El tercero es acelerar el secado con un secador de pelo a máxima temperatura: el calor intenso oxida los últimos restos de tanino y sella una sombra amarillenta casi imposible de revertir."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no se debe usar lejía en una alfombra blanca manchada de café?",
+      "answer": "La lejía clorada suele reaccionar con los tintes de acabado óptico blanco de las fibras sintéticas y con las proteínas de la lana dejando una mancha amarillenta irreversible, además de debilitar el respaldo adhesivo."
+    },
+    {
+      "question": "¿Sirve el bicarbonato de sodio para sacar una mancha de café fresco?",
+      "answer": "El bicarbonato resulta muy útil para neutralizar olores ácidos o absorber humedad al final, pero tiene pH alcalino (~8,3). En manchas frescas de taninos (café o té) rinde mejor una solución ligeramente ácida o neutra antes de terminar con secado capilar."
+    },
+    {
+      "question": "¿Cómo quitar el cerco que quedó tras limpiar mal una taza de café ayer?",
+      "answer": "Pulveriza suavemente agua fría destilada o mineral sobre todo el contorno del cerco (no solo en el centro), presiona con una toalla blanca limpia para sacar los restos de jabón seco y termina colocando papel absorbente bajo un objeto plano pesado durante varias horas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-aspiradoras-lava-alfombras-tapicerias",
+    "mejores-quitamanchas-limpiadores-enzimaticos-alfombras",
+    "bissell-spotclean-hydrosteam-3700n-analisis-opiniones"
+  ]
+}

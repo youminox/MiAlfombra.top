@@ -1,0 +1,150 @@
+{
+  "id": 338,
+  "slug": "como-quitar-mancha-orina-perro-gato-alfombra",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "limpieza-cuidado-alfombras",
+  "title": "Cómo eliminar manchas y olor de orina de perro o gato en alfombras",
+  "metaDescription": "Cómo quitar manchas y olor de orina de perro o gato en alfombras: acción enzimática contra ácido úrico, tiempos de reposo y cómo evitar marcaje.",
+  "primaryKeyword": "quitar olor orina mascota alfombra",
+  "secondaryKeywords": [
+    "quitar olor orina guía práctica",
+    "quitar olor orina trucos casa",
+    "limpieza cuidado alfombras consejos",
+    "cuidados quitar olor orina"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Orina fresca y mancha seca",
+    "material": "Enzimas + extracción en frío",
+    "careOrBacking": "pH neutro · sin amoniaco ni vapor"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "7 min de lectura",
+  "wordCount": 1095,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para eliminar la orina de perro o gato de una alfombra, absorbe el líquido presionando papel blanco sin frotar, satura hasta el reverso con un limpiador enzimático específico para mascotas, cubre con una toalla húmeda y espera 12 a 24 horas para degradar los cristales de ácido úrico antes de secar al aire.",
+  "products": [
+    {
+      "name": "Simple Solution Extreme Pet Stain & Odor",
+      "badge": "Fórmula enzimática pro",
+      "bestFor": "Manchas persistentes y reincidentes de perros y gatos en alfombras sintéticas o lavables.",
+      "materialSpec": "Enzimas + probacterias · pH equilibrado",
+      "careSpec": "Sin cloro ni amoniaco agresivo",
+      "priceRange": "12 – 21 €/$",
+      "keySpecs": ["Triple potencia bacteriana", "Apto para mascotas y niños"],
+      "pros": ["Destruye tanto el pigmento amarillo como la señal olfativa que induce a volver a orinar"],
+      "cons": ["En alfombras de lana natural conviene probar primero solidez del tinte"],
+      "analysis": "Los limpiadores con bacterias productoras de enzimas siguen digiriendo el ácido úrico mientras haya humedad, a diferencia de los ambientadores que solo tapan el olor dos horas.",
+      "queryES": "Simple Solution Extreme quitamanchas enzimatico mascotas",
+      "queryUS": "Simple Solution Extreme pet stain odor remover"
+    },
+    {
+      "name": "BISSELL SpotClean HydroSteam 3700N",
+      "badge": "Extracción profunda",
+      "bestFor": "Hogares con mascotas que necesitan enjuagar restos del limpiador desde la base del tejido.",
+      "materialSpec": "Inyección-extracción · 1.000 W",
+      "careSpec": "Usar en modo frío/lavado en orina",
+      "priceRange": "199 – 289 €/$",
+      "keySpecs": ["Potente succión vertical", "Doble depósito agua limpia/sucia"],
+      "pros": ["Recupera la orina profunda atrapada en el yute o la base de fieltro"],
+      "cons": ["Evita activar el modo vapor caliente hasta después de degradar las proteínas"],
+      "analysis": "La combinación ganadora en manchas viejas: primero enzimas durante una noche entera y al día siguiente una pasada de extracción con agua fría para dejar la fibra como nueva.",
+      "queryES": "BISSELL SpotClean HydroSteam 3700N",
+      "queryUS": "BISSELL SpotClean HydroSteam portable cleaner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-la-orina-vuelve-a-oler",
+      "heading": "Por qué los limpiadores normales no eliminan el olor de orina para siempre",
+      "level": 2,
+      "paragraphs": [
+        "La orina de perro y especialmente la de gato contiene tres compuestos muy distintos: urea (soluble en agua), urocromo (el pigmento amarillo) y sales de ácido úrico. Cuando la mancha se seca, la urea evapora parte de su agua, pero los cristales de ácido úrico permanecen adheridos a las fibras y al reverso de la alfombra como un polvo microscópico completamente insoluble en agua y en friegasuelos convencionales.",
+        "Cada vez que sube la humedad ambiental en un día de lluvia o se pisa la alfombra descalzo, esos cristales se reactivan liberando de nuevo el olor característico (en gatos aún más potente por la presencia de felinina). Un humano deja de notarlo a medias, pero el olfato canino o felino lo detecta al instante e interpreta esa esquina como baño autorizado."
+      ]
+    },
+    {
+      "id": "enzimatico-vs-vinagre-vs-oxigeno",
+      "heading": "Comparativa de limpiadores: qué funciona de verdad y qué solo disimula",
+      "level": 2,
+      "paragraphs": [
+        "No todos los productos del armario de limpieza rompen las moléculas del ácido úrico. Esta tabla resume la eficacia real sobre orina fresca y seca."
+      ],
+      "table": {
+        "headers": ["Producto / Método", "¿Destruye ácido úrico?", "Seguridad en lana", "Seguridad color", "Uso recomendado"],
+        "rows": [
+          ["Limpiador enzimático específico", "Sí (acción biológica total)", "Revisar etiqueta (enzimas proteasas)", "Alta (pH 6,5–7,5)", "Solución principal (fresca y seca)"],
+          ["Vinagre blanco diluido (1:2)", "Parcial (neutraliza alcalinidad)", "Evitar concentrado", "Media", "Solo prelavado en sintéticos"],
+          ["Bicarbonato sódico en seco", "No (solo absorbe olor superficial)", "Seguro", "Alta", "Secado final y desodorizado leve"],
+          ["Detergente vajillas + agua", "No (elimina parte del urocromo)", "Seguro en gotas", "Alta", "Limpieza inicial si no tienes enzimas"],
+          ["Amoniaco / Lejía", "No (empeora marcaje / tóxico)", "Peligroso (daña fibra)", "Destiñe tintes", "Prohibido en orina de mascota"]
+        ]
+      }
+    },
+    {
+      "id": "protocolo-paso-a-paso-fresca-y-seca",
+      "heading": "Paso a paso: cómo actuar en orina fresca y en manchas secas antiguas",
+      "level": 2,
+      "paragraphs": [
+        "La clave para que el enzimático triunfe reside en la penetración y la paciencia. Si el líquido de la mascota atravesó el pelo y llegó al respaldo de algodón o a la base antideslizante, pulverizar dos gotas por encima apenas arañará la superficie."
+      ],
+      "bullets": [
+        "1. Absorbe a presión (sin frotar): coloca varias capas de papel de cocina blanco y pisa encima con el pie calzado o apoya un libro pesado durante 10 minutos para extraer la máxima orina líquida.",
+        "2. Localiza si la mancha es vieja: con una pequeña linterna UV (365–395 nm) en la habitación a oscuras puedes marcar exactamente los contornos de las zonas secas que siguen activas.",
+        "3. Satura con enzimático: vierte limpiador suficiente para mojar la misma profundidad que alcanzó la orina (incluido el borde de la base si llegó abajo), no solo la punta del pelo.",
+        "4. Mantén humedad activa: cubre el área tratada con un paño limpio ligeramente húmedo o una lámina plástica holgada durante 12 a 24 horas. Las bacterias enzimáticas solo trabajan mientras la solución no se evapore.",
+        "5. Secado final: retira la cubierta, presiona con toallas secas y ventila la estancia (o aplica bicarbonato una vez seca y aspíralo) para evitar humedad bajo la madera."
+      ]
+    },
+    {
+      "id": "errores-graves-vapor-y-calor",
+      "heading": "Por qué jamás debes usar vaporeta ni agua caliente sobre orina",
+      "level": 2,
+      "paragraphs": [
+        "El impulso de desinfectar una mancha de mascota con una vaporeta a 100 °C comete un error químico irreversible: el calor intenso fija las proteínas y sella los aminoácidos residuales directamente dentro de la estructura porosa de la fibra sintética o natural, convirtiendo un olor soluble en un hedor crónico permanente.",
+        "Trabaja siempre a temperatura fría o tibia (máximo 25–30 °C). Del mismo modo, evita mezclar un prelavado de vinagre o desinfectante químico en el mismo paso que el producto enzimático: los ácidos fuertes o bactericidas matan las propias bacterias beneficiosas del limpiador biológico dejándolo totalmente inútil."
+      ],
+      "callout": {
+        "label": "Aviso especial para alfombras de lana y seda",
+        "text": "Algunos limpiadores enzimáticos contienen proteasas muy activas diseñadas para devorar proteínas —pero la lana y la seda también son proteínas (queratina y fibroína)—. En alfombras nobles busca únicamente fórmulas con sello explícito apto para lana o acude a tintorería especializada."
+      }
+    },
+    {
+      "id": "proteger-parquet-y-base-antideslizante",
+      "heading": "No olvides la cara inferior ni el parquet que queda debajo",
+      "level": 2,
+      "paragraphs": [
+        "En perros de raza mediana o grande, un solo episodio puede superar los 150–250 ml de líquido. Levanta siempre la esquina afectada tras absorber la superficie: si la orina alcanzó la malla antideslizante o la madera del suelo, deberás lavar ambas por separado con agua jabonosa neutra o limpiador enzimático seguro para parquet y esperar a que todo seque al aire antes de volver a bajarla.",
+        "De lo contrario, aunque la cara bonita de la alfombra huela a limpio, los cristales atrapados en el fieltro inferior seguirán tiñendo el parquet de manchas negras permanentes y atrayendo de nuevo a tu mascota al mismo rincón."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué las enzimas tardan 24 horas en hacer efecto y no funcionan en 5 minutos?",
+      "answer": "Un limpiador enzimático no disuelve la suciedad por abrasión química instantánea; utiliza enzimas y bacterias vivas que digieren literalmente los cristales de ácido úrico transformándolos en dióxido de carbono y agua. Si lo secas al cuarto de hora interrumpes el proceso biológico."
+    },
+    {
+      "question": "¿Qué hago si mi perro orina siempre en el mismo punto después de limpiarlo?",
+      "answer": "Significa que aún quedan trazas microscópicas en el respaldo textil o en la base antideslizante inferior. Repite el tratamiento saturando más profundamente (también por el revés), revisa el suelo inferior y aplica después un pequeño periodo de bloqueo con un mueble ligero o empapador."
+    },
+    {
+      "question": "¿Sirve el peróxido de hidrógeno (agua oxigenada) para la mancha amarilla antigua?",
+      "answer": "En alfombras sintéticas totalmente blancas o crudo muy claro, una pasada controlada de agua oxigenada al 3 % tras el enzimático ayuda a oxidar el urocromo amarillo remanente. Nunca la uses en alfombras oscuras, de color intenso o de lana porque puede decolorar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-aspiradoras-lava-alfombras-tapicerias",
+    "mejores-quitamanchas-limpiadores-enzimaticos-alfombras",
+    "bissell-spotclean-hydrosteam-3700n-analisis-opiniones"
+  ]
+}

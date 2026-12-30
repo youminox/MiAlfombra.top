@@ -1,0 +1,193 @@
+{
+  "id": 234,
+  "slug": "alfombras-alergia-acaros-dormitorio-que-elegir",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-dormitorio-pelo-largo",
+  "title": "¿Son malas las alfombras con alergia a ácaros? Qué dice la ciencia",
+  "metaDescription": "¿Son malas las alfombras con alergia a los ácaros? Qué dice la evidencia actual, qué fibra elegir en el dormitorio, tabla comparativa y rutina HEPA.",
+  "primaryKeyword": "alfombras y alergia ácaros",
+  "secondaryKeywords": [
+    "alfombras y alergia guía práctica",
+    "alfombras y alergia trucos casa",
+    "alfombras dormitorio pelo largo consejos",
+    "cuidados alfombras y alergia"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Piezas lavables o pelo corto denso",
+    "material": "Algodón lavable, poliéster plano o lana",
+    "careOrBacking": "Lavado regular + aspirador HEPA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-06",
+  "publishedAt": "2027-02-06",
+  "updatedAt": "2027-02-06",
+  "readTime": "5 min de lectura",
+  "wordCount": 1031,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las alfombras no son necesariamente malas si tienes alergia a los ácaros, siempre que evites el pelo largo shaggy imposible de higienizar. Estudios sobre calidad del aire interior muestran que una alfombra de pelo bajo o lavable retenida y aspirada con filtro HEPA evita que el polvo flote al caminar, superando en control ambiental a una tarima descuidada.",
+  "products": [
+    {
+      "name": "Lorena Canals Bereber Algodón Lavable",
+      "badge": "Higiene total en lavadora",
+      "bestFor": "Dormitorios de personas alérgicas que desean poder lavar la alfombra entera periódicamente en casa.",
+      "materialSpec": "100% algodón sin respaldo de látex",
+      "careSpec": "Lavadora 30 °C · sin químicos ni suavizante",
+      "priceRange": "165 – 249 €/$",
+      "keySpecs": [
+        "Lavable en tambor 7 kg",
+        "Certificada libre de tóxicos"
+      ],
+      "pros": [
+        "Permite eliminar alérgenos acumulados directamente con agua"
+      ],
+      "cons": [
+        "Al principio conviene aspirar su pelusa natural con filtro HEPA"
+      ],
+      "analysis": "La ventaja decisiva en dormitorios con sensibilidad respiratoria es poder limpiar la pieza entera con regularidad en vez de depender únicamente del aspirado superficial.",
+      "queryES": "Lorena Canals alfombra lavable dormitorio",
+      "queryUS": "Lorena Canals washable bedroom rug"
+    },
+    {
+      "name": "Lahome Checkered Plush Perfil Bajo",
+      "badge": "Opción sintética sin pelusa",
+      "bestFor": "Quienes prefieren fibra sintética de 6–8 mm lavable en agua fría y con mínima retención de polvo.",
+      "materialSpec": "Poliéster efecto lana lavable con base TPR",
+      "careSpec": "Lavadora 30 °C · secado rápido",
+      "priceRange": "42 – 155 €/$",
+      "keySpecs": [
+        "No suelta fibras",
+        "Fácil aspirado con HEPA"
+      ],
+      "pros": [
+        "Superficie compacta que no acumula escamas ni polen en profundidad"
+      ],
+      "cons": [
+        "No admite agua caliente a 60 °C para proteger la goma TPR"
+      ],
+      "analysis": "El poliéster liso de bajo perfil se lava y seca en una jornada, evitando además la humedad que favorece la proliferación de ácaros.",
+      "queryES": "Lahome alfombra lavable pelo corto dormitorio",
+      "queryUS": "Lahome low pile washable bedroom rug"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-dice-la-evidencia-sobre-alfombras",
+      "heading": "Por qué se demonizó la alfombra y qué señalan los estudios recientes",
+      "level": 2,
+      "paragraphs": [
+        "Durante décadas los alergólogos recomendaron retirar cualquier tejido del dormitorio pensando exclusivamente en la moqueta antigua clavada de pared a pared, imposible de lavar y húmeda durante años. Sin embargo, investigaciones posteriores en interiores europeos —como los análisis de la asociación alemana de alergias DAAB— observaron un efecto sorprendente: en suelos duros completamente lisos, cada pisada o corriente de aire levanta inmediatamente las partículas finas de polvo hacia la altura de la nariz.",
+        "Una alfombra pequeña de pelo corto o lavable actúa en cierto modo como un filtro pasivo que atrapa ese polvo fino hasta que lo retiras con un aspirador de filtro HEPA o mediante lavado doméstico. El problema real no es tener una alfombra en el dormitorio, sino elegir un shaggy profundo de 5 cm que nunca se sacude y vivir con humedad alta."
+      ],
+      "bullets": [
+        "Los ácaros viven principalmente en colchones, almohadas y edredones, no solo en el suelo.",
+        "Mantener la humedad del dormitorio por debajo del 50% frena drásticamente su reproducción.",
+        "Una pieza ligera de pie de cama resulta muchísimo más sana que una moqueta fija antigua."
+      ]
+    },
+    {
+      "id": "tabla-tipos-alfombra-alergia",
+      "heading": "Comparativa de materiales de alfombra para dormitorios con alergia",
+      "level": 2,
+      "paragraphs": [
+        "El grosor del pelo y la posibilidad de lavado determinan si una alfombra juega a favor o en contra de tu descanso respiratorio."
+      ],
+      "table": {
+        "headers": [
+          "Tipo de alfombra",
+          "Idoneidad con alergia",
+          "Retención de polvo profundo",
+          "Limpieza recomendada"
+        ],
+        "rows": [
+          [
+            "Lavable plana sintética (5–8 mm)",
+            "Muy alta",
+            "Baja",
+            "HEPA semanal + lavado 6–8 semanas"
+          ],
+          [
+            "Algodón lavable (tras pelusa inicial)",
+            "Alta",
+            "Baja-media",
+            "Lavadora 30 °C + sol/aireado"
+          ],
+          [
+            "Tejido plano / polipropileno denso",
+            "Alta",
+            "Muy baja",
+            "HEPA 2 veces/semana + aireado"
+          ],
+          [
+            "Shaggy pelo largo (35–50 mm)",
+            "Baja (evitar)",
+            "Muy alta",
+            "Difícil limpieza profunda"
+          ],
+          [
+            "Yute o sisal en dormitorio húmedo",
+            "Media-baja",
+            "Media (trae polvillo)",
+            "Solo seco, no lavable en agua"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pelo-corto-vs-lana-en-alergicos",
+      "heading": "¿Conviene lana natural o fibra sintética de pelo corto?",
+      "level": 2,
+      "paragraphs": [
+        "Contrariamente a lo que mucha gente cree, la lana natural de buena calidad tiene una ventaja higiénica real: la lanolina y estructura escamosa de la fibra regulan la humedad ambiental y repelen parcialmente el polvo estático. No obstante, algunas personas sufren irritación por la pelusa inicial o sensibilidad al olor animal, y una alfombra gruesa de lana no entra en la lavadora.",
+        "Por eso, en alergias moderadas o severas a los ácaros, las ganadoras prácticas son las alfombras sintéticas lavables de pelo corto (poliéster o polipropileno certificado OEKO-TEX) y las piezas ligeras planas fáciles de sacudir en balcón cada semana."
+      ],
+      "callout": {
+        "label": "Atenúa los ácaros sin agua hirviendo",
+        "text": "Si tu alfombra lavable solo admite 30 °C, ventilarla y dejarla airear a baja humedad después del lavado ayuda igual: además, los ácaros y sus alérgenos son hidrosolubles y gran parte se arrastra con el aclarado."
+      }
+    },
+    {
+      "id": "rutina-semanal-para-alergicos",
+      "heading": "Rutina mínima en el dormitorio para dormir con aire limpio",
+      "level": 2,
+      "paragraphs": [
+        "Basta combinar tres gestos sencillos que llevan menos de diez minutos. Primero, ventila la habitación 15 minutos cada mañana abriendo ventanas para bajar la humedad nocturna. Segundo, utiliza un aspirador con filtro HEPA real (no un modelo básico que devuelve polvo fino por la rejilla trasera) sobre la alfombra y bajo la cama dos veces por semana.",
+        "Tercero, en lugar de cubrir toda la habitación con una alfombra enorme de 240×300 cm difícil de mover, coloca dos pie-de-cama compactos de 60×120 o 80×150 cm fáciles de sacudir fuera y lavar en casa cada pocas semanas."
+      ]
+    },
+    {
+      "id": "otros-factores-del-dormitorio",
+      "heading": "Por qué no olvidar fundas antiácaros y ausencia de plantas húmedas",
+      "level": 2,
+      "paragraphs": [
+        "Retirar la alfombra dejando un colchón de ocho años sin funda antiácaros suele generar una falsa sensación de alivio. Si notas congestión matutina, prioriza siempre lavar sábanas y fundas a 60 °C, usar protector impermeable transpirable de colchón y vigilar que la base bajo la alfombra nunca atrape humedad.",
+        "En caso de asma persistente o alergia grave, consulta siempre con tu alergólogo para valorar qué textiles resultan más seguros en tu entorno doméstico concreto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las alfombras lavables a 30 °C eliminan los ácaros si el agua no llega a 60 °C?",
+      "answer": "El agua a 30 °C no mata todos los ácaros por temperatura, pero el movimiento del lavado y el aclarado arrastran mecánicamente sus alérgenos (la proteína de las heces), que son solubles en agua y los verdaderos causantes de los síntomas."
+    },
+    {
+      "question": "¿Es peor una alfombra de pelo largo shaggy para el asma?",
+      "answer": "Sí. Su densidad profunda dificulta llegar a la base con el aspirador, retiene humedad, caspa de mascotas y polvo fino, y rara vez cabe en la lavadora doméstica. En dormitorios sensibles conviene evitarlas."
+    },
+    {
+      "question": "¿Los robots aspiradores sirven para hogares con alergia a los ácaros?",
+      "answer": "Solo como apoyo diario si incorporan filtro de alta eficiencia (tipo HEPA) y vacías el depósito fuera de la habitación. Aún así conviene dar un repaso semanal con aspirador potente sellado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-pelo-largo-shaggy-dormitorio",
+    "mejores-alfombras-lana-natural-salon-dormitorio",
+    "safavieh-hudson-shag-sgh281-analisis"
+  ]
+}

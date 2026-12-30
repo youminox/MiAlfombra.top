@@ -1,0 +1,140 @@
+{
+  "id": 240,
+  "slug": "cuanto-mide-pelo-corto-medio-largo-milimetros",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-dormitorio-pelo-largo",
+  "title": "Guía de alturas de pelo: corto, medio y largo shaggy en mm",
+  "metaDescription": "Guía práctica de altura de pelo en alfombras: medidas exactas en milímetros y pulgadas para tejido plano, pelo corto, medio y shaggy largo.",
+  "primaryKeyword": "altura pelo alfombra milímetros",
+  "secondaryKeywords": [
+    "altura pelo alfombra guía práctica",
+    "altura pelo alfombra trucos casa",
+    "alfombras dormitorio pelo largo consejos",
+    "cuidados altura pelo alfombra"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Plano (2–6 mm) a Shaggy (30–50+ mm)",
+    "material": "Polipropileno, lana, algodón y chenilla",
+    "careOrBacking": "Robots aspiradores: ideal ≤ 15 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 966,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En alfombras domésticas se habla de tejido plano entre 2 y 6 mm, pelo corto de 7 a 12 mm, pelo medio de 13 a 25 mm y pelo largo o shaggy a partir de 30 hasta 50 mm o más. Conocer este dato evita choques bajo puertas, atascos del robot aspirador y problemas para deslizar sillas en el comedor.",
+  "products": [
+    {
+      "name": "Loloi II Layla (Pelo plano/ultracorto)",
+      "badge": "Referencia perfil bajo (3–5 mm)",
+      "bestFor": "Comedores, pasillos y salones con puertas de poco margen o mascotas.",
+      "materialSpec": "100% poliéster estampado tejido plano",
+      "careSpec": "Aspirado fácil y paño húmedo",
+      "priceRange": "69 – 195 €/$",
+      "keySpecs": ["Altura ~3–4 mm (0,13\")", "Apta robots aspiradores", "Sin pelusa"],
+      "pros": ["Las sillas se deslizan sin enganches ni escalones", "Sencilla de aspirar en pocos segundos"],
+      "cons": ["Pisada firme; requiere base de fieltro si se desea acolchado"],
+      "analysis": "Ilustra el extremo bajo del espectro: estética vintage detallada con el mínimo espesor posible para estancias de alto tránsito.",
+      "queryES": "Loloi II Layla alfombra pelo corto",
+      "queryUS": "Loloi II Layla low pile rug"
+    },
+    {
+      "name": "Safavieh Hudson Shag SGH281",
+      "badge": "Referencia pelo largo (50 mm)",
+      "bestFor": "Dormitorios, zonas tranquilas de lectura y salas sin sillas con ruedas.",
+      "materialSpec": "Polipropileno de hebra larga densa",
+      "careSpec": "Aspirado suave sin rodillo giratorio",
+      "priceRange": "95 – 229 €/$",
+      "keySpecs": ["Altura 50 mm (2\")", "Alta suavidad invernal", "Varias tallas"],
+      "pros": ["Sensación mullida incomparable al apoyar el pie descalzo", "Aísla muy bien del ruido y del gres frío"],
+      "cons": ["No compatible con robots aspiradores bajos ni sillas de comedor"],
+      "analysis": "Representa el verdadero pelo largo shaggy: crea un volumen visual acogedor en zonas de descanso donde no circulan zapatos de calle.",
+      "queryES": "Safavieh Hudson Shag 50mm alfombra",
+      "queryUS": "Safavieh Hudson Shag 2 inch pile rug"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-altura-pelo-vs-espesor-total",
+      "heading": "Altura de pelo frente a espesor total: un matiz clave al leer Amazon",
+      "level": 2,
+      "paragraphs": [
+        "En las fichas técnicas de Amazon España y Estados Unidos aparecen dos cifras parecidas que a menudo se confunden: la altura del pelo (pile height) y el espesor total (total thickness). La primera mide únicamente la longitud vertical de las fibras visibles; la segunda suma el reverso de urdimbre, yute o goma antideslizante.",
+        "Por ejemplo, una alfombra lavable puede anunciar 6 mm de pelo y 9 mm totales si incluye respaldo TPR acolchado. Para comprobar si la puerta abre sin rozar, siempre debes fiarte del espesor total —y añadir además los milímetros de la base antideslizante si piensas comprar una aparte."
+      ],
+      "bullets": [
+        "En Amazon USA es habitual ver fracciones de pulgada: 1/4\" ≈ 6 mm, 1/2\" ≈ 12,7 mm, 1\" ≈ 25 mm y 2\" ≈ 50 mm.",
+        "Dos alfombras de 15 mm se sienten muy distintas según la densidad: una tupida sostiene el pie y una rala se aplasta hasta mostrar la trama.",
+        "Si un producto tiene relieve esculpido (high-low), el fabricante suele indicar la altura máxima, aunque los valles midan la mitad."
+      ]
+    },
+    {
+      "id": "tabla-alturas-y-compatibilidad",
+      "heading": "Clasificación completa en milímetros, pulgadas y usos recomendados",
+      "level": 2,
+      "paragraphs": [
+        "Esta tabla te permite traducir cualquier medida de ficha técnica a comportamiento real con puertas, sillas, mascotas y robots de limpieza."
+      ],
+      "table": {
+        "headers": ["Categoría", "Milímetros", "Pulgadas", "Robot aspirador", "Estancia ideal"],
+        "rows": [
+          ["Tejido plano / flatweave", "2 – 6 mm", "0,08\" – 0,24\"", "Sin problema", "Comedor, cocina, pasillo y entrada"],
+          ["Pelo corto", "7 – 12 mm", "0,28\" – 0,47\"", "Compatible casi todos", "Salón diario, mascotas y oficina"],
+          ["Pelo medio / plush", "13 – 25 mm", "0,5\" – 1\"", "Depende altura (máx. 15–18 mm)", "Salón tranquilo y dormitorio"],
+          ["Pelo largo / shaggy", "30 – 50 mm", "1,2\" – 2\"", "Suele atascarse", "Dormitorio y rincón de lectura"],
+          ["Extra shaggy / nube", "50 – 70+ mm", "2\" – 2,8\"+", "No apto", "Pie de cama puntual sin tráfico"]
+        ]
+      }
+    },
+    {
+      "id": "impacto-en-limpieza-y-alergias",
+      "heading": "Cómo influye la altura del pelo en polvo, migas y pelo de mascota",
+      "level": 2,
+      "paragraphs": [
+        "El pelo de mascota y las migas secas permanecen en la superficie en una alfombra de 4 a 10 mm, de modo que una pasada de aspirador deja la superficie impecable en un minuto. En cambio, un shaggy de 40 mm actúa como red natural: las partículas caen hasta la base del nudo, ocultando suciedad a la vista pero exigiendo succión lenta o sacudidas periódicas.",
+        "Si en casa conviven personas con alergia a los ácaros o niños pequeños que comen galletas en el suelo, el rango de 4 a 12 mm resulta mucho más higiénico. Reserva el pelo largo exclusivamente para habitaciones limpias donde se entra en calcetines o zapatillas de casa."
+      ],
+      "callout": {
+        "label": "Cómo medir el hueco bajo la puerta en 10 segundos",
+        "text": "Apila monedas sobre el suelo hasta rozar la hoja de la puerta y mide la altura de la pila con una regla. Resta al menos 3 mm de holgura para que la alfombra no arrastre ni doble sus esquinas."
+      }
+    },
+    {
+      "id": "errores-frecuentes-pelo-alto",
+      "heading": "Por qué no siempre más milímetros significa mayor calidad",
+      "level": 2,
+      "paragraphs": [
+        "Un truco habitual en modelos muy baratos de Amazon es estirar hebras largas pero muy separadas entre sí para anunciar \"5 cm de altura\" gastando menos hilo. Pasadas dos semanas, esas fibras finas se tumban hacia un lado y dejan ver la malla blanca de fondo.",
+        "Cuando compares opciones de pelo medio o largo, fíjate también en el peso en kg/m² o el número de puntos por metro cuadrado: una alfombra de pelo medio de 16 mm y 3.000 g/m² envejecerá con muchísima más dignidad que un shaggy hueco de 45 mm."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la altura de pelo máxima para un robot aspirador como Roomba o Roborock?",
+      "answer": "La mayoría suben sin esfuerzo alfombras de hasta 12–15 mm (0,5\"–0,6\") siempre que no tengan flecos sueltos. Por encima de 20 mm los cepillos laterales suelen frenarse o saltar errores de atascamiento."
+    },
+    {
+      "question": "¿Qué altura de pelo se recomienda bajo una mesa de comedor?",
+      "answer": "Lo ideal es entre 3 y 8 mm (tejido plano o pelo muy corto). Permite arrastrar sillas hacia atrás sin hundimientos ni desgaste acelerado del borde y simplifica barrer migas tras cada comida."
+    },
+    {
+      "question": "¿Aplastarse en los caminos de paso ocurre antes en pelo largo?",
+      "answer": "Sí, especialmente en poliéster de baja densidad. Los modelos de pelo corto o de lana rizada recuperan su verticalidad mucho mejor ante pisadas diarias repetidas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-pelo-largo-shaggy-dormitorio",
+    "mejores-alfombras-lana-natural-salon-dormitorio",
+    "safavieh-hudson-shag-sgh281-analisis"
+  ]
+}

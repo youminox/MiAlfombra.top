@@ -1,0 +1,197 @@
+{
+  "id": 323,
+  "slug": "cada-cuanto-limpiar-base-antideslizante-polvo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bases-antideslizantes-fijacion",
+  "title": "Cómo lavar y recuperar el agarre de una malla o esquinero adherente",
+  "metaDescription": "Aprende cada cuánto limpiar una base antideslizante, malla de PVC o esquinero de gel para recuperar el agarre total sobre parquet sin dañar el material.",
+  "primaryKeyword": "limpiar base antideslizante alfombra",
+  "secondaryKeywords": [
+    "limpiar base antideslizante guía práctica",
+    "limpiar base antideslizante trucos casa",
+    "bases antideslizantes fijacion consejos",
+    "cuidados limpiar base antideslizante"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Mallas PVC, fieltro+caucho y esquineras",
+    "material": "Goma natural, PVC abierto y gel lavable",
+    "careOrBacking": "Agua fría + jabón neutro cada 2–3 meses"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "5 min de lectura",
+  "wordCount": 1038,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para recuperar el agarre de una base antideslizante llena de polvo, lávala cada dos o tres meses según el material: las mallas de PVC y los esquineros de gel se aclaran a mano con agua fría y jabón neutro, mientras que las bases de fieltro y caucho se aspiran y repasan solo con paño húmedo.",
+  "products": [
+    {
+      "name": "Gorilla Grip Dual-Sided PVC",
+      "badge": "Fácil de lavar a mano",
+      "bestFor": "Pasillos, cocinas y baños donde la malla acumula polvo rápido y se agradece aclararla bajo el grifo.",
+      "materialSpec": "Malla abierta de PVC reversible",
+      "careSpec": "Lavado manual agua fría · secado plano",
+      "priceRange": "14 – 55 €/$",
+      "keySpecs": [
+        "Transpirable",
+        "Recortable con tijeras"
+      ],
+      "pros": [
+        "Recupera su fricción original al retirar la película de polvo fino"
+      ],
+      "cons": [
+        "No meter nunca en lavadora ni secadora caliente"
+      ],
+      "analysis": "Cuando una malla económica parece haber perdido efecto, casi siempre está sucia y no rota: cinco minutos en la bañera le devuelven la mordida inicial.",
+      "queryES": "Gorilla Grip malla antideslizante PVC alfombra",
+      "queryUS": "Gorilla Grip dual sided rug gripper"
+    },
+    {
+      "name": "Gorilla Grip Corner Grippers",
+      "badge": "Gel lavable reutilizable",
+      "bestFor": "Mantener bajas las esquinas de alfombras lavables mediante pads de gel que se reactivan con agua.",
+      "materialSpec": "Espuma/gel de doble cara ultrafino (1,12 mm)",
+      "careSpec": "Limpiar con agua fría sin frotar agresivamente",
+      "priceRange": "12 – 28 €/$",
+      "keySpecs": [
+        "Packs 8 a 24 uds",
+        "Reactivables decenas de veces"
+      ],
+      "pros": [
+        "Muy económicos frente a cambiar cinta adhesiva cada mes"
+      ],
+      "cons": [
+        "Requieren secado al aire completo antes de apoyar en madera"
+      ],
+      "analysis": "El gel lavable recupera casi toda su succión cuando eliminas pelusas y restos de arena con las yemas de los dedos bajo el grifo.",
+      "queryES": "Gorilla Grip esquineras gel reutilizables",
+      "queryUS": "Gorilla Grip washable corner rug grippers"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-pierden-agarre-las-bases",
+      "heading": "Por qué una base que antes clavaba la alfombra empieza a resbalar",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de usuarios atribuye el deslizamiento al paso de los meses pensando que el caucho o el gel se han endurecido para siempre. En realidad, en ocho de cada diez casos el culpable es invisible: una fina capa de polvo doméstico, pelusa textil y micro-partículas de jabón seco de fregona que recubre la cara adherente.",
+        "Esa película actúa como talco o arena fina sobre el parquet, eliminando el contacto directo entre el elastómero y el suelo. El truco no consiste en comprar otra base cada año, sino en programar una limpieza rápida proporcional al tránsito de la estancia."
+      ],
+      "bullets": [
+        "Recibidores, cocinas y casas con mascotas: limpiar cada 4 a 6 semanas.",
+        "Salones principales de uso familiar diario: cada 2 a 3 meses.",
+        "Dormitorios tranquilos con poco polvo exterior: cada 4 a 6 meses."
+      ]
+    },
+    {
+      "id": "tabla-limpieza-por-material",
+      "heading": "Cómo limpiar cada tipo de base y esquinero sin arruinarlo",
+      "level": 2,
+      "paragraphs": [
+        "Sumergir por error una base de fieltro grueso en agua caliente puede estropearla para siempre. Consulta el método seguro según la construcción exacta que tengas bajo tu alfombra."
+      ],
+      "table": {
+        "headers": [
+          "Tipo de base / fijador",
+          "Método seguro",
+          "Temperatura",
+          "Secado ideal",
+          "Qué evitar"
+        ],
+        "rows": [
+          [
+            "Malla abierta PVC",
+            "Lavado a mano en barreño",
+            "Agua fría",
+            "Horizontal a la sombra",
+            "Lavadora y secadora"
+          ],
+          [
+            "Esquinero gel lavable",
+            "Frotado suave bajo grifo",
+            "Fría o tibia leve",
+            "Al aire cara gel arriba",
+            "Alcohol y papel cocina"
+          ],
+          [
+            "Fieltro + caucho natural",
+            "Aspirar + bayeta húmeda goma",
+            "Humedad mínima",
+            "2–4 h al aire libre",
+            "Sumergir el fieltro"
+          ],
+          [
+            "100% fieltro prensado",
+            "Aspirado en ambas caras",
+            "En seco siempre",
+            "No aplica",
+            "Vapor o fregado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-esquineros-gel",
+      "heading": "Cómo reactivar esquineros de gel sin dejar pelusas pegadas",
+      "level": 2,
+      "paragraphs": [
+        "Los fijadores de gel suelen arruinarse cuando alguien intenta secarlos con un trapo de algodón o papel de cocina: la celulosa se pega al gel reactivado y anula su adherencia. El procedimiento limpio es muy rápido.",
+        "Despega la alfombra con cuidado manteniendo pegado el lado fijo a la tela, o retira el esquinero si es totalmente de gel. Pasa las yemas de los dedos bajo agua corriente fría con una gota mínima de lavavajillas neutro para disolver grasa de cremas o suelos recién fregados. Sacude el exceso de gotas y déjalo secar boca arriba sobre un plato o lámina de plástico hasta que recupere el tacto pegajoso firme."
+      ],
+      "callout": {
+        "label": "No olvides el suelo donde apoya",
+        "text": "Antes de recolocar cualquier malla o esquinero lavado, friega o pasa una bayeta húmeda solo con agua por el parquet y deja secar por completo: un pavimento con restos de cera o abrillantador hace patinar hasta el caucho nuevo."
+      }
+    },
+    {
+      "id": "senales-de-que-toca-reemplazar",
+      "heading": "Cuándo ya no se puede recuperar y conviene sustituir la base",
+      "level": 2,
+      "paragraphs": [
+        "Una base de fieltro con caucho natural de calidad dura entre cinco y diez años si se evita el sol directo y la humedad estancada. En cambio, las mallas económicas de PVC envejecen antes si estuvieron sobre suelo radiante muy alto o cerca de ventanales.",
+        "Sustitúyela de inmediato si observas que la goma se desmenuza dejando migas amarillas en la madera, si notas olor agrio permanente a plástico degradado o si al tocarla deja una sensación aceitosa que podría teñir el barniz."
+      ]
+    },
+    {
+      "id": "consejos-prevencion-polvo-bajo-alfombra",
+      "heading": "Dos hábitos sencillos para espaciar todavía más las limpiezas",
+      "level": 2,
+      "paragraphs": [
+        "Recorta la base entre 3 y 5 cm más pequeña que la alfombra para que los bordes caigan tapando la goma y frenando la entrada lateral de pelusas. Además, al pasar el aspirador vertical semanalmente, dobla una esquina cada quince días para retirar la arenilla que cae cerca de las puertas.",
+        "Con ese mantenimiento mínimo te asegurarás una alfombra completamente inmóvil sin tener que pelear con adhesivos permanentes ni sustituir mallas que en realidad seguían intactas por dentro."
+      ],
+      "bullets": [
+        "Seca siempre las bases de goma lejos de radiadores o estufas para no resecar el elastómero.",
+        "Aprovecha el cambio de estación para girar la base 180 grados si una zona recibe mayor pisada o luz solar.",
+        "En suelos de madera aceitada nueva, verifica una vez al mes que no exista condensación ni variación de tono."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede meter una malla antideslizante de PVC en la lavadora?",
+      "answer": "No es recomendable. La fricción del tambor rasga la rejilla porosa y el centrifugado caliente puede deformarla o soltar residuos de goma que atasquen el filtro de desagüe. A mano en agua fría tarda apenas cinco minutos."
+    },
+    {
+      "question": "¿Por qué mis esquineros de gel se despegan más rápido en suelos encerados o con abrillantador?",
+      "answer": "Porque los abrillantadores domésticos dejan una película de silicona muy resbaladiza que impide el agarre físico del gel. Limpia ese cuadrante del suelo con un poco de agua tibia y alcohol diluido si tu barniz lo tolera."
+    },
+    {
+      "question": "¿Cuánto tarda en secarse una malla PVC tras lavarla a mano?",
+      "answer": "Presionándola entre dos toallas viejas y tendiéndola horizontal sobre un tendedero ventilado, suele quedar completamente seca entre 2 y 4 horas dependiendo de la estación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-mallas-antideslizantes-bajo-alfombra",
+    "mejores-cintas-tensores-esquinas-fijar-alfombras",
+    "gorilla-grip-felt-rubber-rug-pad-analisis"
+  ]
+}

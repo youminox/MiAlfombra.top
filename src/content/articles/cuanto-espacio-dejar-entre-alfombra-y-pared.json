@@ -1,0 +1,184 @@
+{
+  "id": 210,
+  "slug": "cuanto-espacio-dejar-entre-alfombra-y-pared",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-salon-modernas",
+  "title": "Cuánto suelo libre dejar entre la alfombra y la pared",
+  "metaDescription": "Aprende cuánto suelo libre dejar entre la alfombra y la pared en salón, comedor, dormitorio y pasillo con medidas en cm/pies y tabla práctica.",
+  "primaryKeyword": "distancia alfombra pared salón",
+  "secondaryKeywords": [
+    "distancia alfombra pared guía práctica",
+    "distancia alfombra pared trucos casa",
+    "alfombras salon modernas consejos",
+    "cuidados distancia alfombra pared"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "15 – 45 cm libres (6\" – 18\")",
+    "material": "Proporción válida en toda fibra",
+    "careOrBacking": "Enmarca muebles · Evita efecto moqueta"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "5 min de lectura",
+  "wordCount": 988,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Como regla general en interiorismo, conviene dejar entre 30 y 45 cm (12 a 18 pulgadas) de suelo visto entre el borde de la alfombra y las paredes en salones y dormitorios estándar. En salas pequeñas o pasillos estrechos el margen baja a 15 o 25 cm para no encoger la estancia. Ese respiro evita el efecto moqueta y enmarca correctamente los muebles.",
+  "products": [
+    {
+      "name": "Cinta métrica láser / flexómetro Bosch Zamo",
+      "badge": "Herramienta útil",
+      "bestFor": "Medir salones y zonas de paso en segundos antes de encargar alfombras grandes.",
+      "materialSpec": "Medición digital hasta 20 m con margen ±3 mm",
+      "careSpec": "Lectura instantánea cm y pies",
+      "priceRange": "39 – 65 €/$",
+      "keySpecs": [
+        "Precisión rápida entre rodapiés y patas de sofá",
+        "Evita errores al convertir medidas imperiales"
+      ],
+      "pros": [
+        "Permite replantear varias tallas de alfombra en dos minutos"
+      ],
+      "cons": [
+        "Para una sola habitación basta cinta de pintor y metro clásico"
+      ],
+      "analysis": "Antes de pulsar comprar en Amazon, marca en el suelo el rectángulo real con cinta de pintor de carrocero para comprobar visualmente el margen libre respecto a paredes y puertas.",
+      "queryES": "medidor laser Bosch Zamo hogar",
+      "queryUS": "Bosch laser distance measure room"
+    },
+    {
+      "name": "Base antideslizante recortable Gorilla Grip",
+      "badge": "Complemento de ajuste",
+      "bestFor": "Adaptar el agarre interior dejando siempre 3 a 5 cm menos que la alfombra.",
+      "materialSpec": "Malla antideslizante PVC / goma de perfil fino",
+      "careSpec": "Recortable con tijeras domésticas",
+      "priceRange": "18 – 38 €/$",
+      "keySpecs": [
+        "Evita desplazamientos que rompen la simetría con la pared",
+        "Protege madera y laminado"
+      ],
+      "pros": [
+        "Mantiene el margen perimetral exacto aunque caminen niños o robots"
+      ],
+      "cons": [
+        "Conviene comprobar compatibilidad con barnices aceitados"
+      ],
+      "analysis": "Una vez calculada la distancia perfecta respecto al rodapié, una base antideslizante asegura que la alfombra no termine torcida a los pocos días de tránsito.",
+      "queryES": "base antideslizante recortable bajo alfombra",
+      "queryUS": "Gorilla Grip trimmable rug pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-el-borde-libre",
+      "heading": "Por qué ese marco de suelo despejado transforma la percepción de una sala",
+      "level": 2,
+      "paragraphs": [
+        "La alfombra no debería parecer una moqueta pegada a presión ni un sello diminuto perdido en medio del salón. Mostrar una franja continua del pavimento —ya sea roble, gres hidráulico o microcemento— aporta ritmo visual, refuerza la sensación de orden y permite que la habitación respire.",
+        "Cuando la alfombra toca literalmente los rodapiés, recoge más polvo de las esquinas, dificulta el movimiento de puertas y enchufes de suelo y genera la impresión de que el dormitorio o sala son más angostos. En el extremo opuesto, dejar más de 70 cm vacíos cuando el sofá queda fuera de la tela produce el clásico efecto isla."
+      ],
+      "bullets": [
+        "Un buen marco perimetral destaca la belleza del suelo original de la vivienda.",
+        "Facilita pasar la mopa o el robot aspirador por los perímetros donde se acumula pelusa.",
+        "Ayuda a mantener despejados los radiadores de pared y el barrido de las puertas."
+      ]
+    },
+    {
+      "id": "tabla-distancias-por-estancia",
+      "heading": "Margen recomendado en cm y pulgadas según el tipo de habitación",
+      "level": 2,
+      "paragraphs": [
+        "No todas las estancias siguen la misma proporción. Utiliza esta tabla como punto de partida fiable y ajústala ligeramente si hay columnas, chimeneas o ventanales abatibles."
+      ],
+      "table": {
+        "headers": [
+          "Estancia",
+          "Suelo libre a pared",
+          "En pulgadas",
+          "Regla práctica con muebles"
+        ],
+        "rows": [
+          [
+            "Salón amplio (>25 m²)",
+            "35 – 50 cm",
+            "14\" – 20\"",
+            "Todas o casi todas las patas encima"
+          ],
+          [
+            "Salón estándar o pequeño",
+            "20 – 35 cm",
+            "8\" – 14\"",
+            "Mínimo patas delanteras sobre tela"
+          ],
+          [
+            "Comedor",
+            "40 – 60 cm",
+            "16\" – 24\"",
+            "Sumar 60 cm por lado al tablero"
+          ],
+          [
+            "Pasillo estrecho",
+            "8 – 15 cm",
+            "3\" – 6\"",
+            "Centrada dejando franja simétrica"
+          ],
+          [
+            "Dormitorio matrimonio",
+            "30 – 45 cm",
+            "12\" – 18\"",
+            "Desde los bordes inferiores de la cama"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "salones-irregulares-y-chaise-longue",
+      "heading": "Cómo resolver salones estrechos, en L o con paredes con puerta balcón",
+      "level": 2,
+      "paragraphs": [
+        "En pisos urbanos donde el salón comparte espacio con el comedor o un sofá chaise longue se pega a una pared lateral, no hace falta forzar la misma distancia en los cuatro lados. Prioriza siempre la simetría frente al mueble principal: alinea la alfombra con el sofá y deja al menos 15 a 20 cm libres respecto a la pared lateral más cercana y unos 20 a 30 cm antes del mueble de televisión.",
+        "Junto a puertas balconeras o correderas de terraza, comprueba el grosor exacto de la alfombra (por ejemplo 8 mm frente a 25 mm). Aunque el margen ideal sea 30 cm, si la puerta barre hacia dentro tendrás que respetar el radio completo de apertura para evitar enganches."
+      ],
+      "callout": {
+        "label": "Truco visual infalible antes de comprar",
+        "text": "Dibuja el tamaño candidato (160×230 o 200×300 cm) sobre el suelo usando cinta adhesiva azul de pintor. Convive un día con las marcas para confirmar el paso hacia sillas, radiadores y puertas."
+      }
+    },
+    {
+      "id": "errores-frecuentes-en-comedor-y-pasillo",
+      "heading": "Los dos fallos más comunes al calcular el margen en comedor y pasillos",
+      "level": 2,
+      "paragraphs": [
+        "En comedores mucha gente mide únicamente la mesa en lugar de las sillas retiradas. Si la alfombra se acerca demasiado a la pared porque la mesa está encajada, las patas traseras de la silla golpearán el escalón textil cada vez que alguien se siente. Como guía, deja al menos 60 cm (2 pies) de alfombra más allá de cada lado de la mesa y verifica si todavía quedan 30 cm libres hasta la pared.",
+        "En pasillos estrechos ocurre lo contrario: un pasillero de 60 cm en un corredor de 120 cm se ve demasiado fino y pierde equilibrio. Apuesta por 80 cm de ancho para conservar un marco limpio de 20 cm por lado —o 10–15 cm en pasillos de 100 cm— creando un recorrido mucho más elegante."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Está mal que una alfombra de salón quede pegada a la pared?",
+      "answer": "Salvo en habitaciones diminutas donde buscas efecto moqueta intencionado, pegarla al rodapié suele recargar la vista y dificultar la limpieza de esquinas. Dejar al menos 15 a 20 cm mejora la proporción."
+    },
+    {
+      "question": "¿Y si la alfombra tiene que quedar debajo de un mueble de TV?",
+      "answer": "No es obligatorio. En salones estándar queda más limpio frenar el borde delantero entre 20 y 40 cm antes del mueble de televisión para dejar un pasillo visual despejado."
+    },
+    {
+      "question": "¿Cómo se aplica esta regla en una alfombra redonda?",
+      "answer": "Procura mantener entre 25 y 40 cm libres entre el punto más cercano del círculo y la pared o el zócalo, asegurándote de que la mesa o las patas delanteras de las sillas entren dentro del perímetro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-salon-modernas-calidad-precio",
+    "mejores-alfombras-yute-fibras-naturales-salon",
+    "nuloom-rigo-alfombra-yute-trenzado-analisis"
+  ]
+}

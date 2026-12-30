@@ -1,0 +1,184 @@
+{
+  "id": 199,
+  "slug": "truco-lavar-alfombra-grande-en-lavanderia-autoservicio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-lavables",
+  "title": "Cómo lavar una alfombra grande en lavandería autoservicio",
+  "metaDescription": "Truco y guía paso a paso para lavar una alfombra grande (160×230 a 240×300 cm) en lavandería autoservicio: kilos de tambor, plegado, detergente y secado.",
+  "primaryKeyword": "lavar alfombra en lavandería autoservicio",
+  "secondaryKeywords": [
+    "lavar alfombra en guía práctica",
+    "lavar alfombra en trucos casa",
+    "alfombras lavables consejos",
+    "cuidados lavar alfombra en"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "160×230 a 244×305 cm (5'3\"×7'6\" a 8'×10')",
+    "material": "Algodón, poliéster chenilla y lavables 1 pieza",
+    "careOrBacking": "Tambor industrial 14–18 kg · Frío 30 °C · Sin secadora alta"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1016,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lavar una alfombra grande de una pieza en lavandería autoservicio, aspírala antes en casa, verifica que sea apta para agua, dóblala en acordeón con el pelo hacia afuera dentro de un tambor de 14 a 18 kg, usa programa en frío o 30 °C sin suavizante ni lejía y desactiva o reduce al mínimo la secadora caliente.",
+  "products": [
+    {
+      "name": "Lahome Vintage Boho 200×300 cm (8'×10')",
+      "badge": "Muy práctica para autoservicio",
+      "bestFor": "Salones amplios que buscan pagar poco e ir dos veces al año al tambor industrial de 14 kg.",
+      "materialSpec": "Microfibra chenilla plegable con reverso TPR flexible",
+      "careSpec": "Ciclo en frío 30 °C · secado al aire en sombra",
+      "priceRange": "95 – 149 €/$",
+      "keySpecs": [
+        "1 pieza ultraflexible",
+        "Secado rápido en tendedero"
+      ],
+      "pros": [
+        "Se pliega con mucha facilidad dentro de una bolsa grande rumbo a la lavandería"
+      ],
+      "cons": [
+        "No tolera secadoras industriales a alta temperatura"
+      ],
+      "analysis": "Su bajo peso seco permite lavarla por menos de 10 €/$ en cualquier lavandería de barrio frente a los 50 €/$ o más de una tintorería.",
+      "queryES": "Lahome alfombra lavable grande 200x300",
+      "queryUS": "Lahome 8x10 washable area rug"
+    },
+    {
+      "name": "Benuta Nest Nina 200×250 cm",
+      "badge": "Mayor densidad de salón",
+      "bestFor": "Alfombras lavables con algo más de cuerpo que exigen sí o sí tambor de 14–16 kg.",
+      "materialSpec": "Poliéster suave de bajo mantenimiento",
+      "careSpec": "Programa delicado 30 °C · secado plano",
+      "priceRange": "129 – 199 €/$",
+      "keySpecs": [
+        "Tacto más denso",
+        "Apta suelo radiante"
+      ],
+      "pros": [
+        "El tambor grande garantiza un aclarado impecable sin arrugas forzadas"
+      ],
+      "cons": [
+        "Exige dos personas si está húmeda al sacarla"
+      ],
+      "analysis": "A diferencia de las lavadoras domésticas de 7 kg, el diámetro amplio del autoservicio cuida mucho mejor las piezas de cuerpo medio.",
+      "queryES": "Benuta Nest Nina alfombra lavable 200x250",
+      "queryUS": "Benuta Nest washable area rug large"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-si-y-cuando-no-autoservicio",
+      "heading": "Primero revisa la etiqueta: qué alfombras aceptan tambor industrial",
+      "level": 2,
+      "paragraphs": [
+        "Llevar una alfombra grande al autoservicio ahorra entre un 70% y un 85% frente a un lavado profesional de tintorería, pero no sirve para cualquier textil. Solo entran piezas expresamente etiquetadas como lavables en máquina: algodón sin cola (como Lorena Canals), poliéster o chenilla flexible de una pieza (como Lahome, nuLOOM o Benuta Nest) y fundas superiores tipo Ruggable.",
+        "Están totalmente prohibidas las alfombras con respaldo rígido de yute pegado, piezas de lana gruesa no tratada, viscosa, seda artificial y yute o sisal trenzado. El agua abundante y el giro mecánico de un tambor de 18 kg las encogen, deshacen la cola o tiñen de marrón el agua del local."
+      ],
+      "bullets": [
+        "Aspira y sacude siempre en casa para evitar que la arena obstruya el filtro de la lavandería.",
+        "Pregunta o lee el cartel del local: algunas lavanderías prohíben alfombras con goma rígida o exceso de pelo de mascota.",
+        "Lleva dos bolsas grandes resistentes o una cesta amplia de plástico para trasladarla húmeda al coche sin mojar el maletero."
+      ]
+    },
+    {
+      "id": "kilos-tambor-segun-medida",
+      "heading": "Cuántos kilos de tambor necesitas según las dimensiones reales",
+      "level": 2,
+      "paragraphs": [
+        "Si la alfombra ocupa el tambor a presión, el agua jabonosa no atravesará los pliegues interiores y volverás a casa con manchas y olor a humedad."
+      ],
+      "table": {
+        "headers": [
+          "Medida y tipo",
+          "Tambor mínimo",
+          "Programa y temperatura",
+          "Tiempo de secado en casa"
+        ],
+        "rows": [
+          [
+            "160×230 cm fina (TPR/poliéster)",
+            "12 – 14 kg",
+            "Delicado / Frío (20–30 °C)",
+            "8 – 14 h en tendedero ancho"
+          ],
+          [
+            "200×300 cm / 8'×10' fina",
+            "14 – 18 kg",
+            "Sintéticos frío (30 °C máx.)",
+            "12 – 20 h extendida en sombra"
+          ],
+          [
+            "170×240 cm algodón grueso",
+            "14 – 16 kg",
+            "Delicado 30 °C sin suavizante",
+            "24 – 36 h plana aireada"
+          ],
+          [
+            "200×250 cm pelo medio lavable",
+            "16 – 18 kg",
+            "Frío · 1 aclarado extra si cabe",
+            "24 – 36 h con ventilador"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "truco-plegado-y-detergente-autoservicio",
+      "heading": "El truco del plegado en acordeón y cuidado con el jabón automático",
+      "level": 2,
+      "paragraphs": [
+        "Muchas lavanderías autoservicio inyectan automáticamente detergente y suavizante en la fase final del ciclo. Si tu alfombra es lavable con base TPR o algodón absorbente, busca un local que permita usar tu propio jabón líquido neutro (solo media dosis) o selecciona un programa corto sin suavizante extra.",
+        "Al introducirla, nunca la hagas una bola retorcida: dóblala primero en franjas longitudinales en acordeón dejando la cara tejida visible hacia afuera para que el caucho trasero quede protegido en los pliegues y el agua pueda deslizarse con soltura."
+      ],
+      "callout": {
+        "label": "Por qué NO meter una base TPR en la secadora del local",
+        "text": "Las secadoras industriales de autoservicio trabajan a temperaturas muy superiores a una doméstica. Incluso diez minutos en calor medio pueden reblandecer, pelar o resquebrajar una base antideslizante TPR."
+      }
+    },
+    {
+      "id": "vuelta-a-casa-y-secado-sin-olor",
+      "heading": "Regreso a casa, secado sin deformaciones y arrugas post-lavado",
+      "level": 2,
+      "paragraphs": [
+        "Retírala en cuanto termine el centrifugado y extiéndela enseguida al llegar a casa sobre dos tendederos paralelos o el respaldo de varias sillas en una habitación bien ventilada. Un ventilador oscilante apuntando en diagonal reduce el secado a la mitad sin aplicar calor dañino. No la apoyes nunca sobre parquet hasta comprobar con la mano que la cara inferior y las esquinas están totalmente secas.",
+        "Si vives en un piso húmedo en invierno y tarda más de un día en perder la frescura, dale la vuelta cada seis horas y evita pegarla a un radiador eléctrico. El calor concentrado de una estufa reseca y deforma la esquina más cercana mientras el centro sigue mojado.",
+        "Una vez seca, las pequeñas marcas de plegado que deja el viaje en coche desaparecen solas al cabo de dos días extendida en el suelo. Si necesitas acelerar el alisado, coloca libros planos sobre los bordes durante una noche y pasa la aspiradora suave para devolver volumen homogéneo al pelo."
+      ],
+      "bullets": [
+        "Pretrata manchas puntuales de vino o salsa en casa 15 minutos antes de salir hacia la lavandería.",
+        "Cierra cualquier bolsa de malla si la pieza pequeña lleva flecos delicados.",
+        "Programa una visita rápida al cambiar de estación para mantener frescura todo el año."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto suele costar lavar una alfombra de 200×300 cm en lavandería autoservicio?",
+      "answer": "Dependiendo de la ciudad y la capacidad del tambor (14 a 18 kg), el lavado ronda habitualmente entre 7 y 12 € (o 8 a 14 USD), muy lejos de los 40 a 80 que suele cobrar una tintorería."
+    },
+    {
+      "question": "¿Puedo lavar dos alfombras pequeñas juntas en un tambor de 18 kg?",
+      "answer": "Sí, siempre que sean del mismo tipo de fibra y tonos similares, y que juntas no superen los dos tercios de la capacidad visual del tambor para dejar espacio libre de giro."
+    },
+    {
+      "question": "¿Conviene usar la secadora en frío si es una alfombra de algodón 100%?",
+      "answer": "No suele merecer la pena: el algodón natural tiende a encoger entre un 2% y un 4% con la agitación prolongada y el calor residual de secadoras comerciales. Resulta mucho más seguro secarla plana a la sombra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-lavables-lavadora-calidad-precio",
+    "mejores-alfombras-lavables-mascotas-perros-gatos",
+    "lorena-canals-bereber-criss-cross-analisis-opiniones"
+  ]
+}

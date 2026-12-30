@@ -1,0 +1,191 @@
+{
+  "id": 258,
+  "slug": "cuidados-alfombra-viscosa-agua-manchas-riesgos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-persas-vintage",
+  "title": "Por qué el agua deja cercos amarillos en alfombras de viscosa",
+  "metaDescription": "Descubre por qué el agua deja cercos amarillos en alfombras de viscosa o seda artificial, cómo actuar ante derrames y qué alternativas existen.",
+  "primaryKeyword": "por qué no mojar viscosa alfombra",
+  "secondaryKeywords": [
+    "por qué no guía práctica",
+    "por qué no trucos casa",
+    "alfombras persas vintage consejos",
+    "cuidados por qué no"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Salones de bajo tránsito (120×170 hasta 200×300 cm)",
+    "material": "Viscosa, rayón, seda de bambú o Tencel",
+    "careOrBacking": "No mojar · Solo absorción seca o profesional"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1075,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El agua deja cercos amarillos o marrones en las alfombras de viscosa (también llamada seda artificial, rayón o seda de bambú) porque se fabrica con celulosa vegetal regenerada que pierde hasta la mitad de su resistencia en húmedo y absorbe tintes del reverso al secarse. Cualquier humedad local aglutina las fibras creando rigidez permanente y halos oscuros muy difíciles de revertir sin especialista.",
+  "products": [
+    {
+      "name": "Safavieh Madison Vintage",
+      "badge": "Alternativa efecto seda sin riesgo",
+      "bestFor": "Salones que desean el brillo satinado elegante de la viscosa pero necesitan resistencia real a derrames domésticos.",
+      "materialSpec": "Polipropileno + poliéster sedoso",
+      "careSpec": "Limpieza puntual húmeda sin cercos amarillos",
+      "priceRange": "75 – 245 €/$",
+      "keySpecs": [
+        "Reflejo luminoso similar",
+        "Fácil de limpiar en casa"
+      ],
+      "pros": [
+        "No sufre pardeamiento por agua ni se acartona al secar"
+      ],
+      "cons": [
+        "Menos fresca y lujosa al tacto puro que la seda de bambú"
+      ],
+      "analysis": "Si te enamoró una alfombra brillante pero tienes niños, perros o sueles tomar café en el sofá, mezclas con poliéster evitan el drama irreversible del agua.",
+      "queryES": "Safavieh Madison alfombra brillo vintage",
+      "queryUS": "Safavieh Madison silky vintage rug"
+    },
+    {
+      "name": "Limpiador en Seco en Espuma Neutra",
+      "badge": "Emergencia textil delicada",
+      "bestFor": "Mantenimiento puntual de bajo contenido acuoso en alfombras muy sensibles bajo supervisión.",
+      "materialSpec": "Polvo o espuma absorbente pH neutro",
+      "careSpec": "Aspirar tras secado completo · probar esquina",
+      "priceRange": "12 – 26 €/$",
+      "keySpecs": [
+        "Mínima humedad aplicada",
+        "Sin cloro ni blanqueantes"
+      ],
+      "pros": [
+        "Reduce el riesgo de migración de taninos frente al agua del grifo"
+      ],
+      "cons": [
+        "No borra manchas muy profundas en viscosa pura"
+      ],
+      "analysis": "Útil únicamente para refrescar suciedad seca superficial; ante derrames líquidos importantes en viscosa sigue mandando la limpieza en seco profesional.",
+      "queryES": "limpiador en seco polvo alfombra delicada",
+      "queryUS": "dry carpet cleaning powder delicate rugs"
+    }
+  ],
+  "sections": [
+    {
+      "id": "quimica-celulosa-y-pardeamiento",
+      "heading": "Por qué se forman los cercos amarillos (efecto browning)",
+      "level": 2,
+      "paragraphs": [
+        "La viscosa engaña a primera vista porque brilla como la seda natural más cara y ofrece una suavidad fresca espectacular al deslizar la mano. En realidad, procede de pulpa de celulosa de madera o bambú disuelta y convertida en hilo. Cuando el agua toca esa celulosa ocurre una doble reacción física: las fibras absorben líquido como una esponja debilitándose al instante, y además el agua desciende hacia la urdimbre trasera de yute o algodón.",
+        "Al evaporarse lentamente desde la base hacia arriba, el agua arrastra taninos naturales, aprestos químicos del pegamento y suciedad invisible, depositándolos justo en el borde exterior de la zona mojada. El resultado son manchas amarillentas o pardas más marcadas que el accidente original y un mechón rígido que ya no recupera su brillo sedoso."
+      ],
+      "bullets": [
+        "También ocurre con rayón, seda de bambú y muchas mezclas llamadas 'art silk'.",
+        "Nunca uses agua caliente, máquinas de vapor ni limpia-tapicerías de inyección en viscosa.",
+        "Incluso un paño demasiado húmedo puede dejar un contorno pardo visible a contraluz."
+      ]
+    },
+    {
+      "id": "tabla-riesgos-por-fibra-brillante",
+      "heading": "Cómo distinguir la viscosa delicada de imitaciones resistentes al agua",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar una alfombra satinada para tu salón, revisa siempre la etiqueta trasera para confirmar el porcentaje real de fibra."
+      ],
+      "table": {
+        "headers": [
+          "Fibra en etiqueta",
+          "Reacción al agua",
+          "Riesgo de cerco amarillo",
+          "Mantenimiento seguro",
+          "Ideal para"
+        ],
+        "rows": [
+          [
+            "100% Viscosa / Rayón",
+            "Se apelmaza y pierde brillo",
+            "Muy alto",
+            "Solo absorción seca + profesional",
+            "Dormitorio adultos tranquilo"
+          ],
+          [
+            "Lana + Viscosa (50/50)",
+            "Zonas brillantes se acartonan",
+            "Alto en la parte viscosa",
+            "Muy poca humedad · especialista",
+            "Salón formal sin mascotas"
+          ],
+          [
+            "Poliéster efecto seda",
+            "Repele bien gotas leves",
+            "Prácticamente nulo",
+            "Paño húmedo con jabón neutro",
+            "Salón familiar luminoso"
+          ],
+          [
+            "Polipropileno satinado",
+            "Inerte frente a humedad",
+            "Nulo",
+            "Aspirado + limpieza húmeda fácil",
+            "Comedor, niños y perros"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-hacer-si-se-derrama-liquido",
+      "heading": "Protocolo de emergencia en los primeros 60 segundos tras un derrame",
+      "level": 2,
+      "paragraphs": [
+        "Si ya tienes una alfombra de viscosa en casa y cae agua, té o vino, el pánico lleva al peor error posible: frotar con una toalla mojada y detergente. Haz exactamente lo contrario: presiona firmemente en vertical con capas gruesas de papel blanco de cocina seco o una toalla sin teñir, cambiando el papel hasta que no transfiera ni una gota de humedad.",
+        "Una vez absorbido al máximo, seca la zona rápidamente con un secador de pelo en modo de aire frío (nunca calor) moviéndolo de forma continua para acelerar la evaporación antes de que el agua alcance el reverso. Peina muy suavemente la dirección original del pelo con una escobilla limpia seca antes de que se endurezca del todo."
+      ],
+      "callout": {
+        "label": "Cuándo llamar al limpiador especialista",
+        "text": "Si el líquido fue vino tinto, café azucarado, aceite o pis de mascota, evita añadir vinagre o quitamanchas enzimáticos agresivos. Absorbe en seco y consulta a una tintorería de alfombras con experiencia en limpieza de baja humedad."
+      }
+    },
+    {
+      "id": "donde-si-encaja-una-alfombra-de-viscosa",
+      "heading": "Dónde sí conviene poner viscosa y cuándo descartarla",
+      "level": 2,
+      "paragraphs": [
+        "La viscosa no es una mala fibra cuando vive en el entorno correcto: dormitorios principales tranquilos donde entras descalzo, vestidores secos o salas formales poco concurridas lejos de la mesa de comedor. En cambio, en salones donde comes en el sofá, pasillos junto a la terraza o casas con gatos que vomitan ocasionalmente, te dará mucha más paz mental una pieza de lana natural o poliéster satinado de alta densidad.",
+        "Fíjate siempre en el etiquetado comercial porque muchos fabricantes esconden la viscosa bajo nombres atractivos como 'seda vegetal', 'seda de bambú', 'rayón' o 'art silk'. Si buscas un brillo sutil duradero sin miedo a un vaso de agua volcado, busca explícitamente poliéster de alta densidad o lana con un pequeño porcentaje de seda natural real, nunca viscosa pura en zonas de comida."
+      ]
+    },
+    {
+      "id": "humedad-ambiental-y-limpieza-en-seco",
+      "heading": "Cuidado de rutina en pisos húmedos y almacenamiento enrollado",
+      "level": 2,
+      "paragraphs": [
+        "En viviendas costeras o baños contiguos donde se concentra vapor tras la ducha, la viscosa absorbe humedad del aire y puede sentirse ligeramente rígida o cambiar de brillo por zonas. Mantener una buena ventilación cruzada y aspirar en seco una vez por semana con cabezal liso conserva la textura fluida sin agredir la celulosa. Si necesitas guardarla en verano, enróllala en un tubo con papel libre de ácido y jamás la cierres en bolsas de plástico herméticas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede quitar un cerco amarillo seco en una alfombra de viscosa en casa?",
+      "answer": "Es muy arriesgado intentarlo con bicarbonato, vinagre o agua oxigenada porque suele agrandar el halo y romper más la celulosa. Un taller profesional de limpieza textil suele ser la única vía fiable usando agentes ácidos suaves controlados."
+    },
+    {
+      "question": "¿Puedo usar un robot aspirador o vaporeta sobre viscosa?",
+      "answer": "La vaporeta está totalmente prohibida porque derrite el brillo y deforma las fibras. El aspirado se hace únicamente en seco con succión suave y sin rodillo batidor agresivo."
+    },
+    {
+      "question": "¿Un protector antimanchas en spray sirve en alfombras de viscosa?",
+      "answer": "Los protectores hidrofóbicos profesionales (aplicados correctamente antes de estrenar) retrasan ligeramente la absorción de agua dándote unos segundos extra para secar con papel, pero no vuelven impermeable la alfombra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-persas-orientales-amazon",
+    "mejores-alfombras-vintage-desgastadas-salon",
+    "loloi-ii-layla-olive-charcoal-analisis"
+  ]
+}

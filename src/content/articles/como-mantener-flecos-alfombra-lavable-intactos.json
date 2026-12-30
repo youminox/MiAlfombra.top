@@ -1,0 +1,183 @@
+{
+  "id": 192,
+  "slug": "como-mantener-flecos-alfombra-lavable-intactos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-lavables",
+  "title": "Cómo proteger los flecos de una alfombra al meterla en lavadora",
+  "metaDescription": "Cómo proteger los flecos de una alfombra lavable en la lavadora para evitar nudos y deshilachado: atado previo, bolsa de malla, centrifugado y peinado.",
+  "primaryKeyword": "cuidar flecos alfombra lavadora",
+  "secondaryKeywords": [
+    "cuidar flecos alfombra guía práctica",
+    "cuidar flecos alfombra trucos casa",
+    "alfombras lavables consejos",
+    "cuidados cuidar flecos alfombra"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Alfombras lavables con flecos (algodón o chenilla)",
+    "material": "Flecos trenzados, pompones o hilo suelto",
+    "careOrBacking": "Atado suave · Bolsa malla · 400–600 rpm máx."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-19",
+  "publishedAt": "2027-02-19",
+  "updatedAt": "2027-02-19",
+  "readTime": "5 min de lectura",
+  "wordCount": 995,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para proteger los flecos de una alfombra lavable en la lavadora, agrúpalos en manojos flojos atados con tiras de algodón suave, dóblalos hacia el interior del rollo y lava la pieza sola a máximo 30 °C con centrifugado de 400 a 600 rpm. Peina los flecos húmedos con los dedos o peine ancho antes de secar plano.",
+  "products": [
+    {
+      "name": "Bolsas de Lavado XL de Malla Fina",
+      "badge": "Protección económica imprescindible",
+      "bestFor": "Alfombras lavables pequeñas y medianas con pompones, borlas o flecos largos que se enredan con facilidad.",
+      "materialSpec": "Malla de poliéster transpirable con cremallera cubierta",
+      "careSpec": "Reutilizables · aptas 30–40 °C",
+      "priceRange": "9 – 18 €/$",
+      "keySpecs": [
+        "Evita fricción directa contra el tambor",
+        "Protege el filtro de la lavadora"
+      ],
+      "pros": [
+        "Impide que los flecos se enganchen en la goma de la puerta"
+      ],
+      "cons": [
+        "Solo sirven para piezas compactas de hasta ~120×170 cm finas"
+      ],
+      "analysis": "Un accesorio de menos de quince euros que multiplica la vida útil de cualquier alfombra de algodón con acabados artesanales.",
+      "queryES": "bolsa lavado XL malla fina lavadora alfombra",
+      "queryUS": "XL mesh laundry bag zipper rug wash"
+    },
+    {
+      "name": "Lorena Canals Bereber Criss Cross",
+      "badge": "Referencia con flecos lavables",
+      "bestFor": "Hogares que buscan estética bereber con flecos de algodón natural diseñados para soportar lavado doméstico en frío.",
+      "materialSpec": "100% algodón trenzado artesanal",
+      "careSpec": "Lavado delicado 30 °C · peinar en húmedo",
+      "priceRange": "165 – 249 €/$",
+      "keySpecs": [
+        "Tintes naturales seguros",
+        "Bordes con trenzas resistentes"
+      ],
+      "pros": [
+        "Los flecos recuperan forma recta con facilidad si se peinan antes de secar"
+      ],
+      "cons": [
+        "Los primeros lavados liberan algo de pelusa de algodón natural"
+      ],
+      "analysis": "Un clásico muy popular que demuestra lo bien que resisten los flecos gruesos cuando se respetan revoluciones suaves y secado plano.",
+      "queryES": "Lorena Canals Bereber Criss Cross alfombra flecos",
+      "queryUS": "Lorena Canals Berber rug with tassels"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-enredan-y-rompen",
+      "heading": "Por qué el tambor destroza los flecos sueltos en un solo centrifugado",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una alfombra de algodón entra suelta en la lavadora, los flecos laterales reciben exactamente el peor castigo mecánico del ciclo. Al girar dentro del agua, los hilos húmedos pesan más, se enganchan unos con otros formando rastas apretadas y pueden meterse en los pliegues de la goma frontal de la escotilla o en los agujeros de drenaje del tambor.",
+        "Al entrar después el centrifugado a 1.000 o 1.200 revoluciones por minuto, la fuerza centrífuga tensa esos nudos hasta arrancar hebras completas desde la costura del ribete. Por eso un solo error de programa suele dejar los bordes desiguales aunque el centro de la alfombra salga impecable."
+      ],
+      "bullets": [
+        "Lava siempre la alfombra completamente sola: nunca mezcles con toallas ni ropa con botones o cremalleras.",
+        "Los flecos de algodón sin torcer se deshilachan mucho antes que las trenzas gruesas o borlas cosidas.",
+        "Desata los manojos al terminar el ciclo para evitar marcas de humedad o deformaciones."
+      ]
+    },
+    {
+      "id": "tabla-proteccion-segun-tipo-fleco",
+      "heading": "Cómo preparar cada tipo de borde antes de cerrar la puerta",
+      "level": 2,
+      "paragraphs": [
+        "El truco de protección varía ligeramente si tu alfombra lleva flecos finos sueltos, borlas gruesas o pompones cosidos."
+      ],
+      "table": {
+        "headers": [
+          "Tipo de borde",
+          "Preparación previa",
+          "Bolsa de malla",
+          "Centrifugado máx.",
+          "Remate al salir"
+        ],
+        "rows": [
+          [
+            "Flecos largos sueltos",
+            "Agrupar en 4–6 manojos + cinta algodón",
+            "Muy recomendable (si cabe)",
+            "400 rpm",
+            "Desatar y peinar con dedos en húmedo"
+          ],
+          [
+            "Borlas o trenzas gruesas",
+            "Doblar borde hacia dentro al enrollar",
+            "Opcional",
+            "400 – 600 rpm",
+            "Sacudir suave y alinear recto"
+          ],
+          [
+            "Pompones decorativos",
+            "Lavado en bolsa XL obligatorio",
+            "Sí (evita arranques)",
+            "400 rpm",
+            "Ahuecar uno a uno antes de secar"
+          ],
+          [
+            "Borde liso sin flecos",
+            "Plegado simple cara vista afuera",
+            "No necesaria",
+            "600 rpm",
+            "Extender plano sobre tendedero"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-atado-y-peinado",
+      "heading": "Técnica segura paso a paso: desde el atado hasta el secado plano",
+      "level": 2,
+      "paragraphs": [
+        "Antes de meter la pieza, estira los flecos en paralelo y divídelos en pequeños mechones de seis a ocho centímetros de ancho. Átalos con tiras finas de tela de algodón viejo o coleteros textiles suaves (nunca gomas elásticas de oficina que tiran y tiñen, ni pinzas metálicas). Haz un nudo suelto a mitad de la longitud para que el jabón pueda entrar y aclarar sin problemas.",
+        "Una vez protegidos los bordes, dobla ambos extremos flecados hacia el interior de la alfombra antes de introducirla en el tambor. Al terminar el lavado a máximo 30 °C, retírala enseguida, desata las tiras, sacúdela con un par de golpes suaves y pasa un peine de púas anchas o simplemente los dedos separados mientras los hilos aún están húmedos para alinearlos rectos sobre el tendedero."
+      ],
+      "callout": {
+        "label": "Si un fleco ya salió enredado",
+        "text": "No tires en seco. Humedécelo con agua tibia y unas gotas mínimas de acondicionador neutro diluido, desenreda con paciencia empezando por la punta hacia la costura y aclara el resto en un vaso de agua limpia."
+      }
+    },
+    {
+      "id": "reparacion-basica-y-robots",
+      "heading": "Bonus: cómo evitar que el robot aspirador deshaga los flecos entre lavado y lavado",
+      "level": 2,
+      "paragraphs": [
+        "En el uso diario, los cepillos laterales de las aspiradoras robot son casi tan peligrosos para los flecos como una lavadora sin precaución. El truco más rápido cuando el robot va a hacer su ronda consiste en doblar simplemente ambos lados flecados por debajo de la propia alfombra o programar zonas de exclusión en el mapa de la aplicación si las borlas son largas y decorativas.",
+        "Si únicamente los flecos blancos se han oscurecido por rozar con zapatos pero el centro de la alfombra sigue limpio, lávalos aparte sumergiendo solo el borde en un barreño con agua fría y jabón neutro cinco minutos antes de aclarar y secar extendidos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve usar suavizante para que los flecos de algodón salgan más suaves?",
+      "answer": "No conviene porque el suavizante deja residuos grasos que atraen polvo más rápido y aplasta el pelo de la alfombra. Peinar los flecos húmedos y secarlos al aire basta para que queden esponjosos y rectos."
+    },
+    {
+      "question": "¿Se puede meter una alfombra con flecos en la secadora a baja temperatura?",
+      "answer": "No es recomendable salvo que la etiqueta lo autorice de forma expresa. El volteo seco multiplica los enredos en los flecos y el calor encoge los hilos de algodón de forma desigual respecto a la trama."
+    },
+    {
+      "question": "¿Qué hago si algún fleco se deshilacha en la punta después de muchos lavados?",
+      "answer": "Recorta únicamente el milímetro deshilachado con tijeras muy afiladas y, si es trenzado, realiza un nudo simple apretado cerca del extremo o añade una puntada discreta con hilo de algodón del mismo color."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-lavables-lavadora-calidad-precio",
+    "mejores-alfombras-lavables-mascotas-perros-gatos",
+    "lorena-canals-bereber-criss-cross-analisis-opiniones"
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "id": 194,
+  "slug": "alfombras-lavables-bebe-alergias-certificacion-oeko-tex",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-lavables",
+  "title": "Qué garantiza el sello OEKO-TEX Standard 100 en alfombras",
+  "metaDescription": "Descubre qué garantiza el sello OEKO-TEX Standard 100 en alfombras lavables para bebés y alérgicos: clases I-IV, tóxicos analizados y cómo verificarlo.",
+  "primaryKeyword": "qué es OEKO-TEX en alfombras",
+  "secondaryKeywords": [
+    "qué es OEKO-TEX guía práctica",
+    "qué es OEKO-TEX trucos casa",
+    "alfombras lavables consejos",
+    "cuidados qué es OEKO-TEX"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Todas las tallas textiles",
+    "material": "Algodón, poliéster y polipropileno testado",
+    "careOrBacking": "Clase I bebés · Sin tóxicos nocivos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "5 min de lectura",
+  "wordCount": 1029,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El sello OEKO-TEX Standard 100 certifica que todos los hilos, tintes, etiquetas y reversos de una alfombra han sido analizados por laboratorios independientes y están libres de concentraciones nocivas de pesticidas, metales pesados, formaldehído y colorantes alergénicos. En alfombras para bebés y personas alérgicas conviene exigir la Clase I, el nivel de exigencia textil más alto del mercado.",
+  "products": [
+    {
+      "name": "Paco Home Alfombra Infantil Lavable OEKO-TEX",
+      "badge": "Opción accesible certificada",
+      "bestFor": "Cuartos infantiles donde buscas seguridad química europea verificable y precio moderado.",
+      "materialSpec": "100% poliéster OEKO-TEX Standard 100",
+      "careSpec": "Lavado delicado 30 °C",
+      "priceRange": "39 – 95 €/$",
+      "keySpecs": [
+        "Libre de sustancias nocivas testadas",
+        "Base antideslizante incluida"
+      ],
+      "pros": [
+        "Combina precio bajo, facilidad de lavado y sello OEKO-TEX en toda la serie"
+      ],
+      "cons": [
+        "Tacto menos orgánico que el algodón puro artesanal"
+      ],
+      "analysis": "Ideal para familias que necesitan renovar la zona de juego con una alfombra lavable segura frente a dermatitis y alergias leves sin realizar una gran inversión.",
+      "queryES": "Paco Home alfombra lavable OEKO-TEX infantil",
+      "queryUS": "Paco Home OEKO-TEX washable rug"
+    },
+    {
+      "name": "Lorena Canals Bereber Lavable (Tintes Naturales)",
+      "badge": "Referencia en algodón para bebés",
+      "bestFor": "Hogares con bebés gateando o piel atópica que priorizan fibras naturales sin látex.",
+      "materialSpec": "100% algodón con tintes no tóxicos",
+      "careSpec": "Lavadora 30 °C · Sin adhesivos",
+      "priceRange": "165 – 249 €/$",
+      "keySpecs": [
+        "Hecha a mano sin colas químicas",
+        "Certificados AITEX y controles infantiles"
+      ],
+      "pros": [
+        "Seguridad máxima en contacto prolongado con piel y boca del bebé"
+      ],
+      "cons": [
+        "Suelta pelusa natural en los primeros lavados"
+      ],
+      "analysis": "Cuando buscas ir más allá del poliéster certificado y apuestas por algodón transpirable libre de respaldo sintético, Lorena Canals ofrece una de las opciones más limpias del mercado.",
+      "queryES": "Lorena Canals alfombra algodon lavable bebe",
+      "queryUS": "Lorena Canals washable cotton baby rug"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-analiza-realmente-oeko-tex",
+      "heading": "Qué sustancias químicas analiza el laboratorio en una alfombra certificada",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un eslogan comercial genérico como 'ecológica' o 'eco-friendly', OEKO-TEX Standard 100 es un protocolo internacional de ensayo físico-químico nacido en institutos textiles europeos. No evalúa solamente la fibra principal visible (por ejemplo, el algodón o el poliéster): también obliga a testar el hilo de cosido, los flecos, los tintes estampados, las etiquetas laterales y el adhesivo o goma del reverso.",
+        "La razón es sencilla: en alfombras económicas sin control suelen ser las colas del respaldo o los pigmentos oscuros los que liberan compuestos volátiles irritantes, olores agudos o residuos metálicos cuando un niño gatea boca abajo durante horas."
+      ],
+      "bullets": [
+        "Colorantes azoicos cancerígenos y pigmentos alergénicos prohibidos.",
+        "Formaldehído libre y compuestos orgánicos volátiles (VOC) que provocan irritación ocular o respiratoria.",
+        "Metales pesados extraíbles (plomo, cadmio, níquel, cromo) y restos de pesticidas en fibras vegetales.",
+        "Ftalatos plastificantes empleados para ablandar bases de PVC baratas."
+      ]
+    },
+    {
+      "id": "clases-producto-oeko-tex",
+      "heading": "Clases I, II, III y IV: por qué no todas las alfombras certificadas son iguales",
+      "level": 2,
+      "paragraphs": [
+        "Muchos compradores desconocen que OEKO-TEX divide los textiles en cuatro categorías según el grado de contacto con la piel. Cuanto menor es el número, más estrictos son los límites permitidos en laboratorio."
+      ],
+      "table": {
+        "headers": [
+          "Clase OEKO-TEX",
+          "Uso previsto",
+          "Nivel de exigencia",
+          "Aplicación en alfombras"
+        ],
+        "rows": [
+          [
+            "Clase I",
+            "Artículos para bebés y niños (0–3 años)",
+            "Máximo (incluye resistencia a saliva)",
+            "Alfombras infantiles, gateo y cuna"
+          ],
+          [
+            "Clase II",
+            "Contacto directo con la piel adulta",
+            "Alto",
+            "Alfombras de dormitorio descalzo"
+          ],
+          [
+            "Clase III",
+            "Sin contacto directo con la piel",
+            "Moderado",
+            "Poco habitual en alfombras domésticas"
+          ],
+          [
+            "Clase IV",
+            "Materiales de decoración y mobiliario",
+            "Estándar interior",
+            "Alfombras salón y moquetas generales"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-con-alergias-y-acaros",
+      "heading": "Ojo con el mito: ¿OEKO-TEX evita la alergia al polvo y a los ácaros?",
+      "level": 2,
+      "paragraphs": [
+        "Conviene aclarar una confusión habitual entre familias con asma o rinitis. El sello OEKO-TEX garantiza ausencia de químicos tóxicos e irritantes de fábrica (clave para dermatitis de contacto y bebés), pero NO impide por sí solo que el polvo doméstico o los ácaros se acumulen meses después dentro del pelo.",
+        "Por eso, si el objetivo es controlar alergias respiratorias, conviene combinar la certificación química con dos decisiones prácticas: elegir tejido plano o pelo corto lavable (menos de 10 mm) y lavar la alfombra cada cuatro o seis semanas a 30–40 °C en programa suave."
+      ],
+      "callout": {
+        "label": "Cómo comprobar si un sello es real en Amazon",
+        "text": "Un certificado auténtico incluye siempre un número de licencia alfanumérico (por ejemplo, 12.HCN.xxxxx) y el nombre del instituto emisor (Hohenstein, AITEX, Centexbel). Puedes teclear ese código en la web oficial de verificación de OEKO-TEX para confirmar que sigue vigente."
+      }
+    },
+    {
+      "id": "oeko-tex-vs-gots-y-en71",
+      "heading": "OEKO-TEX frente a GOTS y EN71: qué sello priorizar según cada producto",
+      "level": 2,
+      "paragraphs": [
+        "Si compras una alfombra de algodón ecológico, el sello GOTS verifica que la planta fue cultivada de forma orgánica y con criterios sociales justos durante todo el proceso. Por su parte, la normativa europea EN71 es obligatoria para juguetes y alfombras acolchadas de espuma EVA/XPE (comprobando ausencia de piezas pequeñas y formamida).",
+        "En la práctica diaria de un salón o dormitorio infantil, una alfombra textil lavable con OEKO-TEX Standard 100 (especialmente Clase I o II) te ofrece la tranquilidad objetiva de que el aire de la habitación permanece limpio desde el primer día en que la extiendes.",
+        "Para familias con bebés que empiezan a gatear o niños con piel atópica, otro hábito igual de valioso consiste en revisar qué ocurre bajo la alfombra. A menudo se elige una pieza principal certificada pero se combina con una malla antideslizante económica de PVC sin etiqueta que sí desprende olores químicos al calentarse con el sol o la calefacción radiante. Si vas a usar una base auxiliar, busca igualmente especificaciones libres de ftalatos y látex irritante.",
+        "Por último, recuerda que la ventilación cruzada sigue siendo tu mejor aliada al estrenar cualquier textil de gran formato. Abrir las ventanas veinte minutos al extender la alfombra recién sacada de su embalaje y realizar un primer aspirado suave antes de tumbar al bebé encima garantiza un entorno fresco y libre de polvo de transporte."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una alfombra sintética de poliéster puede llevar sello OEKO-TEX?",
+      "answer": "Sí. OEKO-TEX no exige que la fibra sea orgánica o natural; certifica la inocuidad química final tanto de fibras naturales (algodón, lana) como sintéticas (poliéster, polipropileno) y sus tintes."
+    },
+    {
+      "question": "¿Caduca la certificación OEKO-TEX de un fabricante?",
+      "answer": "Sí, cada certificado tiene una validez de doce meses y debe renovarse anualmente mediante nuevas pruebas de laboratorio para mantener el derecho a mostrar el logotipo."
+    },
+    {
+      "question": "¿Hay que lavar una alfombra OEKO-TEX antes de que gatee el bebé?",
+      "answer": "Es recomendable ventilarla 24 horas y pasar el aspirador o un lavado suave inicial en modelos lavables para retirar polvo logístico y residuos textiles de corte superficiales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-lavables-lavadora-calidad-precio",
+    "mejores-alfombras-lavables-mascotas-perros-gatos",
+    "lorena-canals-bereber-criss-cross-analisis-opiniones"
+  ]
+}

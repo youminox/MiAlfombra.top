@@ -1,0 +1,162 @@
+{
+  "id": 291,
+  "slug": "como-reparar-borde-mordido-o-rasgado-en-xpe",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-infantiles-juego",
+  "title": "¿Se puede reparar una muesca en una alfombra de espuma XPE?",
+  "metaDescription": "Cómo reparar una muesca, rasgadura o borde mordido en una alfombra infantil de espuma XPE de forma segura, con tabla de adhesivos y límites reales.",
+  "primaryKeyword": "reparar espuma XPE rota",
+  "secondaryKeywords": [
+    "reparar espuma XPE guía práctica",
+    "reparar espuma XPE trucos casa",
+    "alfombras infantiles juego consejos",
+    "cuidados reparar espuma XPE"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "150×200 a 180×200 cm (4'11\"×6'7\" a 5'11\"×6'7\")",
+    "material": "Espuma XPE con film PE laminado",
+    "pileHeightMm": "10 – 15 mm de espesor",
+    "careOrBacking": "Reparación superficial segura"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-21",
+  "publishedAt": "2027-04-21",
+  "updatedAt": "2027-04-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, una rasgadura pequeña o muesca en el borde de una alfombra infantil de espuma XPE se puede sellar recortando rebabas sueltas y cubriendo la zona con cinta de poliuretano o bies textil adhesivo de buena adherencia en la cara posterior. Si faltan trozos grandes accesibles a la boca de un bebé, conviene sustituir la pieza por seguridad.",
+  "products": [
+    {
+      "name": "Alfombra Plegable Infantil XPE 180×200 cm",
+      "badge": "Referencia de reemplazo",
+      "bestFor": "Sustituir una colchoneta muy deteriorada con nuevo núcleo de espuma XPE reversible libre de BPA y ftalatos.",
+      "dimensionsSpec": "180×200 cm (5'11\"×6'7\") · 1 – 1,5 cm de grosor",
+      "materialSpec": "Espuma XPE de celda cerrada con lámina PE",
+      "pileSpec": "10 – 15 mm",
+      "careSpec": "Paño húmedo con agua y jabón neutro",
+      "priceRange": "35 – 65 €/$",
+      "keySpecs": [
+        "Reversible e impermeable",
+        "Certificación EN71 de seguridad",
+        "Plegable con bolsa de transporte"
+      ],
+      "pros": [
+        "Fácil de limpiar y amortigua golpes de gateo y primeros pasos",
+        "Si el daño es irreversible, reemplazarla resulta más seguro y económico que intentar reconstruirla"
+      ],
+      "cons": [
+        "Vulnerable a uñas de mascotas, tacones y dientes en etapa oral"
+      ],
+      "analysis": "Cuando una alfombra plegable ya acumula varios agujeros profundos o película despegada alrededor del daño, el riesgo de que un bebé arranque bolitas de espuma supera el ahorro de un parche. Un modelo XPE certificado EN71 garantiza bordes nuevos y sellados.",
+      "queryES": "alfombra bebe plegable XPE 180x200",
+      "queryUS": "foldable XPE baby play mat 71x79"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-cuesta-pegar-xpe",
+      "heading": "Por qué la espuma XPE repele casi todos los pegamentos normales",
+      "level": 2,
+      "paragraphs": [
+        "El polietileno reticulado (XPE) pertenece a la familia de los plásticos de muy baja energía superficial, la misma razón por la que resulta impermeable y sencillo de limpiar. Esa ventaja higiénica se vuelve en contra cuando intentas pegar una esquina rota: la cola blanca escolar, el adhesivo de barra o muchos cianoacrilatos estándar se desprenden en cuanto alguien apoya una rodilla o dobla la colchoneta.",
+        "Además, los disolventes agresivos presentes en ciertos pegamentos multiusos pueden derretir las burbujas internas de la espuma o liberar olores tóxicos nada recomendables en una zona donde gatean y se llevan las manos a la boca niños menores de dos años."
+      ]
+    },
+    {
+      "id": "soluciones-seguras-por-dano",
+      "heading": "Qué método de reparación usar según el tamaño y ubicación de la marca",
+      "level": 2,
+      "paragraphs": [
+        "El primer paso en cualquier caso es retirar con tijeras limpias todas las esquirlas o tiras semidesprendidas para que no queden trozos masticables. Después evalúa si se trata de un corte superficial, una mordida de esquina o una grieta profunda en la línea de plegado."
+      ],
+      "table": {
+        "headers": [
+          "Tipo de daño",
+          "Solución práctica",
+          "Seguridad para bebés (<3 años)",
+          "Duración estimada"
+        ],
+        "rows": [
+          [
+            "Corte pequeño en la lámina superior (<3 cm)",
+            "Parche transparente de TPU/vinilo para colchones o toldos",
+            "Alta si queda liso sin pestañas",
+            "Varios meses"
+          ],
+          [
+            "Borde mordido o muesca perimetral",
+            "Recorte limpio redondeado + cinta de tela bies en el canto",
+            "Media-alta si va cosida o bien sellada",
+            "6 – 12 meses"
+          ],
+          [
+            "Rotura en pliegue central",
+            "Cinta americana reforzada únicamente en la cara inferior",
+            "Alta al no quedar accesible arriba",
+            "Temporal (aligera el desgaste)"
+          ],
+          [
+            "Faltan trozos grandes / espuma desmenuzada",
+            "No reparar: recortar zona sana o reemplazar colchoneta",
+            "Baja si se intenta rellenar con masilla",
+            "No recomendada"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-borde-y-corte",
+      "heading": "Cómo sellar una muesca de borde para que no siga rasgándose",
+      "level": 2,
+      "paragraphs": [
+        "Limpia la zona dañada con un paño apenas humedecido en alcohol isopropílico o agua jabonosa para eliminar restos de crema hidratante o saliva, y deja secar diez minutos. Si el mordisco ha dejado una esquina irregular con dientes de espuma sueltos, realiza con tijeras afiladas o cúter sobre una tabla un corte curvo muy suave: los bordes redondeados impiden que la grieta siga avanzando al doblar la alfombra.",
+        "A continuación, si la alfombra tiene ribete perimetral textil o quieres reforzar el canto, coloca cinta adhesiva de reparación impermeable de TPU flexible abrazando desde la cara inferior hasta unos 1,5 cm de la cara superior, presionando firmemente con una espátula roma para expulsar burbujas de aire. Si dispones de un bebé en fase muy oral, prioriza cubrir el parche con un tapete de algodón fino o girar la colchoneta para dejar la reparación contra la pared o bajo un mueble blando."
+      ],
+      "callout": {
+        "label": "Seguridad por encima de la estética",
+        "text": "Evita rellenar huecos profundos con silicona de baño o espuma expansiva de bricolaje. Cuando un bebé las pellizca, se desprenden en fragmentos elásticos que representan riesgo real de atragantamiento."
+      }
+    },
+    {
+      "id": "alternativas-para-alargar-su-vida",
+      "heading": "Trucos para proteger una alfombra XPE dañada si hay mascotas",
+      "level": 2,
+      "paragraphs": [
+        "En casas con gatos o perros jóvenes, los bordes de XPE suelen sufrir mordiscos por simple curiosidad. Si el centro de 160×180 cm sigue impecable pero uno de los extremos está comido, una solución ingeniosa es recortar limpiamente la franja entera con cúter y regla metálica larga, sellando luego el nuevo corte con cinta termoadhesiva textil a temperatura muy baja o bies de algodón cosido por el borde.",
+        "Como medida preventiva en una colchoneta nueva, evita apoyar directamente patas finas de sillas o tronas de madera sin fieltros anchos, y guarda la pieza siempre plegada por sus bisagras originales para que el film exterior impreso no se fatigue ni se agriete."
+      ],
+      "bullets": [
+        "Revisa el parche cada semana para comprobar que no se estén levantando las esquinas de la cinta.",
+        "Nunca utilices pegamentos instantáneos con humo irritante en habitaciones infantiles sin ventilar 48 horas.",
+        "En zonas de mucho uso con animales, considera combinar con una alfombra lavable de algodón por encima cuando el bebé ya no necesite tanta amortiguación."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El parche de bicicleta o de piscina sirve para reparar espuma XPE?",
+      "answer": "Los parches transparentes flexibles de TPU para flotadores o tiendas de campaña agarran mejor que el esparadrapo común en el film laminado superior, siempre que la superficie esté limpia, seca y sin grasa."
+    },
+    {
+      "question": "¿Es peligroso que el núcleo interior blanco de la espuma XPE quede al descubierto?",
+      "answer": "La espuma certificada no suele ser tóxica por contacto, pero al quedar abierta resulta mucho más fácil de pellizcar y arrancar en bolitas pequeñas, aumentando el riesgo de ingestión en bebés."
+    },
+    {
+      "question": "¿Puedo recortar una alfombra XPE plegable para quitar un panel roto?",
+      "answer": "Sí, si la rotura está en el último pliegue lateral puedes separarlo con un corte recto siguiendo la costura térmica del doblez y aprovechar el resto de los paneles completamente intactos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-acolchadas-plegables-bebe-gateo",
+    "mejores-alfombras-infantiles-lavables-habitacion",
+    "lorena-canals-abc-redonda-analisis"
+  ]
+}

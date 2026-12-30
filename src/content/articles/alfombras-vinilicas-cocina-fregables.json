@@ -1,0 +1,294 @@
+{
+  "id": 128,
+  "slug": "alfombras-vinilicas-cocina-fregables",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "alfombras-exterior-oficina",
+  "title": "Mejores alfombras vinílicas lavables e ignífugas para cocina",
+  "metaDescription": "Mejores alfombras vinílicas lavables e ignífugas para cocina: comparamos Vilber, Floordirekt, Eysa y Micasia con medidas, grosor y fregado.",
+  "primaryKeyword": "alfombras vinílicas cocina",
+  "secondaryKeywords": [
+    "alfombras vinílicas cocina opiniones",
+    "Vilber amazon",
+    "alfombras exterior oficina comparativa",
+    "medidas alfombras vinílicas cocina"
+  ],
+  "searchIntentSummary": "Guía de compra enfocada en un tipo específico de producto, estancia, material o presupuesto.",
+  "amazonBrandsModels": [
+    "Vilber",
+    "Floordirekt",
+    "Eysa Vinilo"
+  ],
+  "rugSpecBadge": {
+    "dimensionsRange": "50×100 a 140×200 cm (1'8\"×3'3\" – 4'7\"×6'7\")",
+    "material": "PVC/vinilo tejido con malla poliéster e ignífugo",
+    "pileHeightMm": "2 – 2,5 mm (perfil plano fregable)",
+    "careOrBacking": "Fregona y jabón neutro · Antideslizante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1440,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores alfombras vinílicas para cocina combinan una lámina plana de PVC libre de ftalatos con núcleo de poliéster o fibra de vidrio, borde termosellado y clasificación ignífuga (normalmente Bfl-s1/M2) para frenar salpicaduras de aceite y fregarlas en segundos con la misma fregona del suelo. Vilber lidera en diseños hidráulicos fabricados en España; Floordirekt aporta la máxima sobriedad industrial; Eysa equilibra confort y precio; y Micasia destaca por sus acabados mate muy realistas.",
+  "comparisonTable": {
+    "caption": "Comparativa de las cuatro alfombras vinílicas fregables más valoradas para cocinas y comedores.",
+    "headers": [
+      "Marca",
+      "Grosor aprox.",
+      "Textura / Acabado",
+      "Ignífuga / Fregable",
+      "Punto fuerte"
+    ],
+    "rows": [
+      [
+        "Vilber",
+        "2 – 2,2 mm",
+        "Semicálido / Trenzado fino",
+        "Sí · Euroclase Bfl-s1 / M2",
+        "Catálogo enorme de baldosa hidráulica"
+      ],
+      [
+        "Floordirekt",
+        "2 – 2,5 mm",
+        "Vinilo liso mate / rugoso",
+        "Sí · Alta resistencia al roce",
+        "Tallas pasilleras muy largas"
+      ],
+      [
+        "Eysa Vinilo",
+        "2 mm",
+        "Estampado textil / geométrico",
+        "Sí · Impermeable y antialérgica",
+        "Excelente relación calidad-precio"
+      ],
+      [
+        "Micasia Alfombra Vinílica",
+        "2,2 mm",
+        "Mate anti-reflejos",
+        "Sí · Estabilidad dimensional",
+        "Acabado muy realista sobre madera"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Vilber Alfombra Vinílica Hidráulica (Fabricada en España)",
+      "badge": "Referente en diseño mediterráneo",
+      "bestFor": "Cocinas abiertas al salón, pasillos y comedores donde buscas estética de baldosa antigua sin obra.",
+      "dimensionsSpec": "50×100, 60×120, 60×180, 100×140 y 140×200 cm (hasta 4'7\"×6'7\")",
+      "materialSpec": "Vinilo PVC de alta calidad + poliéster (80/20 aprox.) con tintas ecológicas",
+      "pileSpec": "2 – 2,2 mm plano",
+      "careSpec": "Fregona, mopa húmeda y jabón neutro",
+      "priceRange": "29 – 119 €/$",
+      "keySpecs": [
+        "Clasificación ignífuga y aislante térmico",
+        "Antialérgica y antibacteriana",
+        "Fabricación española con bordes planos anti-tropiezo"
+      ],
+      "pros": [
+        "Diseños hidráulicos, terracota y geométricos con resolución muy cuidada",
+        "Cero absorción de aceite, vino, café o salsa de tomate: un paño húmedo deja la superficie nueva",
+        "Apenas tiene grosor para no trabar cajones bajos ni lavavajillas"
+      ],
+      "cons": [
+        "Las sartenes u ollas muy calientes caídas directamente sí pueden marcar la superficie de PVC",
+        "Con el paso de los años en cocinas con sol intenso el color claro puede virar ligeramente"
+      ],
+      "analysis": "Vilber se ha consolidado como el nombre propio de las alfombras vinílicas de cocina gracias a una estabilidad impecable: no se abarquilla en las puntas ni resbala sobre porcelánico o tarima. Su microtextura superior evita ese aspecto brillante de mantel de plástico y ofrece una barrera cálida para cocinar descalzo o en calcetines frente al fregadero.",
+      "queryES": "Vilber alfombra vinilica cocina hidraulica",
+      "queryUS": "Vilber vinyl kitchen runner rug"
+    },
+    {
+      "name": "Floordirekt Alfombra Vinílica Antideslizante Cocina",
+      "badge": "Mejor en pasillos largos y uso intenso",
+      "bestFor": "Cocinas estrechas tipo galería, zonas de mucho tránsito y bajo sillas de oficina o terraza.",
+      "dimensionsSpec": "50×120, 60×180, 60×240 hasta 80×300 cm (2'7\"×9'10\")",
+      "materialSpec": "PVC sin ftalatos con malla interior reforzada",
+      "pileSpec": "2 – 2,5 mm",
+      "careSpec": "Aspirador, mopa o fregado con detergente suave",
+      "priceRange": "26 – 99 €/$",
+      "keySpecs": [
+        "Disponible en formatos extralargos difíciles de hallar",
+        "Superficie micro-rugosa antideslizante (R10 aprox.)",
+        "Ignífuga y compatible con suelo radiante"
+      ],
+      "pros": [
+        "Protege eficazmente parquets en cocinas americanas frente a gotas de agua y grasa",
+        "Bordes cortados al milímetro que permanecen completamente pegados al suelo",
+        "Gran variedad de acabados lisos en gris pizarra, arena y hormigón"
+      ],
+      "cons": [
+        "Estética más sobria y funcional si buscabas ilustraciones ornamentales",
+        "Conviene secar bien debajo si se derrama un cubo entero de agua"
+      ],
+      "analysis": "Floordirekt destaca por pensar en la cocina como un espacio de trabajo real. Sus modelos largos de 240 y 300 cm cubren de una sola tirada toda la línea entre encimera y fogones, evitando costuras o uniones donde se cuele suciedad. Además, su excelente planitud hace que sea apta incluso para pasar por encima el robot aspirador con fregado.",
+      "queryES": "Floordirekt alfombra vinilica cocina larga",
+      "queryUS": "Floordirekt vinyl kitchen floor mat"
+    },
+    {
+      "name": "Eysa Alfombra de Vinilo Lavable",
+      "badge": "Mejor relación calidad-precio",
+      "bestFor": "Hogares con presupuesto ajustado o pisos de alquiler que quieren renovar una cocina antigua al instante.",
+      "dimensionsSpec": "50×100, 60×140, 60×180 y 120×170 cm (1'8\"×3'3\" a 4'×5'7\")",
+      "materialSpec": "PVC flexible antideslizante libre de sustancias dañinas",
+      "pileSpec": "2 mm",
+      "careSpec": "Fregado diario sin lavadora",
+      "priceRange": "22 – 65 €/$",
+      "keySpecs": [
+        "Textura confortable ligeramente acolchada al pisar",
+        "Fabricación europea con buenos remates",
+        "Impermeable y repelente de pelos de mascota"
+      ],
+      "pros": [
+        "Precio sumamente atractivo frente a marcas boutique de diseño",
+        "Los pelos de perro o gato no se clavan ni se quedan pegados como en el algodón",
+        "Disimula suelos de cocina desgastados o baldosas antiguas en cuestión de segundos"
+      ],
+      "cons": [
+        "Catálogo de formatos gigantes menor que Vilber o Floordirekt",
+        "Al llegar enrollada en tubo requiere unas horas de reposo plano para eliminar memoria"
+      ],
+      "analysis": "Eysa demuestra que no hace falta gastar cien euros para proteger el suelo frente al fregadero y los fuegos. Sus diseños minimalistas de piedra, lino o mosaico encajan de forma natural en cocinas pequeñas y lavaderos, aguantando perfectamente la limpieza semanal con fregona.",
+      "queryES": "Eysa alfombra vinilica cocina",
+      "queryUS": "Eysa washable vinyl kitchen rug"
+    },
+    {
+      "name": "Micasia Alfombra Vinílica Antideslizante Mate",
+      "badge": "Acabado mate más realista",
+      "bestFor": "Cocinas modernas con iluminación LED potente donde se quieren evitar reflejos plásticos.",
+      "dimensionsSpec": "50×150, 60×180, 100×150 y 120×180 cm (1'8\"×4'11\" a 4'×6')",
+      "materialSpec": "Vinilo de 2,2 mm certificado con impresión UV mate",
+      "pileSpec": "2,2 mm",
+      "careSpec": "Paño húmedo o fregona neutra",
+      "priceRange": "34 – 95 €/$",
+      "keySpecs": [
+        "Impresión de alta densidad anti-reflejo",
+        "Estabilidad dimensional sin arrugas en esquinas",
+        "Apta para cocina, baño y pasillo"
+      ],
+      "pros": [
+        "Acabado visual ultramate que engaña a la vista imitando cerámica o madera",
+        "Tinta UV duradera frente al roce constante de zapatillas de casa",
+        "Gran variedad de estampados contemporáneos, botánicos y escandinavos"
+      ],
+      "cons": [
+        "Evitar estropajos metálicos o limpiadores con lejía concentrada que matizan la impresión",
+        "Menor oferta en Amazon US frente a su fuerte presencia europea"
+      ],
+      "analysis": "Cuando las tiras LED bajo los muebles altos inciden directamente sobre una alfombra vinílica barata, el brillo delata al instante el plástico. Micasia soluciona ese fallo apostando por una capa superficial mate muy conseguida que integra la pieza con elegancia en cocinas abiertas al salón.",
+      "queryES": "Micasia alfombra vinilica cocina mate",
+      "queryUS": "Micasia matte vinyl kitchen runner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-vinilo-supera-al-algodon-en-cocina",
+      "heading": "Ventajas del vinilo ignífugo en cocina",
+      "level": 2,
+      "paragraphs": [
+        "Frente al algodón que retiene humedad, olores y aceite a los pocos días, una alfombra vinílica con malla estabilizadora frena las salpicaduras en la cara superior para retirarlas con papel y fregona. Además, su clasificación ignífuga (normalmente Bfl-s1 o M2) impide propagar llamas si salta una chispa junto a cocinas de gas o vitrocerámica.",
+        "En cocinas abiertas al salón con tarima o madera natural, esta lámina funciona también como escudo protector continuo frente al desgaste diario, los zapatos de calle y el goteo habitual al sacar platos del lavavajillas."
+      ],
+      "bullets": [
+        "Cero ácaros, moho ni pelos de mascota clavados en la trama.",
+        "Aislamiento agradable bajo los pies descalzos frente a baldosa fría.",
+        "Protege parquets y juntas delicadas en cocinas americanas."
+      ]
+    },
+    {
+      "id": "grosor-y-apertura-de-lavavajillas",
+      "heading": "Medidas óptimas frente a encimera y lavavajillas",
+      "level": 2,
+      "paragraphs": [
+        "Sus 2 a 2,5 mm de espesor plano permiten abrir puertas de lavavajillas, hornos y cajones zócalo sin rozar. En cuanto al ancho, evita formatos muy estrechos de 50 cm si sueles cocinar mucho rato: 60 cm permite apoyar ambos pies con postura natural."
+      ],
+      "table": {
+        "headers": [
+          "Zona",
+          "Medida (cm)",
+          "Pies"
+        ],
+        "rows": [
+          [
+            "Fregadero",
+            "60×120 cm",
+            "2'×3'11\""
+          ],
+          [
+            "Encimera / cocción",
+            "60×180 cm",
+            "2'×5'11\""
+          ],
+          [
+            "Cocina pasillo",
+            "60×240–80×300 cm",
+            "2'×7'10\"–2'7\"×9'10\""
+          ],
+          [
+            "Mesa office",
+            "140×200 cm",
+            "4'7\"×6'7\""
+          ]
+        ]
+      }
+    },
+    {
+      "id": "limpieza-segura-sin-borrar-el-dibujo",
+      "heading": "Limpieza sin dañar la impresión",
+      "level": 2,
+      "paragraphs": [
+        "El único enemigo serio del vinilo impreso son los químicos corrosivos y la fricción abrasiva. Emplea agua tibia con jabón neutro pH7 y evita lejía pura, amoniaco concentrado, quitagrasas de horno o estropajos metálicos que borren el barniz protector UV.",
+        "Si cae aceite caliente, salsa de tomate o curry intenso, limpia antes de que se enfríe con papel absorbente y una gota de lavavajillas manual suave para impedir manchas pigmentadas."
+      ],
+      "callout": {
+        "label": "En parquet",
+        "text": "Seca debajo si se derrama agua abundante al fregar para evitar humedad atrapada que oscurezca la madera o hinche juntas de laminado."
+      }
+    },
+    {
+      "id": "vinilo-fino-vs-alfombra-antifatiga-gel",
+      "heading": "Vinilo plano frente a antifatiga acolchada",
+      "level": 2,
+      "paragraphs": [
+        "El vinilo plano de 2 mm gana en limpieza, estética decorativa, ausencia de tropiezos y paso fluido del robot aspirador. Solo si cocinas de pie más de dos horas seguidas sobre baldosa muy dura y sufres molestias lumbares conviene valorar un tapete antifatiga grueso (10–12 mm de espuma PU) justo delante del fregadero."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué vinílica de cocina elegir",
+    "paragraphs": [
+      "Vilber destaca cuando buscas diseño hidráulico mediterráneo de gran resolución fabricado en España; Floordirekt lidera en formatos pasilleros muy largos y resistencia al roce; Micasia entrega el acabado ultramate más realista bajo luces LED; y Eysa resuelve el día a día con la mejor tarifa de entrada.",
+      "Prioriza siempre 60 cm de ancho mínimo, verifica certificación ignífuga y asegúrate de apoyar la alfombra únicamente sobre el suelo bien seco."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Resbalan al mojarse?",
+      "answer": "Su microtextura ofrece buen agarre en húmedo leve, aunque sobre un charco de aceite o agua abundante conviene secar enseguida por seguridad."
+    },
+    {
+      "question": "¿Pasa el robot aspirador?",
+      "answer": "Sí: con bordes planos de 2 mm y ausencia de flecos o pelo, la inmensa mayoría de robots sube suavemente sin levantar esquinas."
+    },
+    {
+      "question": "¿Huelen mucho a plástico?",
+      "answer": "Las marcas europeas libres de ftalatos emiten solo un olor suave al abrir el tubo que se disipa en 24 horas ventilando."
+    },
+    {
+      "question": "¿Se puede recortar a medida?",
+      "answer": "En modelos lisos homogéneos tipo Floordirekt sí con cúter y regla metálica; en diseños con cenefa tipo Vilber conviene comprar la talla exacta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-exterior-impermeables-terraza-jardin",
+    "mejores-alfombras-protectoras-silla-oficina-parquet",
+    "safavieh-courtyard-cy6258-exterior-analisis"
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "id": 262,
+  "slug": "como-proteger-alfombra-lana-persa-de-polillas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-persas-vintage",
+  "title": "Cómo prevenir polillas en alfombras de lana y cómo detectarlas",
+  "metaDescription": "Aprende a detectar larvas de polilla en alfombras de lana o persas y cómo prevenirlas con aspirado, ventilación, cedro y limpieza segura en casa.",
+  "primaryKeyword": "proteger alfombra de polillas",
+  "secondaryKeywords": [
+    "proteger alfombra de guía práctica",
+    "proteger alfombra de trucos casa",
+    "alfombras persas vintage consejos",
+    "cuidados proteger alfombra de"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Todas las tallas de lana y seda",
+    "material": "Lana virgen, mezcla lana-seda y urdimbre algodón",
+    "careOrBacking": "Aspirado mensual bajo muebles + luz natural"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1014,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para proteger una alfombra de lana o persa de las polillas, aspira semanalmente ambas caras poniendo especial atención bajo los muebles pesados, permite que entre luz natural y rota la pieza cada seis meses. La polilla textil busca queratina en rincones oscuros, quietos y con restos de polvo; moverla y limpiarla con constancia rompe su ciclo reproductivo.",
+  "products": [
+    {
+      "name": "Bloques de madera de cedro rojo aromático (pack)",
+      "badge": "Repelente preventivo natural",
+      "bestFor": "Almacenaje de alfombras enrolladas durante verano o cajones cercanos a textiles de lana.",
+      "materialSpec": "100% madera de cedro rojo sin químicos sintéticos",
+      "careSpec": "Lijar suavemente cada 4–6 meses para reactivar el aroma",
+      "priceRange": "15 – 29 €/$",
+      "keySpecs": ["Sin olor a naftalina", "Incluye anillas y bloques", "Apto para fundas transpirables"],
+      "pros": ["Ayuda a ahuyentar adultos antes de la puesta sin intoxicar el dormitorio", "Duradero durante años con lijado periódico"],
+      "cons": ["No elimina larvas ya instaladas; actúa solo como complemento preventivo"],
+      "analysis": "Colocados dentro de una funda de algodón transpirable al guardar una alfombra persa enrollada, los bloques de cedro añaden una barrera aromática segura frente a adultos que buscan oscuridad.",
+      "queryES": "bloques madera cedro rojo antipolillas natural",
+      "queryUS": "red cedar blocks natural moth repellent"
+    },
+    {
+      "name": "Trampas de feromonas para polilla de la ropa",
+      "badge": "Detección temprana",
+      "bestFor": "Confirmar presencia de polillas adultas en salones con varias alfombras de lana o kilims.",
+      "materialSpec": "Láminas adhesivas con feromona específica inodora",
+      "careSpec": "Sustituir cada 8–12 semanas",
+      "priceRange": "12 – 24 €/$",
+      "keySpecs": ["Sin pesticidas en el aire", "Monitorización discreta", "Fácil lectura visual"],
+      "pros": ["Avisa antes de que aparezcan calvas visibles en el pelo", "Apta para hogares con niños y mascotas"],
+      "cons": ["Solo captura machos adultos; requiere actuar sobre larvas aparte"],
+      "analysis": "En salones donde las piezas antiguas descansan bajo aparadores bajos, estas trampas permiten detectar un foco incipiente meses antes de que el tejido pierda el nudo.",
+      "queryES": "trampas feromonas polilla ropa alfombra",
+      "queryUS": "clothes moth pheromone traps rug protection"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-las-polillas-atacan-la-lana",
+      "heading": "Qué busca realmente la polilla en una alfombra persa o vintage",
+      "level": 2,
+      "paragraphs": [
+        "Conviene aclarar un mito frecuente: el insecto adulto volador no es quien devora tu alfombra, sino su larva. La polilla de la ropa (Tineola bisselliella) busca zonas tranquilas, tibias, oscuras y ligeramente húmedas donde depositar huevos microscópicos cerca de proteínas animales como la queratina de la lana y la seda.",
+        "Por eso el daño casi nunca empieza en medio del pasillo transitado, sino exactamente debajo de la pata ancha del sofá, detrás de un aparador o junto al rodapié sombrío. Los restos de sudor, células cutáneas y migas invisibles aceleran aún más la proliferación porque aportan nutrientes extra a las larvas recién eclosionadas."
+      ],
+      "bullets": [
+        "Las alfombras sintéticas de polipropileno o poliéster puro rara vez sufren ataques porque no contienen queratina.",
+        "Los ejemplares anudados a mano antiguos tienen un valor sentimental y económico alto; basta una colonia pequeña para mermar los nudos de base.",
+        "Las casas cerradas durante meses de vacaciones ofrecen el escenario silencioso perfecto si nadie mueve ni ventila las estancias."
+      ]
+    },
+    {
+      "id": "senales-deteccion-y-gravedad",
+      "heading": "Cómo identificar un ataque temprano antes de perder el nudo",
+      "level": 2,
+      "paragraphs": [
+        "Inspeccionar el perímetro y levantar las esquinas sombrías una vez cada dos meses te permite detectar el problema cuando todavía es reversible con limpieza casera o taller especializado."
+      ],
+      "table": {
+        "headers": ["Señal visible", "Zona típica", "Fase probable", "Acción inmediata"],
+        "rows": [
+          ["Polvillo arenoso o granulado crema", "Junto a patas y zócalos", "Huevos y excremento", "Aspirar a fondo y desechar bolsa"],
+          ["Hilos sedosos o tubos diminutos", "Reverso de urdimbre y flecos", "Larva activa protegida", "Aislar pieza y limpieza profesional"],
+          ["Calvas irregulares que dejan ver el algodón", "Bajo sofá o consola fija", "Daño avanzado de nudo", "Congelado controlado o taller textil"],
+          ["Mariposas doradas pequeñas al atardecer", "Cerca de paredes y cortinas", "Adultos buscando puesta", "Colocar trampas de feromonas"]
+        ]
+      }
+    },
+    {
+      "id": "rutina-preventiva-casa",
+      "heading": "Rutina preventiva realista sin llenar el salón de químicos",
+      "level": 2,
+      "paragraphs": [
+        "La prevención mecánica resulta más eficaz que cualquier spray perfumado. Pasar la aspiradora una vez por semana en las zonas de paso y al menos una vez al mes levantando los bordes bajo muebles pesados elimina huevos y altera la quietud que exige la larva. Al terminar, sella la bolsa o vacía el depósito en un contenedor exterior.",
+        "Gira tu alfombra 180 grados cada semestre para que los rincones que estaban a la sombra reciban claridad ambiental y pisadas ligeras. Y si vas a guardarla durante el verano o una reforma, límpiala primero por completo: enrollar una alfombra de lana con polvo orgánico envuelta en plástico hermético condensa humedad y crea una incubadora ideal. Utiliza siempre tela de algodón transpirable o papel kraft y añade bloques de cedro o saquitos de lavanda seca."
+      ],
+      "callout": {
+        "label": "Evita la naftalina en estancias vivas",
+        "text": "Las bolas tradicionales de naftalina liberan vapores tóxicos irritantes para mascotas y niños, además de impregnar durante meses la lana con un olor químico difícil de airear."
+      }
+    },
+    {
+      "id": "protocolo-si-ya-hay-larvas",
+      "heading": "Qué hacer paso a paso si detectas larvas en una alfombra de valor",
+      "level": 2,
+      "paragraphs": [
+        "Si observas túneles sedosos o pérdida puntual de pelo, evita empapar la pieza con insecticidas domésticos de supermercado que puedan desteñir tintes vegetales o engrasar la lana. Aspira cuidadosamente ambas caras con boquilla estrecha, inspecciona la tabla de parquet o la base de fieltro que había debajo y aspira también los huecos del rodapié.",
+        "Para piezas pequeñas o kilims manejables, el frío profundo (mínimo 72 horas a -18 °C envuelta en bolsa sellada tras un enfriamiento progresivo) corta el ciclo de huevos y larvas sin mojar los tintes. En alfombras persas grandes de salón o ejemplares históricos, el camino más seguro es recurrir a un lavadero profesional de alfombras orientales que realice inmersión controlada y tratamiento antipolillas certificado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El sol directo mata a las polillas de una alfombra persa?",
+      "answer": "La luz intensa espanta a las larvas porque huyen de la claridad, pero la exposición prolongada al sol de verano decolora tintes vegetales. Saca la alfombra únicamente unas horas a media sombra o con sol suave de mañana."
+    },
+    {
+      "question": "¿Sirve el vinagre blanco para eliminar larvas de polilla en la lana?",
+      "answer": "No mata los huevos escondidos en la base del nudo. El vinagre diluido solo ayuda a limpiar restos ligeros en superficie; para erradicar un foco hace falta aspiración exhaustiva, frío controlado o lavado profesional."
+    },
+    {
+      "question": "¿Las polillas también comen alfombras de algodón o yute?",
+      "answer": "No se alimentan de fibras vegetales puras como algodón o yute, aunque pueden refugiarse debajo de ellas si hay lana, fieltro o restos de pelo animal acumulados en el suelo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-persas-orientales-amazon",
+    "mejores-alfombras-vintage-desgastadas-salon",
+    "loloi-ii-layla-olive-charcoal-analisis"
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "id": 231,
+  "slug": "aislamiento-acustico-ruido-impacto-alfombras-pisos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-dormitorio-pelo-largo",
+  "title": "Cuántos decibelios reduce una alfombra frente al piso de abajo",
+  "metaDescription": "Cuántos decibelios de ruido de impacto reduce una alfombra según su pelo y base de fieltro: tabla real en dB, diferencia con eco y consejos acústicos.",
+  "primaryKeyword": "alfombra reducir ruido pisos",
+  "secondaryKeywords": [
+    "alfombra reducir ruido guía práctica",
+    "alfombra reducir ruido trucos casa",
+    "alfombras dormitorio pelo largo consejos",
+    "cuidados alfombra reducir ruido"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "160×230 a 240×340 cm + base fieltro",
+    "material": "Lana densa, shaggy o fieltro + caucho",
+    "careOrBacking": "Reducción impacto: 15 – 28 dB aprox."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "5 min de lectura",
+  "wordCount": 999,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una alfombra gruesa de lana o pelo largo combinada con una base de fieltro de 6 a 8 mm puede reducir el ruido de impacto —pasos, tacones o juguetes cayendo— entre 18 y 28 decibelios en la zona cubierta. No insonoriza por completo las voces ni graves de música provenientes de abajo, pero sí atenúa con claridad la reverberación interna y los golpes secos.",
+  "products": [
+    {
+      "name": "Gorilla Grip Felt & Rubber Rug Pad 6 mm",
+      "badge": "Multiplicador acústico",
+      "bestFor": "Sumar absorción de pisadas bajo una alfombra de pelo corto o algodón sin cambiar toda la decoración.",
+      "materialSpec": "Fieltro reciclado de alta densidad + caucho natural",
+      "careSpec": "Recortable · Limpieza puntual",
+      "priceRange": "35 – 89 €/$",
+      "keySpecs": [
+        "Aislamiento de impacto notable",
+        "Protege tarimas y parquet"
+      ],
+      "pros": [
+        "Aporta la mayor ganancia en decibelios por euro invertido"
+      ],
+      "cons": [
+        "Comprobar la holgura de puertas antes de añadir 6 mm"
+      ],
+      "analysis": "La capa inferior de fieltro prensado absorbe la energía del impacto mucho mejor que una alfombra fina apoyada directamente sobre hormigón o tarima flotante hueca.",
+      "queryES": "Gorilla Grip base fieltro gruesa acustica alfombra",
+      "queryUS": "thick felt rubber rug pad soundproofing"
+    },
+    {
+      "name": "Safavieh Hudson Shag SGH281",
+      "badge": "Absorción eco y pisada",
+      "bestFor": "Dormitorios o salones minimalistas que necesitan frenar eco interior y pasos matutinos.",
+      "materialSpec": "Polipropileno de pelo alto y denso",
+      "careSpec": "Aspirado sin rodillo giratorio agresivo",
+      "priceRange": "95 – 260 €/$",
+      "keySpecs": [
+        "Pelo largo 40–50 mm",
+        "Gran volumen fonoabsorbente"
+      ],
+      "pros": [
+        "Elimina el sonido hueco en habitaciones con pocos muebles"
+      ],
+      "cons": [
+        "Requiere cuidado extra frente a polvo y alergias"
+      ],
+      "analysis": "A mayor volumen de aire atrapado entre fibras tupidas, más rápido se apagan las frecuencias medias y agudas de pisadas, sillas y reverberación.",
+      "queryES": "Safavieh Hudson Shag pelo largo alfombra",
+      "queryUS": "Safavieh Hudson Shag thick rug"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ruido-impacto-vs-ruido-aereo",
+      "heading": "Ruido de impacto vs ruido aéreo: lo que una alfombra sí frena y lo que no",
+      "level": 2,
+      "paragraphs": [
+        "Antes de invertir en alfombras pensando en los vecinos, conviene distinguir dos físicas distintas. El ruido de impacto nace del golpe mecánico directo contra el suelo: tacones, patas de silla arrastradas, bloques de madera o carreras de un niño. En ese terreno las alfombras son extraordinariamente eficaces porque absorben la vibración antes de que entre en el forjado.",
+        "El ruido aéreo (televisores, conversaciones altas, música con subgraves del piso de abajo) atraviesa principalmente tabiques ligeros, cajas de persiana y huecos estructurales. Colocar una alfombra reducirá el eco dentro de tu propio salón haciendo que el sonido parezca más calmado, pero no sustituirá jamás un aislamiento constructivo de lana de roca bajo tarima."
+      ]
+    },
+    {
+      "id": "tabla-decibelios-por-tipo-alfombra",
+      "heading": "Reducción aproximada de ruido de impacto (ΔLw) según tejido y base",
+      "level": 2,
+      "paragraphs": [
+        "Estos valores orientativos reflejan la mejora sobre la superficie efectivamente cubierta por la alfombra en comparación con baldosa desnuda o tarima flotante estándar."
+      ],
+      "table": {
+        "headers": [
+          "Configuración sobre el suelo",
+          "Reducción aprox. impacto",
+          "Efecto en eco interior",
+          "Nivel de eficacia real"
+        ],
+        "rows": [
+          [
+            "Alfombra plana sintética (2–4 mm) sola",
+            "8 – 12 dB",
+            "Bajo",
+            "Atenúa clic suave de uñas y zapatos"
+          ],
+          [
+            "Pelo corto polipropileno / algodón (8–12 mm)",
+            "14 – 18 dB",
+            "Medio",
+            "Mejora audible en pasillos y dormitorios"
+          ],
+          [
+            "Lana densa o pelo largo shaggy (20–40 mm)",
+            "20 – 25 dB",
+            "Alto",
+            "Amortigua pasos firmes y caída de juguetes"
+          ],
+          [
+            "Lana / shaggy + base de fieltro 6–8 mm",
+            "25 – 32 dB (local)",
+            "Muy alto",
+            "Máximo resultado doméstico sin obras"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-importa-el-porcentaje-de-suelo-cubierto",
+      "heading": "El factor decisivo: por qué un pasillo desnudo arruina la acústica",
+      "level": 2,
+      "paragraphs": [
+        "Aunque una alfombra de 200×300 cm (6'7\"×9'10\") reduzca 22 dB justo donde pisas, si el 65% del cuarto sigue siendo tarima laminada descubierta —especialmente la zona de paso entre la puerta y el baño o debajo de las sillas del comedor—, el vecino escuchará los golpes igualmente desde los tramos sin cubrir.",
+        "Para obtener un cambio real de convivencia en un piso antiguo, prioriza cubrir los ejes reales de circulación: un runner largo con base gruesa en el pasillo principal, fieltros buenos en todas las sillas y una pieza generosa en la sala de estar o el área de juego infantil."
+      ],
+      "callout": {
+        "label": "Combinación ganadora sin obras",
+        "text": "Un piso percibe cada 10 dB de reducción como si el ruido sonara aproximadamente a la mitad de volumen. Sumar fieltro denso de 6 mm bajo una alfombra de lana o una colchoneta infantil de 15 mm logra un cambio enorme para los vecinos."
+      }
+    },
+    {
+      "id": "eco-y-calidez-sonora-teletrabajo",
+      "heading": "Cómo aprovechar las alfombras para eliminar el eco en videollamadas",
+      "level": 2,
+      "paragraphs": [
+        "En viviendas modernas de paredes lisas, ventanales amplios y suelo porcelánico, el sonido rebota creando un eco incómodo al hablar o al hacer videollamadas de trabajo. Una alfombra de lana o pelo medio combinada con cortinas de lino grueso reduce drásticamente el tiempo de reverberación sin necesidad de pegar paneles acústicos en las paredes.",
+        "Si el problema son las carreras de niños pequeños en un salón concreto, recuerda que una colchoneta continua de espuma de PVC de 15 mm ofrece aún mejor amortiguación frente a saltos verticales puntuales que una alfombra fina decorativa."
+      ],
+      "bullets": [
+        "Refuerza las sillas de comedor y oficina con tacos de fieltro grueso de 4 mm o ruedas blandas de poliuretano: evitan chirridos incluso en zonas no alfombradas.",
+        "Una estantería abierta con libros y cortinas tupidas de techo a suelo completan el trabajo acústico de la alfombra reduciendo la reverberación de frecuencias medias.",
+        "En dormitorios de invitados o pasillos ruidosos, evitar huecos desnudos justo delante de la puerta principal ofrece el mayor retorno inmediato para los vecinos del piso inferior."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una alfombra puesta sobre el suelo reduce el ruido que sube desde el vecino de abajo?",
+      "answer": "Muy poco. Puede rebajar ligeramente la reverberación dentro de tu cuarto y un mínimo de vibración aguda, pero para frenar ruido de televisión o música que asciende haría falta sellar cajas de persiana, puertas o instalar una tarima acústica completa."
+    },
+    {
+      "question": "¿La base de caucho o la de fieltro aísla mejor el sonido?",
+      "answer": "El fieltro prensado de alta densidad (6–8 mm) combinado con una fina lámina de caucho natural suele superar tanto a la malla fina de silicona como a la goma sola, porque el fieltro desacopla vibraciones medias y agudas en todo su espesor."
+    },
+    {
+      "question": "¿Aumentar el grosor bajo una puerta acústica mejora el aislamiento?",
+      "answer": "Vigila la holgura inferior: si la puerta roza la alfombra puedes obligarte a cepillar la hoja dejando una rendija que luego dejaría entrar más ruido aéreo desde el pasillo. Mantén el grosor adaptado a la puerta o usa un burlete automático."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-pelo-largo-shaggy-dormitorio",
+    "mejores-alfombras-lana-natural-salon-dormitorio",
+    "safavieh-hudson-shag-sgh281-analisis"
+  ]
+}

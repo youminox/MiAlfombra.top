@@ -1,0 +1,298 @@
+{
+  "id": 43,
+  "slug": "alfombras-salon-suelo-radiante-tog",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "alfombras-salon-modernas",
+  "title": "Mejores alfombras aptas para suelo radiante y aerotermia",
+  "metaDescription": "Guía de mejores alfombras para suelo radiante y aerotermia: Benuta Greta, Paco Home Pelo Corto, nuLOOM Flatweave y Tapiso Maya con valor TOG y medidas.",
+  "primaryKeyword": "alfombras para suelo radiante",
+  "secondaryKeywords": [
+    "alfombras para suelo opiniones",
+    "Benuta Greta amazon",
+    "alfombras salon modernas comparativa",
+    "medidas alfombras para suelo"
+  ],
+  "searchIntentSummary": "Guía de compra enfocada en un tipo específico de producto, estancia, material o presupuesto.",
+  "amazonBrandsModels": [
+    "Benuta Greta",
+    "Paco Home Pelo Corto",
+    "nuLOOM Flatweave",
+    "Tapiso Maya"
+  ],
+  "rugSpecBadge": {
+    "dimensionsRange": "120×170 a 240×340 cm (4'×5'7\" a 7'10\"×11'2\")",
+    "material": "Sisal plano, polipropileno BCF y tejido plano sintético",
+    "pileHeightMm": "5 – 12 mm transpirable (bajo TOG)",
+    "careOrBacking": "Aptas calefacción radiante · Reverso yute o textil"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1355,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para no restar rendimiento a un sistema de suelo radiante por agua o aerotermia, el conjunto de alfombra y base no debe superar una resistencia térmica de 1,5 TOG (aprox. 0,15 m²·K/W), ni utilizar respaldos gruesos de espuma o PVC que actúen como aislante. Entre las opciones más fiables destacan Benuta Greta en sisal plano por su máxima conductividad térmica, Paco Home Pelo Corto por suavidad y precio equilibrado, nuLOOM Flatweave para grandes salones luminosos y Tapiso Maya si buscas relieve geométrico 3D económico compatible.",
+  "comparisonTable": {
+    "caption": "Comparativa de alfombras de salón con baja resistencia térmica compatibles con suelo radiante y aerotermia.",
+    "headers": [
+      "Modelo",
+      "Fibra y construcción",
+      "Grosor / pelo",
+      "Resistencia térmica est.",
+      "Ventaja principal"
+    ],
+    "rows": [
+      [
+        "Benuta Greta",
+        "100% sisal natural tejido plano",
+        "6 – 8 mm compacta",
+        "Muy baja (~0,4 – 0,6 TOG)",
+        "Paso rápido del calor y gran durabilidad"
+      ],
+      [
+        "Paco Home Pelo Corto",
+        "100% polipropileno · reverso yute",
+        "10 – 12 mm pelo corto",
+        "Baja (~0,8 – 1,0 TOG)",
+        "Equilibrio suavidad / eficiencia térmica"
+      ],
+      [
+        "nuLOOM Flatweave",
+        "Tejido plano poliéster / mezcla",
+        "4 – 6 mm sin pelo",
+        "Muy baja (~0,4 – 0,5 TOG)",
+        "Ideales para aerotermia de baja temperatura"
+      ],
+      [
+        "Tapiso Maya",
+        "100% polipropileno BCF OEKO-TEX",
+        "8 mm relieve 3D tallado",
+        "Baja (~0,7 – 0,9 TOG)",
+        "Mejor precio con estética moderna"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Benuta Greta (Sisal Natural Tejido Plano)",
+      "badge": "Máxima conductividad térmica",
+      "bestFor": "Salones modernos o comedores con aerotermia que exigen pérdida térmica mínima y estética orgánica atemporal.",
+      "dimensionsSpec": "140×200, 160×230, 200×300 (6'7\"×9'10\"), 240×340 cm y Ø200 cm",
+      "materialSpec": "100% sisal fino tejido plano con reverso textil antideslizante ligero",
+      "pileSpec": "6 – 8 mm trama plana densa",
+      "careSpec": "Aspirado seco regular · limpieza en seco localizada (no mojar)",
+      "priceRange": "149 – 649 €/$",
+      "keySpecs": [
+        "Resistencia térmica mínima",
+        "Perfil fino que no bloquea puertas",
+        "Certificación europea de calidad",
+        "Disponible en formatos grandes y redondos"
+      ],
+      "pros": [
+        "Transmite el calor del suelo radiante en pocos minutos gracias a su trama plana y apretada",
+        "Mantiene una estabilidad dimensional excelente frente a los ciclos de frío y calor estacionales",
+        "No suelta pelusa y soporta muy bien zonas de paso frente al sofá"
+      ],
+      "cons": [
+        "Prohibido fregar con agua abundante o usar limpiadores a vapor sobre la fibra de sisal",
+        "Tacto más firme que un pelo cortado sintético si te gusta sentarte largo rato descalzo en el suelo"
+      ],
+      "analysis": "El sisal plano de Benuta Greta destaca como uno de los mejores aliados de la aerotermia porque elimina las cámaras de aire atrapadas que actúan como manta aislante. Su trenzado compacto se apoya en contacto directo con la baldosa o el laminado, dejando pasar el flujo térmico sin forzar la bomba de calor ni subir el consumo eléctrico.",
+      "queryES": "Benuta Greta alfombra sisal suelo radiante",
+      "queryUS": "Benuta Greta flatweave sisal rug"
+    },
+    {
+      "name": "Paco Home Pelo Corto (Reverso Yute)",
+      "badge": "Mejor equilibrio confort-calor",
+      "bestFor": "Quienes no quieren renunciar a una pisada blanda en el salón manteniendo intacta la eficiencia del suelo radiante.",
+      "dimensionsSpec": "120×170, 160×230, 200×290 y 240×340 cm (hasta 7'10\"×11'2\")",
+      "materialSpec": "100% polipropileno con respaldo textil de yute certificado OEKO-TEX",
+      "pileSpec": "10 – 12 mm pelo corto suave",
+      "careSpec": "Aspirado semanal · limpieza puntual húmeda",
+      "priceRange": "59 – 159 €/$",
+      "keySpecs": [
+        "Sello OEKO-TEX Standard 100",
+        "Trasera transpirable de yute",
+        "Apta para calefacción por suelo radiante",
+        "Amplia paleta beige, gris y crema"
+      ],
+      "pros": [
+        "Mucho más cálida y agradable al tacto descalzo que un tejido plano liso",
+        "El respaldo de yute no incluye espumas de látex gruesas que se resequen o liberen olor con el calor",
+        "Excelente durabilidad cromática y precio muy razonable en formato 200×290 cm"
+      ],
+      "cons": [
+        "Aislamiento ligeramente mayor que una alfombra plana pura de 5 mm",
+        "En suelos de madera muy pulida puede precisar una malla fina antideslizante compatible"
+      ],
+      "analysis": "Paco Home etiqueta de forma explícita sus modelos de pelo corto con trasera de yute para calefacción por suelo radiante hasta temperaturas residenciales habituales. Su densidad media permite que el calor ascienda con fluidez desde la solera sin crear puntos sobrecalentados en el circuito de agua.",
+      "queryES": "Paco Home alfombra salon pelo corto suelo radiante",
+      "queryUS": "Paco Home short pile underfloor heating rug"
+    },
+    {
+      "name": "nuLOOM Flatweave (Tejido Plano de Salón)",
+      "badge": "Óptima para refrigeración y calor",
+      "bestFor": "Viviendas con suelo radiante refrescante en verano y calefacción a baja temperatura todo el invierno.",
+      "dimensionsSpec": "122×183 (4'×6'), 152×244 (5'×8') y 244×305 cm (8'×10')",
+      "materialSpec": "Tejido plano en poliéster, PET reciclado o mezcla transpirable",
+      "pileSpec": "4 – 6 mm sin pelo elevado",
+      "careSpec": "Aspirado sin barra batidora · limpieza localizada o lavado frío según variante",
+      "priceRange": "69 – 219 €/$",
+      "keySpecs": [
+        "Espesor ultrabajo muy transpirable",
+        "Cero retención de bolsas de aire caliente",
+        "Compatible con modo refrescante estival",
+        "Estética boho, rayas y geométrica"
+      ],
+      "pros": [
+        "Permite que incluso el modo frío de la aerotermia llegue al salón sin condensación debajo",
+        "Ligera y fácil de levantar para limpiar o guardar según la estación",
+        "Gran oferta en formatos americanos 8'×10' para salones amplios"
+      ],
+      "cons": [
+        "Necesita malla fina de silicona o fieltro muy fino si no queda sujeta bajo muebles",
+        "Menor amortiguación acústica frente a pisadas que una alfombra mullida"
+      ],
+      "analysis": "Si tu sistema de aerotermia también trabaja en modo refrescante durante julio y agosto, un tejido plano fino como nuLOOM Flatweave evita el efecto barrera que atrapa la frescura en la baldosa y reduce riesgos de condensación. Su estructura abierta respira en ambas direcciones y facilita el trabajo del robot aspirador.",
+      "queryES": "nuLOOM alfombra flatweave tejido plano salon",
+      "queryUS": "nuLOOM flatweave area rug living room"
+    },
+    {
+      "name": "Tapiso Maya (Geométrica Relieve 3D)",
+      "badge": "Mejor opción económica",
+      "bestFor": "Salones modernos que buscan textura visual geométrica y compatibilidad certificada por debajo de 120 €/$ .",
+      "dimensionsSpec": "80×150, 120×170, 160×230 y 200×300 cm (2'7\"×4'11\" a 6'7\"×9'10\")",
+      "materialSpec": "100% polipropileno BCF con trasera de yute y sello OEKO-TEX",
+      "pileSpec": "8 mm de pelo corto con efecto 3D",
+      "careSpec": "Aspirado habitual · paño húmedo con jabón neutro",
+      "priceRange": "39 – 119 €/$",
+      "keySpecs": [
+        "Certificado libre de sustancias nocivas",
+        "Reverso de yute transpirable",
+        "Pelo de 8 mm apto robot aspirador",
+        "Resiste calor moderado sin deformarse"
+      ],
+      "pros": [
+        "Sobresale por su precio ajustado incluso en la talla grande de 200×300 cm",
+        "Los canales tallados en 3D disipan mejor el calor superficial que un pelo denso uniforme",
+        "Sin emisiones químicas ni olor intenso al calentar el suelo en invierno"
+      ],
+      "cons": [
+        "Gramaje más ligero que las piezas de lana o gama alta",
+        "Tarda unos días en perder la curvatura inicial si se recibe enrollada muy apretada"
+      ],
+      "analysis": "Tapiso Maya demuestra que equipar un piso eficiente no exige un gran desembolso decorativo. Con sus 8 mm de polipropileno BCF y una trasera clásica de yute sin capas plásticas gruesas, conserva el buen funcionamiento de la instalación mientras aporta dibujo geométrico contemporáneo al centro del salón.",
+      "queryES": "Tapiso Maya alfombra 3D suelo radiante",
+      "queryUS": "Tapiso Maya geometric short pile rug"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-el-valor-tog-alfombras",
+      "heading": "Qué es el índice TOG en aerotermia y suelo radiante",
+      "level": 2,
+      "paragraphs": [
+        "El valor TOG mide la resistencia térmica: cuanto menor es, antes atraviesa el calor las fibras. En suelo radiante o aerotermia (impulsión 30–38 °C), la suma de alfombra y base no debe superar 1,5 TOG (0,15 m²·K/W) para evitar perder rendimiento."
+      ],
+      "table": {
+        "headers": [
+          "Tipo de alfombra",
+          "TOG aprox.",
+          "Rendimiento",
+          "Uso"
+        ],
+        "rows": [
+          [
+            "Tejido plano / sisal (4–8 mm)",
+            "0,4 – 0,6",
+            "Excelente paso térmico",
+            "Ideal incluso en modo frío"
+          ],
+          [
+            "Polipropileno pelo corto (8–12 mm)",
+            "0,7 – 1,0",
+            "Pérdida mínima",
+            "Muy equilibrada en salón"
+          ],
+          [
+            "Lana densa (12–15 mm)",
+            "1,1 – 1,5",
+            "Calienta más despacio",
+            "Aceptable sin base gruesa"
+          ],
+          [
+            "Shaggy 40–50 mm / espuma",
+            "2,0 – 3,0+",
+            "Retiene calor excesivo",
+            "Evitar sobre radiante"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "materiales-seguros-frente-al-calor",
+      "heading": "Reversos que toleran calor continuo y cuáles evitar",
+      "level": 2,
+      "paragraphs": [
+        "Los respaldos baratos de PVC o látex espumado se resecan y pueden marcar barnices de madera a 28 °C constantes. Prioriza yute o algodón transpirable y sello OEKO-TEX Standard 100."
+      ],
+      "bullets": [
+        "Recomendado: yute abierto, algodón flexible o caucho natural perforado fino.",
+        "Evitar: PVC con plastificantes y espumas de poliuretano de más de 8 mm.",
+        "En modo refrescante estival, levanta la pieza cada mes para descartar condensación."
+      ]
+    },
+    {
+      "id": "como-colocar-alfombra-sin-tapar-termostato",
+      "heading": "Qué porcentaje de suelo dejar libre en el salón",
+      "level": 2,
+      "paragraphs": [
+        "Deja descubierto entre el 65% y el 70% de la estancia calefactada: una pieza de 200×300 cm en un salón de 25 m² apenas cubre el 24%. Si necesitas sujeción, usa únicamente mallas finas de 1 a 2 mm compatibles."
+      ],
+      "callout": {
+        "label": "Nota para tarima y madera natural",
+        "text": "Si tu parquet ya suma 0,9 TOG, elige Benuta Greta o nuLOOM Flatweave (0,4–0,6 TOG) para no exceder el margen térmico recomendado."
+      }
+    },
+    {
+      "id": "mantenimiento-estacional-fibras-calefactadas",
+      "heading": "Cuidados cuando la calefacción reseca el ambiente",
+      "level": 2,
+      "paragraphs": [
+        "Mantén la humedad interior entre el 40% y el 55% y no pases de 27–29 °C en superficie. Gira la alfombra cada seis meses para repartir calor y luz solar de forma uniforme."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué alfombra elegir para tu suelo radiante",
+    "paragraphs": [
+      "Benuta Greta en sisal plano y nuLOOM Flatweave dominan en conductividad térmica y modo refrescante. Para mayor confort descalzo sin castigar el consumo, Paco Home Pelo Corto con yute marca el mejor equilibrio.",
+      "Si buscas relieve geométrico económico y compatibilidad certificada, Tapiso Maya resuelve el salón con excelente relación calidad-precio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se estropea el suelo radiante si coloco una alfombra encima?",
+      "answer": "La tubería no se estropea en sistemas modernos de agua o aerotermia autorregulada, pero una alfombra muy gruesa actúa como aislante térmico reduciendo la eficiencia del salón y provocando ligeras acumulaciones de calor sobre la madera o el adhesivo."
+    },
+    {
+      "question": "¿Sirven las alfombras de pelo largo shaggy sobre calefacción por suelo radiante?",
+      "answer": "Técnicamente no se queman, pero superan con facilidad los 2,0 TOG y restan rendimiento sensible a la aerotermia de baja temperatura. Si deseas un ambiente muy cálido, resulta mucho más eficiente una de pelo corto denso de 10 a 12 mm."
+    },
+    {
+      "question": "¿Debo apagar la calefacción para aspirar o limpiar una mancha en la alfombra?",
+      "answer": "No hace falta apagarla para aspirar, pero ante una limpieza húmeda conviene dejar secar completamente la base antes de que el suelo alcance su máxima temperatura, sobre todo en tarimas de madera natural o laminados sensibles."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-salon-modernas-calidad-precio",
+    "mejores-alfombras-yute-fibras-naturales-salon",
+    "nuloom-rigo-alfombra-yute-trenzado-analisis"
+  ]
+}

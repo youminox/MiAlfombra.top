@@ -1,0 +1,198 @@
+{
+  "id": 325,
+  "slug": "se-puede-poner-base-antideslizante-con-suelo-radiante",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bases-antideslizantes-fijacion",
+  "title": "Bases bajo alfombra y suelo radiante: materiales que no frenan calor",
+  "metaDescription": "Descubre si puedes poner base antideslizante sobre suelo radiante, qué materiales dejan pasar el calor sin dañar la madera y qué grosores evitar.",
+  "primaryKeyword": "base antideslizante suelo radiante",
+  "secondaryKeywords": [
+    "base antideslizante suelo guía práctica",
+    "base antideslizante suelo trucos casa",
+    "bases antideslizantes fijacion consejos",
+    "cuidados base antideslizante suelo"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Bases recortables de 60×120 hasta 275×365 cm",
+    "material": "Vellón fino, malla abierta o caucho natural perforado",
+    "careOrBacking": "Espesor máx. 3–6 mm · Transpirables"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1047,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, se puede colocar una base antideslizante sobre calefacción por suelo radiante siempre que elijas materiales transpirables, finos y resistentes al calor templado, como vellón de poliéster de 2 a 3 mm, malla abierta sin plastificantes volátiles o fieltro fino con caucho natural. Debes evitar espumas gruesas aislantes y PVC barato que retienen calor, elevan el consumo energético y pueden marcar la tarima.",
+  "products": [
+    {
+      "name": "Floordirekt Vellón Antideslizante",
+      "badge": "Óptima para suelo radiante",
+      "bestFor": "Tarimas laminadas, parquets y porcelanatos calefactados donde necesitas agarre firme con pérdida térmica mínima.",
+      "materialSpec": "Vellón de poliéster transpirable 2–3 mm libre de látex",
+      "careSpec": "Apta suelo radiante · lavable a 30 °C",
+      "priceRange": "15 – 59 €/$",
+      "keySpecs": [
+        "Perfil ultrafino",
+        "Transmisión térmica eficiente"
+      ],
+      "pros": [
+        "Cero olor al calentar la casa y muy segura para puertas bajas"
+      ],
+      "cons": [
+        "No añade amortiguación mullida de salón"
+      ],
+      "analysis": "Gracias a sus escasos milímetros de espesor y estructura permeable al aire, permite que el circuito de aerotermia o caldera trabaje sin esfuerzo adicional.",
+      "queryES": "Floordirekt vellon bajo alfombra suelo radiante",
+      "queryUS": "underfloor heating rug underlay fleece"
+    },
+    {
+      "name": "Gorilla Grip Felt Rubber (3,3 mm)",
+      "badge": "Balance agarre y confort fino",
+      "bestFor": "Alfombras delgadas en salones calefactados que quieren sumar algo de acolchado sin crear efecto tapón térmico.",
+      "materialSpec": "Fieltro fino + caucho natural (1/8\")",
+      "careSpec": "Limpieza puntual · revisar compatibilidad barniz",
+      "priceRange": "28 – 99 €/$",
+      "keySpecs": [
+        "Versión fina de 3,3 mm",
+        "Sin colas agresivas"
+      ],
+      "pros": [
+        "Mejora la pisada sin frenar tanto el calor como los pads de 12 mm"
+      ],
+      "cons": [
+        "Aísla un poco más que el vellón de 2 mm"
+      ],
+      "analysis": "Optar por el grosor de 1/8 de pulgada en vez de 1/4 o 1/2 pulgada mantiene equilibrada la comodidad bajo los pies y el rendimiento energético.",
+      "queryES": "Gorilla Grip base fina fieltro caucho 3mm",
+      "queryUS": "thin felt rubber rug pad radiant heat"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-resistencia-termica",
+      "heading": "Por qué el grosor y el aire atrapado mandan en calefacción radiante",
+      "level": 2,
+      "paragraphs": [
+        "El suelo radiante funciona irradiando calor suave desde las tuberías o cables bajo el pavimento hacia el aire del salón. Todo lo que coloques encima añade resistencia térmica (medida en valor R o tog): cuanto más grueso y mullido sea el conjunto de alfombra más base, mayor barrera encuentra el calor para subir a la habitación.",
+        "Cuando una base es densa e impermeable, el calor queda retenido en exceso en la madera o el porcelanato justo debajo de la alfombra. Eso produce dos efectos indeseados: el termostato hace trabajar más horas a la aerotermia o caldera gastando energía extra, y en suelos de madera maciza o flotante las juntas pueden resecarse y abrirse localmente por sobrecalentamiento."
+      ],
+      "bullets": [
+        "Mantén siempre la temperatura superficial del pavimento por debajo de 27–29 °C según especificación de la tarima.",
+        "Prioriza bases finas (2 a 4 mm) frente a espumas viscoelásticas o fieltros de 12 mm.",
+        "Comprueba en la ficha del fabricante que figure explícitamente el icono o texto apto para suelo radiante."
+      ]
+    },
+    {
+      "id": "tabla-materiales-suelo-radiante",
+      "heading": "Qué bases antideslizantes dejan pasar el calor y cuáles conviene evitar",
+      "level": 2,
+      "paragraphs": [
+        "Cada material altera de forma muy distinta el rendimiento del suelo radiante y la seguridad química del barniz en caliente."
+      ],
+      "table": {
+        "headers": [
+          "Material de la base",
+          "Paso del calor",
+          "Riesgo químico en caliente",
+          "Espesor ideal",
+          "Veredicto"
+        ],
+        "rows": [
+          [
+            "Vellón poliéster (tipo Floordirekt)",
+            "Excelente",
+            "Muy bajo (sin PVC)",
+            "2 – 3 mm",
+            "Recomendada"
+          ],
+          [
+            "Malla abierta libre de ftalatos",
+            "Excelente",
+            "Bajo si es de calidad",
+            "2 – 2,5 mm",
+            "Muy práctica"
+          ],
+          [
+            "Fieltro + caucho natural fino",
+            "Bueno",
+            "Bajo",
+            "3 – 4 mm (1/8\")",
+            "Equilibrada"
+          ],
+          [
+            "Fieltro extragrueso (10–12 mm)",
+            "Bajo (aislante)",
+            "Muy bajo",
+            "No ideal sobre radiante",
+            "Mejor evitar"
+          ],
+          [
+            "Malla PVC barata con plastificantes",
+            "Alto (por huecos)",
+            "Alto (deja marcas pegadas)",
+            "2 mm",
+            "Descartada"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "radiante-agua-vs-electrico",
+      "heading": "Diferencia crítica entre suelo radiante por agua y eléctrico",
+      "level": 2,
+      "paragraphs": [
+        "En instalaciones por agua (habituales con aerotermia o caldera de condensación), la temperatura del circuito se autorregula con suavidad y resulta más tolerante frente a alfombras de pelo corto o bases finas transpirables. Aun así, jamás tapes más del 40% o 50% de la superficie útil del salón con alfombras tupidas si quieres mantener confort homogéneo.",
+        "En los sistemas de suelo radiante eléctrico bajo cerámica, en cambio, hay que extremar la precaución: atrapar calor con una alfombra gruesa más espuma aislante puede provocar puntos calientes locales que activen el corte térmico o degraden el adhesivo del pavimento. Limítate en esos casos a tejidos planos muy finos y mallas totalmente abiertas certificadas."
+      ],
+      "callout": {
+        "label": "Señal de alerta en tu factura o parquet",
+        "text": "Si al levantar una esquina de la alfombra notas el suelo de madera notablemente más caliente debajo que a un metro de distancia, reduce el grosor del pad o elige una alfombra más transpirable."
+      }
+    },
+    {
+      "id": "reacciones-quimicas-calor",
+      "heading": "Por qué el calor revela rápidamente una mala base de PVC",
+      "level": 2,
+      "paragraphs": [
+        "En frío, una malla económica puede parecer inofensiva durante meses. Sin embargo, al encender la calefacción a 25–28 °C continuados en invierno, los plastificantes y aditivos volátiles de los PVC baratos aceleran su migración hacia el barniz de la madera y liberan ligero olor plástico en el aire del salón. Apostar por vellón certificado OEKO-TEX o caucho natural puro elimina ambos problemas y asegura una vida útil larga sin sorpresas al llegar la primavera."
+      ]
+    },
+    {
+      "id": "combinacion-ideal-alfombra-mas-base",
+      "heading": "Cómo calcular la combinación ganadora de alfombra y base en invierno",
+      "level": 2,
+      "paragraphs": [
+        "No mires la base de forma aislada: la resistencia térmica total es la suma de la base más la propia alfombra. Un vellón de 2 mm bajo una pieza de pelo largo de 50 mm seguirá reteniendo mucho calor en el suelo. Para mantener el consumo bajo en pisos eficientes con aerotermia, el binomio ideal junta alfombra plana de polipropileno, algodón o lana fina (6 a 12 mm) con vellón o caucho perforado de 2 a 3,3 mm.",
+        "Además, recuerda encender el suelo radiante de forma gradual al comenzar el otoño; evitar picos bruscos de temperatura alarga la vida tanto de la madera flotante como del respaldo de tu base antideslizante."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una alfombra de algodón sin base va bien sobre suelo radiante?",
+      "answer": "Es una de las mejores opciones térmicas porque carece de látex o espumas aislantes; si necesitas fijarla en parquet, acompáñala con un vellón fino de 2 mm certificado para suelo radiante."
+    },
+    {
+      "question": "¿Puedo usar cinta de doble cara si tengo calefacción en el suelo?",
+      "answer": "No es recomendable en largas temporadas porque el calor constante ablanda el adhesivo y lo funde literalmente con el barniz, haciendo muy difícil retirarla sin marcas."
+    },
+    {
+      "question": "¿El suelo radiante estropea las bases de caucho natural?",
+      "answer": "A temperaturas residenciales normales (hasta 27 °C en superficie), el caucho natural auténtico de calidad resiste bien; únicamente el látex barato y el PVC se secan y cuartearán antes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-mallas-antideslizantes-bajo-alfombra",
+    "mejores-cintas-tensores-esquinas-fijar-alfombras",
+    "gorilla-grip-felt-rubber-rug-pad-analisis"
+  ]
+}

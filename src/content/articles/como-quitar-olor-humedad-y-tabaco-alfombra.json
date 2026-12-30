@@ -1,0 +1,186 @@
+{
+  "id": 350,
+  "slug": "como-quitar-olor-humedad-y-tabaco-alfombra",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "limpieza-cuidado-alfombras",
+  "title": "Cómo neutralizar olor a humedad, cerrado o tabaco en alfombras",
+  "metaDescription": "Aprende cómo quitar el olor a humedad, cerrado o tabaco de una alfombra sin enmascararlo: ventilación UV, absorbentes secos, vapor y cuándo desechar.",
+  "primaryKeyword": "quitar olor humedad alfombra",
+  "secondaryKeywords": [
+    "quitar olor humedad guía práctica",
+    "quitar olor humedad trucos casa",
+    "limpieza cuidado alfombras consejos",
+    "cuidados quitar olor humedad"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Tratamiento doméstico puntual o completo",
+    "material": "Sintéticas, algodón, lana y fibras vegetales",
+    "careOrBacking": "Secado total < 24 h · Cero perfumes pesados"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-28",
+  "publishedAt": "2027-02-28",
+  "updatedAt": "2027-02-28",
+  "readTime": "5 min de lectura",
+  "wordCount": 955,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para neutralizar el olor a humedad o tabaco en una alfombra sin enmascararlo, ventílala en posición elevada con corriente cruzada y sol suave indirecto, aspira ambas caras y aplica un absorbente seco (bicarbonato muy fino o zeolita) o limpieza por extracción con neutralizador específico. Si hay moho negro activo en la base trasera, sustituye la pieza por salud.",
+  "products": [
+    {
+      "name": "Bissell SpotClean HydroSteam 3700N",
+      "badge": "Extracción profunda de tabaco",
+      "bestFor": "Alfombras sintéticas impregnadas de humo de tabaco antiguo o humedad de trastero sin moho estructural.",
+      "dimensionsSpec": "Portátil (depósito 1,9 L limpia / 1,5 L sucia)",
+      "materialSpec": "Inyección-extracción con vapor controlado",
+      "careSpec": "Usar con fórmula de baja espuma y secar con ventilador",
+      "priceRange": "189 – 259 €/$",
+      "keySpecs": [
+        "Extrae película de nicotina y alquitrán soluble",
+        "Reduce humedad residual frente al lavado manual"
+      ],
+      "pros": [
+        "Elimina el origen del olor en lugar de cubrirlo con ambientadores florales"
+      ],
+      "cons": [
+        "No recomendada en alfombras de yute natural o viscosa sensible al agua"
+      ],
+      "analysis": "El humo del tabaco deja residuos oleosos adheridos al hilo que ningún espray ambientador elimina; el agua templada con succión potente arrastra esas partículas fuera del tejido.",
+      "queryES": "Bissell SpotClean HydroSteam 3700N limpia alfombras",
+      "queryUS": "Bissell SpotClean HydroSteam carpet cleaner"
+    },
+    {
+      "name": "Rocco & Roxie Stain & Odor Eliminator",
+      "badge": "Bio-enzimático sin enmascarar",
+      "bestFor": "Olores persistentes a cerrado, mascota u orgánicos suaves en fibras lavables o sintéticas.",
+      "dimensionsSpec": "Pulverizador 946 ml (32 fl oz)",
+      "materialSpec": "Fórmula bio-enzimática certificada CRI",
+      "careSpec": "Pulverizar ligeramente, esperar 30–60 min y airear",
+      "priceRange": "22 – 34 €/$",
+      "keySpecs": [
+        "Sin cloro · seguro para colores estables",
+        "Bacterias activas contra olor orgánico"
+      ],
+      "pros": [
+        "No deja capa pegajosa ni olor dulce empalagoso tras secar"
+      ],
+      "cons": [
+        "No sustituye el lavado completo si toda la alfombra está saturada de nicotina"
+      ],
+      "analysis": "Cuando el olor a humedad procede de bacterias atrapadas tras un derrame mal secado, la acción enzimática descompone el foco orgánico directamente.",
+      "queryES": "Rocco Roxie eliminador olores enzimatico alfombras",
+      "queryUS": "Rocco and Roxie Stain and Odor Eliminator 32 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-los-ambientadores-empeoran-el-problema",
+      "heading": "Por qué los perfumes en spray nunca solucionan la humedad ni el tabaco",
+      "level": 2,
+      "paragraphs": [
+        "El olor a cerrado o humedad procede de compuestos orgánicos volátiles generados por microorganismos y humedad retenida en el reverso textil. El olor a tabaco es todavía más tenaz: combina alquitranes pegajosos y nicotina oxidada impregnados en toda la superficie del pelo. Rociar un ambientador perfumado simplemente superpone una fragancia química a una base contaminada, logrando una mezcla aún más cargada.",
+        "La única estrategia eficaz consiste en dos fases: primero reducir la humedad relativa del tejido y extraer físicamente el residuo oloroso, y segundo desodorizar con absorbentes minerales o fórmulas enzimáticas que destruyan la molécula en lugar de taparla."
+      ]
+    },
+    {
+      "id": "protocolo-segun-origen-del-olor",
+      "heading": "Qué método aplicar según se trate de trastero, tabaco o humedad reciente",
+      "level": 2,
+      "paragraphs": [
+        "Forzar agua jabonosa sobre una alfombra que ya huele a humedad puede empeorar la situación si tarda dos días en secarse. Elige la vía de intervención adecuada."
+      ],
+      "table": {
+        "headers": [
+          "Origen del olor",
+          "Mejor tratamiento inicial",
+          "Tiempo de secado / acción",
+          "Riesgo clave"
+        ],
+        "rows": [
+          [
+            "Alfombra guardada en trastero",
+            "Ventilación elevada 48 h + aspirado doble cara",
+            "24 – 48 horas",
+            "Guardar húmeda en plástico"
+          ],
+          [
+            "Humedad leve tras lavado",
+            "Ventilador oscilante + deshumidificador",
+            "4 – 12 horas",
+            "Dejar sobre parquet mojado"
+          ],
+          [
+            "Humo de tabaco acumulado",
+            "Inyección-extracción con detergente neutro",
+            "8 – 16 horas aireando",
+            "Alquitrán vuelve si no extraes"
+          ],
+          [
+            "Olor agrio puntual (orgánico)",
+            "Enzimático certificado + secado aire",
+            "1 – 6 horas",
+            "No mezclar con lejía/amoniaco"
+          ],
+          [
+            "Manchas negras / moho activo",
+            "Reemplazo (riesgo respiratorio)",
+            "No recuperar en casa",
+            "Esporas dispersas al aspirar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "truco-secado-en-alto-y-absorbentes",
+      "heading": "Cómo airear una alfombra olorosa correctamente en un piso sin terraza",
+      "level": 2,
+      "paragraphs": [
+        "Si vives en un apartamento sin patio exterior, apoya la alfombra extendida sobre dos tendederos de alas o cuatro sillas cubiertas para que circule aire tanto por la cara vista como por el reverso. Coloca un ventilador oscilante apuntando en diagonal y, si la humedad ambiente supera el 60%, enciende un deshumidificador en la misma estancia con la puerta cerrada durante la noche.",
+        "Para neutralizar notas leves a cerrado una vez que la pieza esté totalmente seca, puedes espolvorear con un tamiz fino una mezcla de bicarbonato o gránulos de carbón activo/zeolita específicos para alfombras, dejar actuar varias horas y aspirar despacio con una aspiradora potente con bolsa."
+      ],
+      "callout": {
+        "label": "Regla de seguridad frente al moho",
+        "text": "Si al dar la vuelta a la alfombra descubres manchas verdosas, negras o polvorientas con olor picante a tierra podrida, no la aspires dentro de casa ni la cepilles: liberarás esporas al aire. En ese caso, envuélvela con cuidado y deséchala."
+      }
+    },
+    {
+      "id": "como-almacenarla-sin-que-coja-olor",
+      "heading": "Cómo guardar alfombras de temporada para que salgan frescas al año siguiente",
+      "level": 2,
+      "paragraphs": [
+        "La mitad de los olores a cerrado se originan durante el verano cuando guardamos la alfombra de invierno envuelta en película plástica hermética en un trastero húmedo. La condensación atrapada dentro del plástico convierte la lana y el algodón en un caldo perfecto para bacterias y olores rancios.",
+        "Antes de almacenar cualquier alfombra, aspírala a fondo por ambos lados, confirma que lleve al menos dos días completamente seca y enróllala (nunca la dobles apretada si tiene base de látex) envuelta en una sábana de algodón transpirable o bolsa de tela no tejida con bolsitas de cedro natural."
+      ],
+      "bullets": [
+        "Apoya la alfombra enrollada en horizontal en un estante seco, lejos del suelo frío del trastero o paredes húmedas.",
+        "Evita el uso de naftalina clásica: impregna un olor químico persistente muy difícil de eliminar en fibras naturales.",
+        "Saca las alfombras de lana al balcón una vez por temporada durante dos horas de brisa seca y luz indirecta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo quitar olor a tabaco de una alfombra vieja de lana con vinagre?",
+      "answer": "El vinagre muy diluido suaviza ligeramente el olor superficial, pero no disuelve el alquitrán incrustado en una alfombra de lana fumada durante años. Para piezas de valor conviene enviarla a un lavadero profesional de alfombras con aclarado controlado."
+    },
+    {
+      "question": "¿El sol directo mata los malos olores de una alfombra?",
+      "answer": "La ventilación exterior con brisa y algo de sol ayuda a evaporar humedad y frenar bacterias, pero exponer una alfombra oriental o de lana a pleno sol veraniego durante varios días puede decolorar irreversiblemente los tintes."
+    },
+    {
+      "question": "¿Cuánto tiempo se puede dejar el bicarbonato antes de aspirarlo?",
+      "answer": "Entre 2 y 12 horas en ambiente muy seco es suficiente para absorber olores leves sin humedecerse. No conviene dejarlo varios días si hay humedad ambiental alta, pues tiende a apelmazarse en la base del tejido."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-aspiradoras-lava-alfombras-tapicerias",
+    "mejores-quitamanchas-limpiadores-enzimaticos-alfombras",
+    "bissell-spotclean-hydrosteam-3700n-analisis-opiniones"
+  ]
+}

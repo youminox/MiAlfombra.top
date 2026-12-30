@@ -1,0 +1,192 @@
+{
+  "id": 280,
+  "slug": "como-quitar-olor-a-nuevo-alfombra-espuma-bebe",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-infantiles-juego",
+  "title": "Cómo ventilar y eliminar el olor a nuevo en mantas de espuma",
+  "metaDescription": "Cómo quitar el olor a plástico o a nuevo en una alfombra de espuma XPE o EVA para bebé de forma segura: ventilación, limpieza suave y tabla de tiempos.",
+  "primaryKeyword": "olor plástico alfombra bebé nueva",
+  "secondaryKeywords": [
+    "olor plástico alfombra guía práctica",
+    "olor plástico alfombra trucos casa",
+    "alfombras infantiles juego consejos",
+    "cuidados olor plástico alfombra"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Mantas plegables XPE, EVA y PVC",
+    "material": "Espumas infantiles libres de formamida",
+    "careOrBacking": "Aireado 48–72 h + paño con agua tibia"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "5 min de lectura",
+  "wordCount": 1081,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para quitar el olor a plástico de una alfombra de espuma nueva para bebé, sácala del embalaje y extiéndela por ambas caras en una estancia ventilada lejos del sol directo durante 48 a 72 horas, límpiala con un paño húmedo en agua tibia y jabón neutro infantil y sécala completamente antes de usarla. Nunca apliques ambientadores.",
+  "products": [
+    {
+      "name": "Manta plegable de espuma XPE reversible",
+      "badge": "Baja emisión de olor",
+      "bestFor": "Familias que buscan un tapete de gateo ligero, impermeable y prácticamente inodoro frente al antiguo puzle de PVC.",
+      "materialSpec": "Espuma XPE sin BPA ni ftalatos (1–1,5 cm)",
+      "careSpec": "Bayeta húmeda + jabón neutro infantil",
+      "priceRange": "35 – 69 €/$",
+      "keySpecs": [
+        "Normativa EN71",
+        "Plegado en acordeón"
+      ],
+      "pros": [
+        "El olor inicial suele ser mínimo y desaparece tras airear un día"
+      ],
+      "cons": [
+        "No exponer directamente a sol fuerte de verano ni radiadores"
+      ],
+      "analysis": "La espuma de polietileno reticulado (XPE) suele presentar mucha menos liberación de compuestos volátiles que los puzles de EVA baratos sin certificar.",
+      "queryES": "alfombra gateo bebe espuma XPE plegable EN71",
+      "queryUS": "XPE foldable baby play mat non toxic"
+    },
+    {
+      "name": "Jabón neutro líquido hipoalergénico para bebé",
+      "badge": "Limpieza segura inicial",
+      "bestFor": "Retirar el polvo de fábrica y el ligero aroma de embolsado en ambas caras antes de que el bebé gatee.",
+      "materialSpec": "Fórmula sin perfumes fuertes ni cloro",
+      "careSpec": "Diluir unas gotas en agua tibia",
+      "priceRange": "6 – 12 €/$",
+      "keySpecs": [
+        "pH suave",
+        "Sin lejía ni amoníaco"
+      ],
+      "pros": [
+        "Limpia residuos del film protector sin dañar la impresión superficial"
+      ],
+      "cons": [
+        "Siempre conviene repasar después con un paño solo con agua"
+      ],
+      "analysis": "Evitar lejía, alcohol puro o aerosoles perfumados garantiza una superficie limpia real sin irritar la piel o las vías respiratorias del bebé.",
+      "queryES": "limpiador suave hipoalergenico juguetes bebe",
+      "queryUS": "fragrance free gentle baby toy mat cleaner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-huelen-las-espumas-nuevas",
+      "heading": "Por qué una manta nueva huele a plástico y cuándo es normal o señal de alerta",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las espumas recién fabricadas y selladas al instante en bolsas herméticas llegan con un olor característico a empaque nuevo debido a la liberación residual de compuestos volátiles atrapados en el envase (efecto off-gassing). Cuando abres la caja en casa, esos restos retenidos se dispersan en el aire durante los primeros días.",
+        "Lo que marca la diferencia entre una manta segura y otra de dudosa calidad es la intensidad y la duración del olor. En una alfombra certificada EN71 o ASTM de espuma XPE de buena densidad, el aroma es suave y remite casi por completo tras 24 a 72 horas de ventilación. Si tras una semana ventilada sigue desprendiendo un olor químico penetrante o picante en nariz y ojos, conviene devolverla."
+      ],
+      "bullets": [
+        "Abre el paquete lejos del dormitorio del bebé para que se airee en salón o terraza techada.",
+        "Busca siempre en la ficha referencia clara a libre de BPA, ftalatos, formamida y plomo.",
+        "Evita exponer la espuma al sol directo intenso: el calor excesivo puede deformarla y avivar olores."
+      ]
+    },
+    {
+      "id": "tabla-tiempos-ventilacion-espuma",
+      "heading": "Tiempo habitual de ventilación según el material de la manta de bebé",
+      "level": 2,
+      "paragraphs": [
+        "Cada polímero utilizado en alfombras de gateo suelta su aroma de fábrica a un ritmo distinto."
+      ],
+      "table": {
+        "headers": [
+          "Tipo de espuma / material",
+          "Intensidad olor inicial",
+          "Ventilación recomendada",
+          "Limpieza previa al uso"
+        ],
+        "rows": [
+          [
+            "Espuma XPE certificada EN71",
+            "Muy leve / leve",
+            "24 – 48 horas",
+            "Paño húmedo jabón neutro + agua"
+          ],
+          [
+            "Espuma EVA (puzle piezas)",
+            "Media",
+            "48 – 96 horas",
+            "Lavar pieza a pieza y secar"
+          ],
+          [
+            "Colchoneta PVC acolchada",
+            "Media-alta",
+            "72 h – 5 días aireado",
+            "Bayeta tibia sin alcohol"
+          ],
+          [
+            "Algodón lavable (no espuma)",
+            "Nula o textil suave",
+            "No precisa (o 12 h)",
+            "Lavado 30 °C antes de estrenar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "metodo-seguro-limpieza-y-secado",
+      "heading": "Paso a paso seguro antes del primer día de juego en el suelo",
+      "level": 2,
+      "paragraphs": [
+        "En cuanto retires el plástico exterior, tíralo fuera del alcance infantil y despliega la alfombra completamente en una zona con corriente de aire natural. Colócala sobre un suelo limpio para que ambas caras respiren; cada 12 horas dale la vuelta o apóyala en forma de tienda de campaña abierta para ventilar el reverso al mismo tiempo.",
+        "Pasado el primer día, limpia las dos superficies con un paño de microfibra humedecido en agua tibia con dos gotas de jabón neutro infantil o una solución muy diluida de vinagre blanco y agua (1 parte de vinagre por 4 de agua). Repasa después con un trapo solo con agua limpia y deja secar totalmente antes de poner juguetes."
+      ],
+      "callout": {
+        "label": "No enmascares el olor con perfumes",
+        "text": "Rociar ambientadores textiles, aceites esenciales o aerosoles desodorizantes nunca elimina compuestos volátiles: simplemente añade fragancias que pueden irritar las vías respiratorias y piel delicada del bebé."
+      }
+    },
+    {
+      "id": "el-truco-del-bicarbonato-suave",
+      "heading": "Qué hacer si persiste un ligero aroma tras el primer lavado",
+      "level": 2,
+      "paragraphs": [
+        "Si tras 48 horas todavía notas olor suave a plástico en un lateral, puedes espolvorear una capa muy ligera de bicarbonato de sodio en seco sobre la superficie, dejar reposar unas horas en una habitación ventilada y retirarlo luego por completo con aspirador suave y paño húmedo.",
+        "Asegúrate de no dejar restos granulados en los pliegues en acordeón de las mantas plegables, donde podrían molestar si el niño apoya las rodillas."
+      ]
+    },
+    {
+      "id": "productos-que-danan-la-superficie",
+      "heading": "Limpiadores que conviene evitar para no estropear el sellado",
+      "level": 2,
+      "paragraphs": [
+        "Evita tajantemente lejía, amoníaco, alcohol de 96 grados y estropajos ásperos sobre mantas de XPE o EVA impresas. Esos productos atacan la película protectora antideslizante, destiñen los dibujos infantiles y dejan una textura porosa más propensa a retener suciedad y bacterias en el futuro.",
+        "Para la higiene semanal una vez ventilada y en uso, basta una bayeta húmeda templada al final del día para retirar restos de papilla, baba o polvo traído por los zapatos. Mantener esa rutina sencilla evita recurrir a químicos fuertes junto al rostro y las manos del bebé."
+      ],
+      "bullets": [
+        "Guarda la manta en su funda original de tela o en un armario seco cuando deje de usarse durante temporadas largas.",
+        "Evita colocar planchas, caloventores o estufas eléctricas cerca de la espuma para prevenir deformaciones.",
+        "Al recibir el pedido, conserva el cartón exterior los primeros siete días por si detectas olor persistente anómalo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El olor inicial a plástico de una manta XPE certificada es tóxico?",
+      "answer": "En mantas que cumplen realmente la normativa europea EN71 y están libres de formamida y ftalatos, el leve aroma inicial suele proceder simplemente del envasado cerrado y no representa un peligro una vez aireada 48 horas."
+    },
+    {
+      "question": "¿Es buena idea dejar la alfombra de espuma al sol para que se vaya el olor antes?",
+      "answer": "Un poco de luz suave por ventana ayuda, pero no conviene dejarla horas bajo sol directo de verano: el calor excesivo puede reblandecer o agrietar el film plástico y deformar los pliegues de la manta."
+    },
+    {
+      "question": "¿Cuánto esperar como máximo antes de tramitar una devolución por olor?",
+      "answer": "Si tras 5 a 7 días de ventilación constante y limpieza suave con agua y jabón sigue oliendo intensamente a disolvente químico, es recomendable devolverla y elegir una alternativa XPE certificada o de algodón lavable."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-acolchadas-plegables-bebe-gateo",
+    "mejores-alfombras-infantiles-lavables-habitacion",
+    "lorena-canals-abc-redonda-analisis"
+  ]
+}

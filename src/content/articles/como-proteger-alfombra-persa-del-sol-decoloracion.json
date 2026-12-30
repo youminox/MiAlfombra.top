@@ -1,0 +1,169 @@
+{
+  "id": 259,
+  "slug": "como-proteger-alfombra-persa-del-sol-decoloracion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-persas-vintage",
+  "title": "Cómo evitar que la luz solar decolore una alfombra oriental",
+  "metaDescription": "Protege tu alfombra persa u oriental de la decoloración solar: láminas UV, cortinas eficaces, rotación semestral y resistencia según fibra y tinte.",
+  "primaryKeyword": "decoloración alfombra por sol",
+  "secondaryKeywords": [
+    "decoloración alfombra por guía práctica",
+    "decoloración alfombra por trucos casa",
+    "alfombras persas vintage consejos",
+    "cuidados decoloración alfombra por"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Formatos salón 160×230 – 250×350 cm (5'3\"×7'6\" – 8'2\"×11'6\")",
+    "material": "Lana teñida, seda, algodón o poliéster UV",
+    "careOrBacking": "Filtrado UV + rotación cada 6 meses"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1051,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evitar que el sol decolore una alfombra persa u oriental, bloquea la radiación ultravioleta instalando láminas transparentes con filtro UV (99%) en los ventanales, usa visillos densos de lino o estores screen en las horas punta y gira la alfombra 180 grados cada seis meses. Así el desgaste cromático queda imperceptible y uniforme, protegiendo especialmente lana, seda y tintes vegetales.",
+  "products": [
+    {
+      "name": "Loloi II Layla Olive Charcoal",
+      "badge": "Alternativa estable al sol",
+      "bestFor": "Salones muy soleados donde buscas estética persa vintage sin arriesgar una pieza artesanal de lana.",
+      "dimensionsSpec": "152×229 y 229×305 cm (5'×7'6\" y 7'6\"×10')",
+      "materialSpec": "Poliéster impreso de pelo muy bajo",
+      "pileSpec": "3 – 4 mm",
+      "careSpec": "Aspirado suave y limpieza localizada",
+      "priceRange": "125 – 260 €/$",
+      "keySpecs": [
+        "Dibujo envejecido intencionado",
+        "Fibras sintéticas menos sensibles al sol que la seda"
+      ],
+      "pros": [
+        "Conserva su pátina vintage incluso en estancias orientadas al sur u oeste"
+      ],
+      "cons": [
+        "No aporta el grosor ni la inversión patrimonial de una persa anudada a mano"
+      ],
+      "analysis": "En estancias acristaladas con tres horas de sol directo al día, reservar las piezas antiguas de lana para zonas interiores y vestir el ventanal con una Layla impresa evita pérdidas de valor irreversibles.",
+      "queryES": "Loloi II Layla Olive Charcoal alfombra vintage",
+      "queryUS": "Loloi II Layla Olive Charcoal rug"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-la-luz-solar-destruye-pigmentos",
+      "heading": "Qué ocurre realmente en la fibra cuando recibe sol directo",
+      "level": 2,
+      "paragraphs": [
+        "El vidrio común de una ventana residencial detiene gran parte de los rayos UVB, pero deja pasar casi toda la radiación UVA y la luz visible de onda corta. Esos fotones rompen progresivamente los enlaces químicos de los colorantes —un fenómeno denominado fotodegradación— y debilitan la queratina de la lana o la celulosa del algodón.",
+        "El daño casi nunca aparece de golpe en forma de mancha blanca; avanza de forma silenciosa hasta el día en que mueves el sofá o una mesita y descubres dos tonos distintos. Además, los cristales orientados al oeste suelen castigar más que los del sur en verano porque el sol bajo penetra en diagonal hasta el fondo del salón durante varias horas."
+      ],
+      "bullets": [
+        "Los tintes azules índigo y rojos cochinilla o granza envejecen con matices más suaves; los violetas y negros sintéticos baratos suelen virar hacia tonos cobrizos.",
+        "El calor acumulado detrás del cristal también reseca la lanolina natural de la lana, volviendo el nudo más quebradizo al pisarlo."
+      ]
+    },
+    {
+      "id": "sensibilidad-uv-por-material",
+      "heading": "Sensibilidad a la decoloración según el tipo de alfombra",
+      "level": 2,
+      "paragraphs": [
+        "No todas las alfombras orientales o inspiradas en diseños clásicos reaccionan igual ante la claridad diaria. Esta comparativa resume el riesgo solar real y la protección mínima recomendada en cada caso."
+      ],
+      "table": {
+        "headers": [
+          "Material y tinte",
+          "Riesgo UV",
+          "Primer síntoma visible",
+          "Medida principal"
+        ],
+        "rows": [
+          [
+            "Seda natural / viscosa",
+            "Muy alto",
+            "Pérdida de contraste y amarilleo",
+            "Alejar del sol directo + lámina UV"
+          ],
+          [
+            "Lana anudada con tinte vegetal",
+            "Medio-alto",
+            "Aclarado uniforme (pátina agradable)",
+            "Visillo denso + rotación cada 6 meses"
+          ],
+          [
+            "Lana con tintes sintéticos antiguos",
+            "Alto",
+            "Cambio brusco hacia rosa o marrón",
+            "Estor screen solar + filtro ventana"
+          ],
+          [
+            "Algodón / chenilla jacquard",
+            "Medio",
+            "Desgaste en franja de sol fuerte",
+            "Rotación trimestral en verano"
+          ],
+          [
+            "Poliéster / polipropileno UV",
+            "Bajo",
+            "Ligera pérdida tras muchos años",
+            "Rotación anual de mantenimiento"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "medidas-de-proteccion-efectivas",
+      "heading": "Cuatro barreras prácticas para frenar la radiación sin quedar a oscuras",
+      "level": 2,
+      "paragraphs": [
+        "Proteger una alfombra valiosa no exige vivir con la persiana bajada. Hoy existen soluciones discretas que dejan pasar luz ambiental agradable mientras filtran entre el 70% y el 99% de los rayos responsables del blanqueo.",
+        "La intervención más rentable a largo plazo consiste en adherir láminas arquitectónicas transparentes de control UV directamente sobre el vidrio interior; son invisibles, no alteran la fachada de la comunidad y también cuidan cuadros, sofás de cuero y parquet. Combínalas con estores tipo screen con factor de apertura del 3% al 5% durante la franja solar de mayor inclinación.",
+        "Si vives de alquiler y no puedes instalar láminas en el cristal, el truco clásico de conservación textil consiste en doblar la capa de visillo de lino tupido junto a una cortina lateral de algodón o poliéster claro que se corre solo entre las 12:00 y las 17:00 en verano. Acompaña ese gesto con una revisión de los muebles pesados: cuando una esquina permanece oculta bajo un sofá durante dos años mientras el centro recibe sol diario, la frontera cromática queda muy marcada. Dejar respiro perimetral o variar ligeramente la disposición una vez al año evita ese efecto escalón."
+      ],
+      "callout": {
+        "label": "Calendario de rotación inteligente",
+        "text": "Gira tu alfombra oriental 180 grados al cambiar de hora en primavera y en otoño. Apunta la orientación inicial en una etiqueta discreta de cinta adhesiva en el reverso para no repetir por error el mismo lado expuesto al ventanal."
+      }
+    },
+    {
+      "id": "como-actuar-si-ya-hay-decoloracion",
+      "heading": "Qué hacer si una franja de tu alfombra persa ya se ha aclarado",
+      "level": 2,
+      "paragraphs": [
+        "La decoloración solar es irreversible mediante lavado o remedios caseros; frotar con vinagre o aplicar tintes de supermercado suele agravar el contraste creando cercos duros imposibles de corregir. Si el cambio es sutil, la mejor estrategia consiste en invertir inmediatamente la posición de la pieza para que la mitad protegida se exponga suavemente y tienda a igualarse con el paso de los meses.",
+        "En alfombras antiguas anudadas a mano con valor sentimental o económico elevado, un restaurador textil especializado puede realizar un retoque cromático con pincel fino y colorantes estabilizados para lana o seda. Antes de encargar una restauración, recuerda proteger siempre la ventana con lámina UV para no repetir la inversión pocos años después."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El sol a través de ventanas con doble acristalamiento también decolora?",
+      "answer": "Sí. El doble acristalamiento convencional aísla frente al frío y el ruido, pero deja pasar gran parte de la radiación UVA. Solo los vidrios laminados con capa específica de control solar o las láminas adhesivas UV detienen el 99% de esa banda."
+    },
+    {
+      "question": "¿Con qué frecuencia debo girar una alfombra oriental cerca de un balcón?",
+      "answer": "Si recibe sol directo más de dos horas diarias, conviene girarla cada cuatro a seis meses. Si el salón es luminoso pero solo recibe claridad indirecta, basta una rotación anual acompañada de aspirado por ambos lados."
+    },
+    {
+      "question": "¿Sirve algún spray protector UV comercial para aplicar sobre la lana?",
+      "answer": "Los sprays textiles suelen ofrecer protección muy limitada frente a la fotodegradación y algunos dejan residuos rígidos que atraen suciedad. Filtrar la luz directamente en la ventana resulta mucho más seguro y duradero."
+    },
+    {
+      "question": "¿La luz indirecta o las bombillas LED también aclaran los tintes antiguos?",
+      "answer": "Las bombillas LED domésticas apenas emiten radiación ultravioleta, por lo que resultan seguras incluso sobre seda o lana antigua. La luz solar indirecta muy intensa acelera el proceso mucho menos que el sol directo, aunque al cabo de diez años sí puede suavizar tonos oscuros si nunca se gira la pieza."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-persas-orientales-amazon",
+    "mejores-alfombras-vintage-desgastadas-salon",
+    "loloi-ii-layla-olive-charcoal-analisis"
+  ]
+}

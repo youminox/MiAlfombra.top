@@ -1,0 +1,184 @@
+{
+  "id": 343,
+  "slug": "como-quitar-grasa-aceite-y-maquillaje-alfombra",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "limpieza-cuidado-alfombras",
+  "title": "Cómo absorber manchas de aceite, grasa y maquillaje en tejidos",
+  "metaDescription": "Aprende cómo quitar manchas de aceite, grasa de cocina y maquillaje en alfombras usando polvos absorbentes, desengrasante neutro y extracción sin cercos.",
+  "primaryKeyword": "quitar grasa y aceite alfombra",
+  "secondaryKeywords": [
+    "quitar grasa y guía práctica",
+    "quitar grasa y trucos casa",
+    "limpieza cuidado alfombras consejos",
+    "cuidados quitar grasa y"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Cualquier tamaño de alfombra textil",
+    "material": "Lana, algodón y fibras sintéticas",
+    "careOrBacking": "Maicena / bicarbonato · Agua tibia controlada"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "readTime": "5 min de lectura",
+  "wordCount": 1037,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para quitar aceite, grasa o maquillaje graso de una alfombra, retira el exceso sólido sin frotar y cubre la mancha con maicena, talco o bicarbonato durante treinta minutos para absorber el lípido. Después aspira en seco y trata el rastro restante a toques con agua tibia y unas gotas de lavavajillas desengrasante transparente antes de aclarar y secar a presión con toalla blanca.",
+  "products": [
+    {
+      "name": "BISSELL SpotClean HydroSteam 3700N",
+      "badge": "Extracción de grasa",
+      "bestFor": "Levantar residuos de aceite, salsas y maquillaje penetrados sin dejar restos jabonosos pegajosos.",
+      "materialSpec": "Limpiadora portátil con asistencia de vapor",
+      "careSpec": "Usar fórmula específica para tapicerías",
+      "priceRange": "240 – 310 €/$",
+      "keySpecs": [
+        "Apta para manchas oleosas difíciles",
+        "Boquilla compacta de aclarado"
+      ],
+      "pros": [
+        "Aclara y extrae el desengrasante evitando cercos que atraen polvo"
+      ],
+      "cons": [
+        "No usar vapor directo sobre viscosa, seda ni lana delicada"
+      ],
+      "analysis": "Cuando una mancha de base de maquillaje o aceite de cocina ya se hundió bajo el pelo, el aclarado con succión elimina el jabón residual mucho mejor que frotar con una bayeta manual.",
+      "queryES": "BISSELL SpotClean HydroSteam 3700N limpia tapicerias",
+      "queryUS": "BISSELL SpotClean HydroSteam portable cleaner"
+    },
+    {
+      "name": "Dr. Beckmann Limpia Alfombras con Cepillo",
+      "badge": "Apoyo rápido",
+      "bestFor": "Tratar manchas puntuales de cocina o cosméticos en alfombras sintéticas o de algodón resistente.",
+      "materialSpec": "Fórmula oxigenada activa sin lejía clorada",
+      "careSpec": "Probar siempre en zona oculta primero",
+      "priceRange": "6 – 12 €/$",
+      "keySpecs": [
+        "Cabezal aplicador suave",
+        "Eficaz frente a grasas y olores"
+      ],
+      "pros": [
+        "Muy económico y cómodo para emergencias en comedores"
+      ],
+      "cons": [
+        "Exige buen aclarado húmedo después para no acartonar el pelo"
+      ],
+      "analysis": "Tener un aplicador puntual a mano ahorra tiempo cuando cae una gota de pintalabios o salsa antes de que el pigmento graso se adhiera al polímero sintético.",
+      "queryES": "Dr Beckmann limpia alfombras cepillo",
+      "queryUS": "carpet stain remover brush applicator"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-agua-sola-fracasa",
+      "heading": "Por qué echar agua sobre una mancha de grasa o maquillaje empeora el cerco",
+      "level": 2,
+      "paragraphs": [
+        "El agua y el aceite se repelen: si derramas aceite de oliva, mantequilla o base líquida y pasas un trapo mojado directamente, lo único que consigues es empujar la emulsión oleosa hacia el interior de las fibras sintéticas (que, paradójicamente, son oleofílicas y aman atrapar grasa) extendiendo el halo.",
+        "La estrategia correcta siempre consta de dos fases: primero absorber mecánicamente el lípido con un polvo seco absorbente de grano fino y, solo cuando la superficie ha soltado el grueso, romper la película restante con un tensioactivo suave."
+      ]
+    },
+    {
+      "id": "tabla-protocolo-aceite-y-maquillaje",
+      "heading": "Qué agente usar según el tipo de grasa o cosmético",
+      "level": 2,
+      "paragraphs": [
+        "Revisa el método más seguro para los accidentes habituales en comedores y dormitorios, ajustando siempre la prudencia si tu alfombra es de lana o fibras vegetales."
+      ],
+      "table": {
+        "headers": [
+          "Mancha",
+          "Fase 1 (en seco)",
+          "Fase 2 (tratamiento líquido)",
+          "Cuidado por fibra"
+        ],
+        "rows": [
+          [
+            "Aceite de cocina / mantequilla",
+            "Maicena o bicarbonato 30–60 min",
+            "Agua tibia + 2 gotas lavavajillas neutro",
+            "En yute solo maicena en seco, evitar agua"
+          ],
+          [
+            "Base de maquillaje líquida",
+            "Papel absorbente + polvos talco",
+            "Agua micelar sin aceite o jabón neutro",
+            "No frotar hacia afuera ni usar crema grasa"
+          ],
+          [
+            "Pintalabios o lápiz de ojos",
+            "Raspar exceso con cuchara roma",
+            "Alcohol isopropílico 70% en toques suaves",
+            "Probar tinte en esquina oculta en lana"
+          ],
+          [
+            "Salsa de tomate con aceite",
+            "Retirar sólido + bicarbonato 20 min",
+            "Lavavajillas neutro y aclarado frío",
+            "Añadir limpiador enzimático si queda tono rojo"
+          ],
+          [
+            "Sombra en polvo / colorete",
+            "Aspirar primero sin tocar con mano",
+            "Espuma seca o alcohol suave puntual",
+            "Jamás pasar toallita húmeda antes de aspirar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-absorcion-y-aclarado",
+      "heading": "Secuencia exacta para borrar el cerco sin dejar textura pegajosa",
+      "level": 2,
+      "paragraphs": [
+        "Espolvorea una capa generosa de maicena (almidón de maíz), polvos de talco o bicarbonato cubriendo dos centímetros más allá del contorno visible de la grasa. Presiona ligeramente con los dedos para que el polvo toque la base del pelo y espera entre 30 y 60 minutos; en manchas antiguas de aceite puedes dejarlo toda la noche. Notarás cómo el polvo amarillea al succionar el lípido.",
+        "Aspira por completo la zona con boquilla estrecha. Si queda una sombra oscura, mezcla medio vaso de agua tibia con tres gotas de lavavajillas transparente (sin colorantes ni loción para manos). Humedece un paño blanco limpio, da toques verticales de fuera hacia dentro y pasa a continuación otro paño solo con agua limpia para retirar el jabón."
+      ],
+      "callout": {
+        "label": "Por qué vuelve a aparecer la mancha",
+        "text": "Si no aclaras el lavavajillas y la alfombra se seca con resto de detergente, esa zona actuará como imán para el polvo de los zapatos y en diez días se volverá a ver grisácea. Seca siempre apretando una toalla gruesa encima con peso durante un par de horas."
+      }
+    },
+    {
+      "id": "cuidados-especiales-lana-y-polipropileno",
+      "heading": "Cómo cambia la reacción en lana natural, polipropileno y viscosa",
+      "level": 2,
+      "paragraphs": [
+        "Las alfombras de polipropileno y poliéster retienen la grasa químicamente con más fuerza que el algodón o la lana, así que en sintéticas puede hacer falta repetir la aplicación de maicena dos veces o emplear un toque prudente de alcohol isopropílico en un algodón blanco para disolver restos cerosos de maquillaje.",
+        "En alfombras de viscosa o seda de bambú detente tras la fase en seco: espolvorea maicena o tierra de Sommières específica para limpieza en seco, aspira suavemente y evita totalmente el agua y el lavavajillas para no dejar un cerco amarillento permanente."
+      ],
+      "bullets": [
+        "En manchas recientes de barra de labios o rímel resistente al agua, trabaja siempre con luz natural para confirmar que el borde exterior ha quedado limpio antes de dar por terminado el secado.",
+        "Guarda un bote pequeño de maicena o bicarbonato junto al cepillo de alfombras en comedores de uso diario: actuar durante los primeros diez minutos reduce a la mitad la penetración del aceite en la trama.",
+        "Si tras eliminar la grasa el pelo queda ligeramente apelmazado, péinalo suavemente con la mano limpia o un cepillo de cerdas blandas cuando esté completamente seco."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El agua micelar sirve para quitar base de maquillaje en una alfombra?",
+      "answer": "Sí, las fórmulas transparentes sin aceites ni bifásicas disuelven muy bien pigmentos y siliconas de maquillaje en alfombras sintéticas o de algodón. Da toques con un disco o paño blanco y aclara siempre después con agua limpia."
+    },
+    {
+      "question": "¿Cómo quitar una mancha antigua de aceite que ya oscureció el pelo?",
+      "answer": "Aplica polvos de maicena o tierra de Sommières toda la noche, aspira y repite la limpieza puntual con agua tibia y lavavajillas desengrasante usando una máquina extractora para enjuagar el fondo de la fibra."
+    },
+    {
+      "question": "¿Puedo usar laca del pelo sobre pintalabios en la alfombra?",
+      "answer": "No conviene porque muchas lacas modernas llevan polímeros pegajosos que atrapan polvo después. Es mucho más limpio usar alcohol isopropílico al 70% directamente con bastoncillo o paño blanco."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-aspiradoras-lava-alfombras-tapicerias",
+    "mejores-quitamanchas-limpiadores-enzimaticos-alfombras",
+    "bissell-spotclean-hydrosteam-3700n-analisis-opiniones"
+  ]
+}

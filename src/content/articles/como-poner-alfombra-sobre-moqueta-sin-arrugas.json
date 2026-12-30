@@ -1,0 +1,170 @@
+{
+  "id": 319,
+  "slug": "como-poner-alfombra-sobre-moqueta-sin-arrugas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bases-antideslizantes-fijacion",
+  "title": "Cómo evitar que una alfombra camine o se arrugue sobre moqueta",
+  "metaDescription": "Cómo fijar una alfombra sobre moqueta sin que camine ni haga arrugas: qué base usar (rug-to-carpet), por qué fallan las mallas PVC y trucos seguros.",
+  "primaryKeyword": "fijar alfombra sobre moqueta",
+  "secondaryKeywords": [
+    "fijar alfombra sobre guía práctica",
+    "fijar alfombra sobre trucos casa",
+    "bases antideslizantes fijacion consejos",
+    "cuidados fijar alfombra sobre"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Todas las medidas rectangulares",
+    "material": "Bases rug-to-carpet, fieltro y cintas gancho",
+    "careOrBacking": "Cero arrugas sobre pelo corto o medio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 956,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evitar que una alfombra camine o se arrugue sobre moqueta, instala una base específica de tipo alfombra-sobre-moqueta (fieltro needle-punch con microganchos textiles o lámina adherente ligera diseñada para fibra) recortada 4 cm más pequeña por lado. Nunca uses mallas de PVC de suelo duro ni adhesivos permanentes; además, orienta la alfombra respetando el sentido de peinado de la moqueta inferior.",
+  "products": [
+    {
+      "name": "RugPadUSA Rug-to-Carpet Base",
+      "badge": "Fijación específica sin pegamento",
+      "bestFor": "Salones o dormitorios completamente enmoquetados donde la alfombra decorativa se desplaza unos centímetros al día.",
+      "materialSpec": "Fieltro adherente de doble cara compatible con moqueta",
+      "careSpec": "Recortable con tijeras · No deja residuos al retirar",
+      "priceRange": "32 – 99 €/$",
+      "keySpecs": [
+        "Diseñada para anclarse en el pelo corto/medio de la moqueta",
+        "Evita el avance lento (creeping) al caminar"
+      ],
+      "pros": [
+        "Frena ondas y bultos sin dañar pisos de alquiler"
+      ],
+      "cons": [
+        "Rinde peor sobre moquetas shaggy muy largas de más de 25 mm"
+      ],
+      "analysis": "Colocar una malla convencional de goma sobre moqueta es tirar el dinero porque carece de superficie lisa donde agarrar. Una base rug-to-carpet sí trabaja mecánicamente con las fibras inferiores para inmovilizar la pieza.",
+      "queryES": "base antideslizante alfombra sobre moqueta",
+      "queryUS": "rug pad for carpet to rug non slip"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-una-alfombra-camina-sobre-moqueta",
+      "heading": "Por qué las alfombras «caminan» y se arrugan encima de la moqueta",
+      "level": 2,
+      "paragraphs": [
+        "El fenómeno de desplazamiento continuo (llamado rug creeping) ocurre por una cuestión puramente mecánica. Todas las moquetas de pared a pared tienen una ligera inclinación en el pelo. Cada vez que caminas por encima o empujas una silla, el pelo inferior actúa como cientos de miles de pequeños remos microscópicos: cede en un sentido y recupera su forma empujando la alfombra superior milímetro a milímetro hacia el lado contrario.",
+        "Si además colocas una alfombra fina sin cuerpo —como un kilim de algodón o un diseño impreso de 3 mm—, el centro se embolsa generando ondas que provocan tropiezos y aceleran el desgaste de las costuras."
+      ],
+      "bullets": [
+        "Las alfombras muy ligeras (<1.500 g/m²) se desplazan mucho más rápido sobre moqueta que una lana pesada.",
+        "Aspirar con rodillo rotativo fuerte acelera el embolsamiento si no está sujeta con base o patas de sofá.",
+        "El sentido del peinado explica por qué la alfombra siempre migra hacia la misma esquina de la habitación."
+      ]
+    },
+    {
+      "id": "soluciones-que-si-funcionan-y-cuales-no",
+      "heading": "Qué método de fijación funciona según el tipo de moqueta",
+      "level": 2,
+      "paragraphs": [
+        "El error más común es reutilizar la malla de goma que venía de un piso con parquet. En esta tabla puedes ver qué método responde de verdad en función de la altura del suelo textil."
+      ],
+      "table": {
+        "headers": [
+          "Método",
+          "Moqueta corta / bucle",
+          "Moqueta media (10–20 mm)",
+          "Riesgo para la moqueta",
+          "Eficacia real"
+        ],
+        "rows": [
+          [
+            "Base específica rug-to-carpet",
+            "Excelente",
+            "Muy buena",
+            "Nulo (sin cola)",
+            "Muy alta"
+          ],
+          [
+            "Cinta velcro de gancho (solo esquina)",
+            "Muy buena",
+            "Media",
+            "Puede enganchar pelo delicado",
+            "Alta en piezas pequeñas"
+          ],
+          [
+            "Anclaje bajo patas de sofá / cama",
+            "Buena (con base fieltro)",
+            "Buena",
+            "Nulo",
+            "Alta si hay peso real"
+          ],
+          [
+            "Malla PVC agujereada de suelo duro",
+            "Mala",
+            "Nula",
+            "Nulo",
+            "Muy baja (no agarra)"
+          ],
+          [
+            "Cinta doble cara industrial agresiva",
+            "Temporal",
+            "Mala",
+            "Alto (deja pegote químico)",
+            "Desaconsejada"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-colocacion-plana",
+      "heading": "Cómo colocar la alfombra paso a paso para eliminar bolsas y ondas",
+      "level": 2,
+      "paragraphs": [
+        "Empieza pasando el aspirador por la moqueta en ambas direcciones para retirar polvo suelto y levantar ligeramente el pelo antes de apoyar nada. Después extiende la base específica rug-to-carpet recortándola entre 3 y 5 cm más estrecha por cada lado respecto a la alfombra superior para que los bordes caigan con naturalidad sin levantarse.",
+        "Al apoyar la alfombra decorativa, hazlo desde el centro hacia afuera alisando con las manos como si pegaras una lámina protectora. Si la pieza venía muy apretada de fábrica, dale 48 horas con libros en las cuatro esquinas antes de anclarla definitivamente bajo una mesa de centro o el sofá."
+      ],
+      "callout": {
+        "label": "Regla estética de contraste textil",
+        "text": "Sobre una moqueta mullida queda mucho más equilibrada una alfombra de textura distinta (yute plano, kilim estructurado o persa de pelo bajo) que otro pelo largo idéntico, que suele crear efecto inestable tipo colchón."
+      }
+    },
+    {
+      "id": "que-hacer-en-moqueta-de-pelo-largo",
+      "heading": "Qué opciones quedan cuando la moqueta base es muy alta",
+      "level": 2,
+      "paragraphs": [
+        "Si tu piso tiene moqueta gruesa tipo felpa de más de 20 mm, ninguna cinta suave impedirá por completo el movimiento si la alfombra superior queda suelta en medio del salón. En esos casos lo más seguro consiste en elegir una alfombra grande de 200×300 cm con buen peso estructural y anclar al menos las patas delanteras de sofás, butacas o cama encima.",
+        "Para piezas pequeñas de pie de cama o pasillo, evita cintas con púas plásticas que puedan arrancar bucles en moquetas de lana y revisa periódicamente las esquinas para recolocarlas antes de que el borde doble hacia arriba.",
+        "Ten presente también la altura de apertura de las puertas interiores antes de superponer textiles: sumar una moqueta de 15 mm, una base específica de 4 mm y una alfombra decorativa de 10 mm eleva el suelo casi 3 cm, suficiente para frenar hojas de armario empotrado o puertas de dormitorio si no mides primero con cinta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las tiras antideslizantes de esquina con gel sirven sobre moqueta?",
+      "answer": "No. Las esquinas de gel lavable (tipo Gorilla Grip Corner Grippers) están diseñadas para adherirse por succión a superficies lisas y duras como parquet o baldosa; en contacto con fibras textiles pierden el agarre casi al instante."
+    },
+    {
+      "question": "¿Dejar una alfombra años encima de una moqueta la estropea?",
+      "answer": "No la rompe, pero sí puede generar una zona más aplastada y con el color algo más intenso que el resto de la habitación debido a la sombra frente a la luz solar. Conviene levantarla y aspirar debajo cada cierto tiempo."
+    },
+    {
+      "question": "¿Cómo saber hacia qué lado peina la moqueta de mi habitación?",
+      "answer": "Pasa la palma de la mano plana por la superficie: notarás un sentido suave donde se acuesta el pelo y el opuesto más áspero. Si puedes, coloca la alfombra con un buen peso en el extremo hacia el que tiende a desplazarse."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-mallas-antideslizantes-bajo-alfombra",
+    "mejores-cintas-tensores-esquinas-fijar-alfombras",
+    "gorilla-grip-felt-rubber-rug-pad-analisis"
+  ]
+}

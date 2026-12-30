@@ -1,0 +1,147 @@
+{
+  "id": 294,
+  "slug": "alfombras-exterior-bajo-lluvia-secan-rapido",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-exterior-oficina",
+  "title": "¿Se puede dejar una alfombra de exterior bajo la lluvia todo el año?",
+  "metaDescription": "Descubre si puedes dejar una alfombra de exterior bajo la lluvia todo el año: diferencias entre polipropileno y yute, secado real, moho y cuándo guardarla.",
+  "primaryKeyword": "alfombra exterior mojada lluvia",
+  "secondaryKeywords": [
+    "alfombra exterior mojada guía práctica",
+    "alfombra exterior mojada trucos casa",
+    "alfombras exterior oficina consejos",
+    "cuidados alfombra exterior mojada"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Todas las medidas terraza",
+    "material": "Polipropileno UV · PET · Polietileno",
+    "careOrBacking": "Hidrófuga · drenaje inferior"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1055,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, una alfombra de exterior 100 % polipropileno o polietileno reciclado con protección UV soporta la lluvia sin pudrirse ni deformarse. Sin embargo, dejarla fuera todo el año acorta su vida si hay charcos o heladas: tras varios días lluviosos conviene levantarla para ventilar el reverso y en climas húmedos guardarla seca en otoño.",
+  "products": [
+    {
+      "name": "Safavieh Courtyard / Veranda Exterior",
+      "badge": "Polipropileno UV lluvia",
+      "bestFor": "Patios descubiertos y balcones que reciben lluvia ocasional y sol directo todo el verano.",
+      "materialSpec": "100 % polipropileno tejido plano",
+      "careSpec": "Estabilizada UV · antimoho",
+      "priceRange": "79 – 210 €/$",
+      "keySpecs": ["No absorbe agua en núcleo", "Teñido resistente al sol"],
+      "pros": ["Recupera su aspecto tras chaparrones sin encoger ni abarquillar bordes"],
+      "cons": ["Si queda sobre madera húmeda sin elevar puede marcar el aceite de teca"],
+      "analysis": "A diferencia de las alfombras llamadas indoor/outdoor que incluyen algodón en el remallado, las series 100 % polipropileno toleran mejor los ciclos repetidos de mojado y secado.",
+      "queryES": "Safavieh Courtyard alfombra exterior impermeable",
+      "queryUS": "Safavieh Courtyard waterproof outdoor rug"
+    },
+    {
+      "name": "Unique Loom Outdoor / Estera PET",
+      "badge": "Esterilla drenaje rápido",
+      "bestFor": "Entornos costeros, piscinas y terrazas muy húmedas donde el agua debe cruzar en minutos.",
+      "materialSpec": "Polietileno/PET tubular trenzado",
+      "careSpec": "Drenaje abierto · secado exprés",
+      "priceRange": "39 – 89 €/$",
+      "keySpecs": ["Ultraligera", "Reversible"],
+      "pros": ["Seca en menos de dos horas al sol incluso tras tormentas fuertes"],
+      "cons": ["Tacto más plástico al caminar descalzo que una trama suave de salón"],
+      "analysis": "La elección más sensata cuando la alfombra va a vivir completamente descubierta frente a salpicaduras continuas de piscina o lluvia semanal.",
+      "queryES": "alfombra exterior plastico reciclado terraza impermeable",
+      "queryUS": "recycled plastic straw outdoor waterproof rug"
+    }
+  ],
+  "sections": [
+    {
+      "id": "impermeable-vs-hidrofuga-en-alfombras",
+      "heading": "Por qué una alfombra exterior no es impermeable sino hidrófuga",
+      "level": 2,
+      "paragraphs": [
+        "El marketing suele confundir términos al prometer alfombras impermeables. Ninguna alfombra textil tejida bloquea el agua como una lona de camión —y si lo hiciera, formaría un charco en el centro después de cada tormenta—. Lo que realmente poseen los modelos de exterior de calidad son fibras hidrófugas (polipropileno, poliéster PET reciclado o polipropileno tubular) que absorben menos del 0,1 % de agua por peso.",
+        "De este modo, la lluvia atraviesa la trama hacia el suelo inferior en lugar de hinchar los hilos. Eso evita que la pieza se vuelva pesada, se deforme o se pudra desde dentro, pero también significa que su velocidad real de secado depende de la inclinación y drenaje de tu terraza."
+      ]
+    },
+    {
+      "id": "que-pasa-si-llueve-segun-el-material",
+      "heading": "Comportamiento bajo lluvia y sol durante 12 meses según la fibra",
+      "level": 2,
+      "paragraphs": [
+        "Antes de decidir si la dejas fuera en invierno, comprueba el material exacto de la etiqueta y del ribete lateral: muchas alfombras supuestamente aptas para exterior fallan precisamente porque el hilo del borde es algodón o viscosa."
+      ],
+      "table": {
+        "headers": ["Material", "¿Resiste lluvia frecuente?", "Secado tras tormenta", "Riesgo de moho inferior", "¿Dejar todo el año?"],
+        "rows": [
+          ["Polipropileno UV 100 %", "Sí (excelente)", "3 – 8 horas (ventilada)", "Bajo-medio si hay charco", "Sí en climas templados"],
+          ["Estera plástico PET / PP", "Sí (máximo drenaje)", "1 – 3 horas", "Muy bajo", "Sí (ideal piscina / costa)"],
+          ["Poliéster outdoor grueso", "Sí, pero tarda más", "8 – 24 horas", "Medio en zonas sombrías", "Mejor guardar en invierno"],
+          ["Yute / Sisal / Algodón", "No (se pudre y encoge)", "Días (retiene agua)", "Altísimo (mancha negra)", "No (solo porche cubierto)"]
+        ]
+      }
+    },
+    {
+      "id": "el-peligro-para-el-suelo-de-la-terraza",
+      "heading": "El problema olvidado: el suelo que está debajo de la alfombra",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el polipropileno sobreviva sin problemas a semanas de lluvia, el material de tu terraza puede sufrir consecuencias silenciosas. En pavimentos de madera natural (ipe, teca, pino tratado) o composite poroso, la humedad atrapada entre el reverso textil y la tabla frena la evaporación normal, oscurece la superficie en forma de rectángulo y acelera el crecimiento de verdín resbaladizo.",
+        "Algo similar ocurre en terrazas con poco desnivel sobre porcelánico rugoso: las hojas muertas arrastradas por la lluvia se pudren bajo la alfombra formando una película orgánica oscura que puede teñir las juntas de cemento. Si llueve de forma intermitente durante más de cuatro días seguidos, apoya la mitad de la alfombra sobre una silla o barandilla durante una tarde seca para romper esa cámara húmeda."
+      ],
+      "callout": {
+        "label": "Factor hielo en invierno",
+        "text": "En zonas con heladas nocturnas frecuentes (temperaturas bajo 0 °C), el agua retenida en la trama se congela y vuelve rígidas las fibras sintéticas; pisar una alfombra congelada puede quebrar el trenzado o agrietar el remallado del borde."
+      }
+    },
+    {
+      "id": "degradacion-uv-y-clima-de-tu-zona",
+      "heading": "Lluvia vs radiación UV: qué envejece antes una alfombra exterior",
+      "level": 2,
+      "paragraphs": [
+        "Curiosamente, la lluvia limpia suele dañar menos que el sol abrasador y el polen pegajoso. Una alfombra de exterior dejada en la terraza doce meses recibe el doble de radiación ultravioleta anual: aunque incorpore aditivos estabilizadores UV, los colores oscuros (antracita, azul marino, terracota intensa) acaban aclarándose notablemente entre el segundo y cuarto verano.",
+        "Guardar la pieza entre noviembre y marzo en zonas frías o muy lluviosas —bien limpia, seca y enrollada con el pelo hacia dentro— duplica fácilmente su vida útil estética y ahorra una limpieza profunda de primavera cargada de musgo."
+      ]
+    },
+    {
+      "id": "trucos-acelerar-drenaje-terraza",
+      "heading": "Cómo mejorar el secado si vives en una zona lluviosa o costera",
+      "level": 2,
+      "paragraphs": [
+        "Si tu patio o balcón no tiene cubierta pero disfrutas igualmente del espacio gran parte del año, pequeños ajustes de colocación reducen casi a cero el olor a humedad."
+      ],
+      "bullets": [
+        "Elige alfombras tejidas planas (sin pelo alto) y sin respaldo engomado: la goma retiene charcos por debajo y se descompone con el sol.",
+        "Añade una rejilla o malla de drenaje abierta de caucho fino bajo la alfombra en suelos planos sin pendiente para que circule aire continuo.",
+        "Evita apoyar macetas de barro directamente encima del tejido húmedo: la combinación de arcilla, abono y sombra deja anillos de moho permanentes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las alfombras de exterior encogen cuando se mojan bajo la lluvia?",
+      "answer": "Las de polipropileno 100 % o polietileno reciclado no encogen ni pierden medida al mojarse porque son fibras termoplásticas sin absorción celular. Solo encogen o se ondulan aquellas que mezclan algodón, yute o viscosa en la urdimbre."
+    },
+    {
+      "question": "¿Qué hago si tras una semana de lluvia la alfombra exterior huele a moho?",
+      "answer": "Déjala secar primero al aire sobre una barandilla. Después lávala con manguera aplicando agua con vinagre blanco de limpieza (1:4) o limpiador con oxígeno activo por ambas caras, aclara muy bien y sécala por completo al sol y brisa antes de devolverla al suelo."
+    },
+    {
+      "question": "¿Cómo se debe guardar una alfombra de exterior en invierno?",
+      "answer": "Nunca la guardes doblada ni húmeda. Lávala, verifica durante 24 horas que está completamente seca al tacto, enróllala en forma de cilindro (no con dobleces marcados) con la cara decorativa hacia dentro y envuélvela en tela transpirable o funda no hermética en un trastero seco."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-exterior-impermeables-terraza-jardin",
+    "mejores-alfombras-protectoras-silla-oficina-parquet",
+    "safavieh-courtyard-cy6258-exterior-analisis"
+  ]
+}

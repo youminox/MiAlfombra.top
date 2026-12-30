@@ -1,0 +1,139 @@
+{
+  "id": 353,
+  "slug": "como-desinfectar-alfombra-tras-vomito-o-accidente",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "limpieza-cuidado-alfombras",
+  "title": "Protocolo higiénico paso a paso para limpiar vómito en alfombras",
+  "metaDescription": "Protocolo higiénico paso a paso para limpiar y desinfectar vómito de mascota o accidente en alfombra: retirada, enzimático, extracción y secado rápido.",
+  "primaryKeyword": "limpiar vómito mascota alfombra",
+  "secondaryKeywords": [
+    "limpiar vómito mascota guía práctica",
+    "limpiar vómito mascota trucos casa",
+    "limpieza cuidado alfombras consejos",
+    "cuidados limpiar vómito mascota"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Tratamiento localizado en cualquier formato",
+    "material": "Alfombras sintéticas, algodón y lana (pH neutro)",
+    "careOrBacking": "Enzimas + agua fría · Nunca frotar ni calor"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 967,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para limpiar vómito de mascota en una alfombra sin dejar cerco ni olor, retira primero el sólido con espátula o cartón sin presionar, absorbe el líquido con papel seco y aplica un limpiador enzimático específico dejándolo actuar según etiqueta. Aclara siempre con agua fría a toques o lava-aspiradora y seca rápido con ventilador evitando calor o lejía.",
+  "products": [
+    {
+      "name": "Nature's Miracle Limpiador Enzimático Avanzado",
+      "badge": "Descomposición biológica total",
+      "bestFor": "Vómito, orina y accidentes orgánicos de perros y gatos con olor persistente en fibras textiles.",
+      "materialSpec": "Fórmula bioenzimática sin cloro",
+      "careSpec": "Saturar la mancha 10–15 min y absorber sin frotar",
+      "priceRange": "14 – 29 €/$",
+      "keySpecs": ["Degrada proteínas y ácidos", "Apto para mascotas al secar", "Evita re-marcaje olfativo"],
+      "pros": ["Elimina el olor real que los sprays perfumados solo tapan", "Actúa sobre el pigmento de la bilis cuando se aplica pronto"],
+      "cons": ["No mezclar jamás con lejía o vinagre al mismo tiempo porque inactiva las enzimas"],
+      "analysis": "La bilis y las proteínas digeridas exigen acción enzimática para romperse a nivel molecular; este producto evita que el perro o gato vuelva a detectar rastro olfativo días después.",
+      "queryES": "limpiador enzimatico mascotas alfombra vomito orina",
+      "queryUS": "Nature's Miracle enzymatic stain odor remover"
+    },
+    {
+      "name": "BISSELL SpotClean Pet Pro / Portable",
+      "badge": "Extracción profunda higiénica",
+      "bestFor": "Hogares con mascotas o niños donde conviene extraer la humedad sucia del fondo del nudo.",
+      "materialSpec": "Lava-aspiradora portátil inyección-extracción",
+      "careSpec": "Solo agua fría/tibia + fórmula baja espuma",
+      "priceRange": "139 – 249 €/$",
+      "keySpecs": ["Manguera independiente", "Depósitos separados limpio/sucio", "Boquilla especial manchas"],
+      "pros": ["Arranca residuos ácidos de la base del tejido evitando cercos amarillos", "Reduce el tiempo de secado frente a trapos manuales"],
+      "cons": ["No sustituye al lavado previo de enzimas si el olor penetró al fieltro inferior"],
+      "analysis": "Tras dejar actuar las enzimas, aspirar el residuo diluido con boquilla de extracción deja la alfombra verdaderamente higienizada hasta la raíz.",
+      "queryES": "BISSELL SpotClean limpia alfombras mascotas",
+      "queryUS": "BISSELL SpotClean portable carpet cleaner pets"
+    }
+  ],
+  "sections": [
+    {
+      "id": "primeros-5-minutos-protocolo",
+      "heading": "Los primeros cinco minutos: por qué el orden importa tanto",
+      "level": 2,
+      "paragraphs": [
+        "El vómito combina humedad, ácidos gástricos, pigmentos de bilis (a menudo amarillentos o verdosos) y proteínas alimentarias. Si actúas frotando con una bayeta mojada en agua caliente, fijas las proteínas al núcleo de la fibra igual que se coagula una clara de huevo y extiendes el halo hacia zonas limpias.",
+        "Con guantes desechables, levanta primero cualquier resto sólido deslizando una espátula plana de silicona o un cartón rígido de fuera hacia dentro. Después coloca capas gruesas de papel absorbente presionando suavemente hacia abajo para extraer todo el líquido libre; cambia el papel hasta que deje de salir húmedo."
+      ],
+      "bullets": [
+        "Trabaja siempre desde el borde exterior hacia el centro para no agrandar la mancha.",
+        "Usa exclusivamente agua fría o templada muy suave; el agua caliente sella el tinte y el olor.",
+        "Revisa si el líquido traspasó al reverso o a la base de fieltro inferior antes de dar la limpieza por terminada."
+      ]
+    },
+    {
+      "id": "tratamiento-por-fibra",
+      "heading": "Qué producto usar según el tipo de alfombra sin dañar el color",
+      "level": 2,
+      "paragraphs": [
+        "El ácido del vómito puede alterar tintes delicados si se combina además con blanqueadores agresivos. Sigue la recomendación segura para tu material."
+      ],
+      "table": {
+        "headers": ["Material de alfombra", "Limpiador seguro", "Qué evitar", "Tiempo secado"],
+        "rows": [
+          ["Poliéster / Polipropileno", "Enzimático + aclarado frío / Oxy suave", "Lejía pura y agua hirviendo", "3 – 6 horas con aire"],
+          ["Algodón lavable", "Enzimático puntual y luego lavadora 30 °C", "Secadora caliente antes de salir mancha", "8 – 12 horas extendida"],
+          ["Lana natural / Persa", "Agua fría + jabón neutro lana o pH neutro", "Enzimas proteolíticas fuertes y amoniaco", "6 – 12 horas ventilada"],
+          ["Yute / Sisal / Viscosa", "Retirada seca + espuma seca mínima", "Empapar con agua abundante", "2 – 4 horas con ventilador"]
+        ]
+      }
+    },
+    {
+      "id": "desinfeccion-y-eliminacion-de-olor",
+      "heading": "Cómo desinfectar y eliminar el olor residual sin arruinar el tejido",
+      "level": 2,
+      "paragraphs": [
+        "Una vez absorbido el grueso, pulveriza generosamente el limpiador enzimático específico (en fibras sintéticas y algodón) cubriendo ligeramente más allá del borde visible del accidente. Déjalo actuar de diez a quince minutos sin frotar para que las enzimas descompongan proteínas y grasas responsables del mal olor.",
+        "Acto seguido, aclara humedeciendo con agua fría limpia y absorbiendo con toallas blancas o pasando una lava-aspiradora en modo succión. Si el accidente fue sobre una alfombra de lana natural, prescinde de productos enzimáticos intensos —algunas enzimas diseñadas para digerir proteínas pueden debilitar a largo plazo la queratina de la lana— y opta por jabón neutro específico diluido seguido de un enjuague muy ligero."
+      ],
+      "callout": {
+        "label": "Nunca mezcles vinagre, bicarbonato ni lejía con enzimas",
+        "text": "El vinagre y el cloro alteran el pH y destruyen la eficacia de los limpiadores enzimáticos. Si decides usar bicarbonato seco para olor final, espolvoréalo únicamente cuando el tejido ya esté completamente seco."
+      }
+    },
+    {
+      "id": "secado-y-cercos-amarillos",
+      "heading": "Cómo acelerar el secado para evitar moho y cercos amarillos",
+      "level": 2,
+      "paragraphs": [
+        "Los cercos amarillentos que aparecen al día siguiente suelen tener dos causas: restos de bilis sin aclarar o humedad que sube por capilaridad desde el reverso sucio mientras seca demasiado despacio. Para impedirlo, coloca una toalla seca doblada encima con un libro pesado durante media hora al finalizar y apunta un ventilador oscilante hacia la zona.",
+        "Si la mancha alcanzó una tarima de madera bajo la alfombra, levanta esa esquina apoyando una cuña o botella limpia para que el aire corra también por debajo hasta confirmar sequedad total en ambos planos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El agua oxigenada sirve para quitar manchas amarillas de vómito?",
+      "answer": "En alfombras sintéticas blancas o muy claras puede ayudar diluida al 3%, pero siempre conviene probar en una esquina oculta porque puede decolorar tintes oscuros, algodón teñido o lana natural."
+    },
+    {
+      "question": "¿Cómo quitar el olor ácido si ya se secó hace días?",
+      "answer": "Humedece de nuevo suavemente la zona con limpiador enzimático frío, cubre con un paño húmedo para evitar que se evapore demasiado rápido durante 20 minutos, extrae todo con paño blanco o lava-aspiradora y seca con ventilador."
+    },
+    {
+      "question": "¿Es seguro usar desinfectante tipo alcohol o spray bactericida sobre la alfombra?",
+      "answer": "El alcohol puede resecar adhesivos de base y fijar ciertos pigmentos de comida. Para higiene doméstica en presencia de mascotas es más eficaz y seguro el binomio enzimas más extracción con agua fría."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-aspiradoras-lava-alfombras-tapicerias",
+    "mejores-quitamanchas-limpiadores-enzimaticos-alfombras",
+    "bissell-spotclean-hydrosteam-3700n-analisis-opiniones"
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "id": 6,
+  "slug": "lorena-canals-kitchen-tiles-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "alfombras-lavables",
+  "title": "Lorena Canals Kitchen Tiles: análisis para cocina y paso",
+  "metaDescription": "Análisis de Lorena Canals Kitchen Tiles: medidas en cm y pies, 97% algodón RugCycled, lavado a 30 °C, pros, contras y frente a Vilber y Lahome.",
+  "primaryKeyword": "Lorena Canals Kitchen Tiles",
+  "secondaryKeywords": [
+    "Lorena Canals Kitchen opiniones",
+    "Lorena Canals Kitchen Tiles amazon",
+    "alfombras lavables comparativa",
+    "medidas Lorena Canals Kitchen"
+  ],
+  "searchIntentSummary": "Análisis individual profundo de modelo concreto de Amazon con ficha técnica, pros/contras y alternativas.",
+  "amazonBrandsModels": [
+    "Lorena Canals Kitchen Tiles",
+    "Vilber Vinílica",
+    "Lahome Runner"
+  ],
+  "rugSpecBadge": {
+    "dimensionsRange": "90×130 a 200×300 cm (3'×4'3\" – 6'7\"×9'10\")",
+    "material": "97% algodón, 3% otras fibras · Base RugCycled",
+    "pileHeightMm": "12,5 mm (0,49\") aprox.",
+    "careOrBacking": "Lavadora 30 °C · Sin látex · Hecha a mano"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "7 min de lectura",
+  "wordCount": 1466,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Lorena Canals Kitchen Tiles lleva el estilo de baldosa hidráulica en damero a una alfombra de algodón lavable (97% algodón y base RugCycled). Funciona bien en cocinas secas con isla, zonas de desayuno y pasos amplios donde buscas calidez descalza y lavado doméstico a 30 °C. Junto al fregadero o fogones con grasa frecuente, una Vilber Vinílica o un pasillo Lahome resultan más rápidos de limpiar.",
+  "comparisonTable": {
+    "caption": "Lorena Canals Kitchen Tiles frente a opciones vinílicas y sintéticas.",
+    "headers": [
+      "Modelo",
+      "Material principal",
+      "Espesor",
+      "Limpieza real",
+      "Estabilidad",
+      "Rango"
+    ],
+    "rows": [
+      [
+        "Lorena Canals Kitchen Tiles",
+        "97% algodón + RugCycled",
+        "12,5 mm",
+        "Lavadora 30 °C",
+        "Añadir malla",
+        "119 – 349 €/$"
+      ],
+      [
+        "Vilber Vinílica",
+        "PVC sintético trenzado",
+        "2 – 3 mm",
+        "Bayeta y fregona",
+        "Antideslizante",
+        "35 – 95 €/$"
+      ],
+      [
+        "Lahome Runner",
+        "Poliéster / chenilla",
+        "6 – 8 mm",
+        "Lavadora en frío",
+        "Base TPR",
+        "32 – 75 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lorena Canals Kitchen Tiles",
+      "badge": "Modelo analizado",
+      "bestFor": "Cocinas abiertas nórdicas, offices, comedores familiares y cuartos infantiles que quieren damero textil lavable.",
+      "dimensionsSpec": "90×130 (3'×4'3\"), 120×160 (4'×5'3\"), 140×200 (4'7\"×6'7\"), 170×240 y 200×300 cm",
+      "materialSpec": "97% algodón, 3% otras fibras sobre base reciclada RugCycled",
+      "pileSpec": "12,5 mm (0,49\") · juntas en lona vista",
+      "careSpec": "Lavadora máx. 30 °C · Sin secadora ni suavizante",
+      "priceRange": "119 – 349 €/$",
+      "keySpecs": [
+        "Tejida a mano con tintes no tóxicos",
+        "Certificaciones ISO 9001, 14001 y 45001",
+        "Peso aprox. 4 kg en 120×160 cm",
+        "Colores: Dark Grey, Toffee, Blue Sage y Rose"
+      ],
+      "pros": [
+        "Calidez térmica y acústica superior frente al vinilo frío",
+        "El damero con lona vista disimula polvo mejor que el blanco liso",
+        "Sin látex trasero que se cuartee en la lavadora"
+      ],
+      "cons": [
+        "Absorbe tomate, vino o aceite si no se seca al instante",
+        "Requiere malla antideslizante en gres pulido o tarima"
+      ],
+      "analysis": "Kitchen Tiles no pretende sustituir un tapete impermeable bajo los fogones, sino aportar un guiño retro en cocinas abiertas, oficinas domésticas y pasos luminosos. El contraste entre el pelo teñido y las juntas de lona ofrece relieve real bajo la pisada. En 120×160 cm ronda los 4 kg, cabiendo sin problemas en lavadoras de 7 a 8 kg.",
+      "queryES": "Lorena Canals Kitchen Tiles alfombra lavable",
+      "queryUS": "Lorena Canals Kitchen Tiles washable cotton rug"
+    },
+    {
+      "name": "Vilber Vinílica",
+      "badge": "Mejor para fregadero y fogones",
+      "bestFor": "Zonas húmedas frente a la encimera con grasa, café o agua a diario.",
+      "dimensionsSpec": "50×120, 60×180 y 100×200 cm",
+      "materialSpec": "Vinilo PVC multicapa impreso",
+      "pileSpec": "2 – 3 mm plana",
+      "careSpec": "Fregona húmeda o bayeta con jabón neutro",
+      "priceRange": "35 – 95 €/$",
+      "keySpecs": [
+        "Impermeable al 100%",
+        "Apta para robots aspiradores",
+        "Borde termosellado"
+      ],
+      "pros": [
+        "Aceite y salsas salen en segundos sin cerco",
+        "Adherencia plana desde el primer día"
+      ],
+      "cons": [
+        "Tacto sintético frío sin abrigo textil",
+        "Se marca con patas metálicas sin fieltro"
+      ],
+      "analysis": "Para proteger la franja exacta de trabajo bajo la campana extractora o el lavavajillas, Vilber evita decenas de ciclos de lavadora al año aunque no iguale el encanto textil del algodón.",
+      "queryES": "Vilber alfombra vinilica cocina antideslizante",
+      "queryUS": "Vilber vinyl kitchen runner rug"
+    },
+    {
+      "name": "Lahome Runner",
+      "badge": "Alternativa económica lavable",
+      "bestFor": "Pasillos largos de tránsito alto que buscan lavarse en máquina con base adherente.",
+      "dimensionsSpec": "60×180 cm (2'×6') y 60×240 cm (2'×8')",
+      "materialSpec": "Microfibra de poliéster chenilla",
+      "pileSpec": "6 – 8 mm perfil bajo",
+      "careSpec": "Lavadora en frío + aspirado robótico",
+      "priceRange": "32 – 75 €/$",
+      "keySpecs": [
+        "Reverso TPR de fábrica",
+        "Secado rápido en interior",
+        "Cero pelusa inicial"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad e incluye antideslizante",
+        "Repele líquidos breves antes de calar"
+      ],
+      "cons": [
+        "Acabado impreso menos orgánico que el tuftado",
+        "Base TPR sensible al agua caliente"
+      ],
+      "analysis": "Lahome cubre el formato estrecho de pasillo que Kitchen Tiles no ofrece. Ideal si buscas un corredor económico que entre cada mes en la lavadora sin pelusa.",
+      "queryES": "Lahome alfombra pasillo lavable antideslizante",
+      "queryUS": "Lahome washable kitchen runner rug"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-y-colores-damero",
+      "heading": "Construcción artesanal, juntas vistas y comportamiento de la paleta",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de las alfombras planas estampadas que copian baldosas cerámicas con tinta superficial, la Kitchen Tiles utiliza una técnica de tuftado manual que deja ver la base cruda RugCycled entre cada cuadro. Esa hendidura de apenas unos milímetros produce una geometría tridimensional muy agradable a la vista y da un relieve suave cuando se camina en calcetines por la mañana.",
+        "La firma sustituyó parte de la base virgen por recortes textiles propios reciclados sin añadir látex ni colas rígidas. Eso la convierte en una pieza ligera en formatos pequeños y sumamente maleable para doblar. Entre sus colores habituales, Dark Grey aguanta mejor las marcas de paso cotidiano, mientras Toffee y Blue Sage aportan luz en cocinas con muebles blancos o madera de abedul."
+      ],
+      "bullets": [
+        "90×130 cm y 120×160 cm encajan en tambores de 7 kg sin comprimir el tejido.",
+        "140×200 cm funciona bien bajo mesas de desayuno pequeñas y exige 8–9 kg reales.",
+        "170×240 cm y 200×300 cm requieren lavandería industrial de 14 a 18 kg si quieres aclarado completo."
+      ]
+    },
+    {
+      "id": "prueba-practica-en-cocina-y-paso",
+      "heading": "¿Aguanta realmente el día a día de una cocina o un pasillo?",
+      "level": 2,
+      "paragraphs": [
+        "Conviene ser honestos con las limitaciones del algodón absorbente. En la zona de café, debajo de una mesa de comer informal o delante de una bancada de almacenaje, la Kitchen Tiles ofrece confort sobresaliente y se sacude de migas con facilidad. Sin embargo, si fríes a diario en una cocina sin campana potente o colocas la talla de 90×130 cm pegada al fregadero, las gotas de grasa se filtrarán entre las hebras y obligarán a frotar con jabón neutro antes de lavarla.",
+        "En pasillos de tránsito intenso el punto crítico no es la resistencia de la costura, sino el deslizamiento sobre cerámica esmaltada o tarima flotante. Al carecer de goma trasera, caminar rápido con zapatillas hace que las esquinas se desplacen si no instalas una malla recortable de caucho o PVC transpirable debajo."
+      ]
+    },
+    {
+      "id": "tabla-tallas-lavadora-y-estancias",
+      "heading": "Qué talla elegir según la estancia y capacidad de tu lavadora",
+      "level": 2,
+      "paragraphs": [
+        "Antes de decidir entre los cinco tamaños de la colección, comprueba tanto el hueco libre delante de las puertas bajas como los kilos de carga frontal de tu máquina. Un algodón grueso empapado duplica su peso en el aclarado."
+      ],
+      "table": {
+        "headers": [
+          "Medida (cm)",
+          "Equivalencia (pies)",
+          "Uso recomendado",
+          "Lavadora mínima"
+        ],
+        "rows": [
+          [
+            "90×130 cm",
+            "3'×4'3\"",
+            "Pie de fregadero seco, entrada pequeña o despensa",
+            "6 – 7 kg"
+          ],
+          [
+            "120×160 cm",
+            "4'×5'3\"",
+            "Zona de desayuno, cuarto infantil o isla compacta",
+            "7 – 8 kg"
+          ],
+          [
+            "140×200 cm",
+            "4'7\"×6'7\"",
+            "Comedor de 4 sillas o cocina abierta al salón",
+            "8 – 9 kg"
+          ],
+          [
+            "170×240 cm",
+            "5'7\"×7'10\"",
+            "Salón medio o zona de comedor familiar",
+            "12 – 14 kg (autoservicio)"
+          ],
+          [
+            "200×300 cm",
+            "6'7\"×9'10\"",
+            "Salón amplio de planta abierta",
+            "16 – 18 kg (autoservicio)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuidados-lavado-y-pelusa",
+      "heading": "Lavado sin encogimiento y cómo manejar la pelusa inicial",
+      "level": 2,
+      "paragraphs": [
+        "Después de desembalar la pieza, extiéndela en plano entre 48 y 72 horas para que el pelo de 12,5 mm recupere altura. Igual que ocurre en otras referencias de Lorena Canals hechas a mano, las primeras semanas liberará pelusa fina de algodón suelto. Barrerla una vez por semana con cepillo suave o aspirar sin rodillo batidor acelera el asentamiento sin arrancar nudos.",
+        "Para lavarla, utiliza agua fría o máximo 30 °C, jabón líquido delicado en media dosis y centrifugado bajo (400 a 600 rpm). Prescinde siempre del suavizante y de la secadora caliente, pues el calor directo encoge el algodón alrededor de un 3% y altera el tono de los tintes naturales. El secado ideal se realiza en horizontal sobre un tendedero ancho a la sombra."
+      ],
+      "callout": {
+        "label": "Consejo rápido frente a salpicaduras",
+        "text": "Si cae café o salsa de tomate sobre un cuadro claro, absorbe primero con papel de cocina sin frotar, humedece con agua fría y aplica una gota de jabón de Marsella o neutro antes de mandarla a la lavadora."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: ¿cuándo elegir Lorena Canals Kitchen Tiles?",
+    "paragraphs": [
+      "La Kitchen Tiles brilla cuando buscas romper la frialdad de una cocina blanca o de un office moderno con un textil auténtico, acogedor y responsable en materiales. Su construcción en algodón casi puro sobre base RugCycled ofrece una durabilidad mecánica notable y permite olvidarse de tintorerías en las medidas pequeñas y medianas.",
+      "Solo recomendamos mirar otra alternativa si priorizas impermeabilidad absoluta junto al aceite y el agua —en ese caso elige Vilber Vinílica— o si necesitas un pasillo estrecho económico con base antideslizante ya cosida, terreno donde Lahome Runner resulta más práctico y barato."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede colocar Lorena Canals Kitchen Tiles justo delante de los fogones?",
+      "answer": "Se puede, aunque no es su ubicación más práctica. El algodón absorbe grasa y salsas con rapidez; conviene colocarla en zonas más limpias como la isla, la mesa de desayuno o la salida hacia el salón, o asumir lavados frecuentes."
+    },
+    {
+      "question": "¿Pasa bien el robot aspirador por encima del borde de 12,5 mm?",
+      "answer": "Los robots actuales superan los 12,5 mm si la alfombra está bien fijada con malla antideslizante. Desactiva o vigila la succión turbo si notas que intenta levantar una esquina suelta."
+    },
+    {
+      "question": "¿Es normal que se note diferente grosor entre los cuadros y las líneas?",
+      "answer": "Sí. Las líneas que imitan las juntas de baldosa dejan al descubierto la base tejida RugCycled, creando ese efecto hundido intencionado que da realismo al patrón geométrico."
+    },
+    {
+      "question": "¿Cuánto tarda en secarse una talla de 120×160 cm después de lavarla?",
+      "answer": "Con centrifugado suave y secado en horizontal en un cuarto ventilado, tarda entre 18 y 30 horas en invierno y menos de un día completo en verano a la sombra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-lavables-lavadora-calidad-precio",
+    "mejores-alfombras-lavables-mascotas-perros-gatos",
+    "lorena-canals-bereber-criss-cross-analisis-opiniones"
+  ]
+}

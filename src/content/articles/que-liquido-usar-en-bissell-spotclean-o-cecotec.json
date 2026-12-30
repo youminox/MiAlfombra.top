@@ -1,0 +1,140 @@
+{
+  "id": 352,
+  "slug": "que-liquido-usar-en-bissell-spotclean-o-cecotec",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "limpieza-cuidado-alfombras",
+  "title": "Qué jabón o fórmula usar en lava-aspiradoras sin saturar de espuma",
+  "metaDescription": "Aprende qué jabón o fórmula usar en lava-aspiradoras BISSELL SpotClean o Cecotec sin exceso de espuma: dosis exactas, mezclas seguras y qué evitar.",
+  "primaryKeyword": "líquido detergente lava-aspiradora",
+  "secondaryKeywords": [
+    "líquido detergente lava-aspiradora guía práctica",
+    "líquido detergente lava-aspiradora trucos casa",
+    "limpieza cuidado alfombras consejos",
+    "cuidados líquido detergente lava-aspiradora"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Compatible con depósitos 0,8 – 3 L",
+    "material": "Fórmulas de baja espuma para inyección-extracción",
+    "careOrBacking": "Dilución precisa · Sin lejía ni lavavajillas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 981,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En una lava-aspiradora como BISSELL SpotClean o Cecotec Conga PopStar debes usar únicamente fórmulas específicas de baja espuma para limpieza por inyección-extracción, diluidas según la marca del depósito. Nunca añadas jabón lavavajillas, detergente de lavadora ni suavizante, porque generan espuma excesiva que obstruye sensores, ahoga el motor y deja residuos pegajosos en la alfombra.",
+  "products": [
+    {
+      "name": "BISSELL Wash & Protect Pro (Fórmula baja espuma)",
+      "badge": "Fórmula oficial versátil",
+      "bestFor": "Limpieza profunda de alfombras sintéticas, tapicerías de sofá y manchas domésticas frecuentes.",
+      "materialSpec": "Concentrado tensioactivo no iónico de baja espuma",
+      "careSpec": "60 ml por cada litro de agua tibia (seguir marca)",
+      "priceRange": "15 – 28 €/$ (1 – 1,5 L)",
+      "keySpecs": ["Apta para SpotClean y ProHeat", "Escudo antimanchas ligero", "Segura para mascotas al secar"],
+      "pros": ["No satura el depósito de agua sucia ni bloquea la boya", "Deja la fibra suelta sin tacto rígido"],
+      "cons": ["No sustituye a un limpiador enzimático específico en orina antigua"],
+      "analysis": "Su composición evita los polímeros jabonosos que retienen polvo después del secado, facilitando la extracción rápida en una o dos pasadas en seco con la boquilla transparente.",
+      "queryES": "BISSELL Wash and Protect liquido lava aspiradora",
+      "queryUS": "BISSELL Wash and Protect Pro carpet formula"
+    },
+    {
+      "name": "BISSELL Spot & Stain + Oxy (Quita manchas)",
+      "badge": "Refuerzo con oxígeno activo",
+      "bestFor": "Manchas recientes de café, vino tinto, barro y marcas orgánicas en alfombras resistentes.",
+      "materialSpec": "Solución con oxígeno activo sin cloro y baja espuma",
+      "careSpec": "Aplicar diluida o en dosis para máquinas portátiles",
+      "priceRange": "12 – 22 €/$",
+      "keySpecs": ["Formato portátil SpotClean", "Olor limpio suave", "Sin blanqueadores clorados"],
+      "pros": ["Acelera la disolución de pigmentos oscuros sin frotado agresivo", "Fácil aclarado con agua limpia"],
+      "cons": ["No recomendada en alfombras de lana natural delicada o seda sin prueba previa"],
+      "analysis": "Cuando una mancha localizada lleva horas seca, este tipo de fórmula oxigenada actúa sobre el pigmento orgánico evitando repetir diez veces la pulverización y saturar el respaldo de la alfombra.",
+      "queryES": "BISSELL Spot Stain Oxy liquido alfombras",
+      "queryUS": "BISSELL Spot and Stain Oxy formula"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-la-espuma-dana-la-maquina",
+      "heading": "Qué sucede dentro de tu lava-aspiradora si usas jabón equivocado",
+      "level": 2,
+      "paragraphs": [
+        "Las máquinas portátiles de inyección-extracción pulverizan una mezcla jabonosa ligera y la succionan al instante hacia un depósito de agua sucia controlado por una boya mecánica. Si llenas el tanque con lavavajillas concentrado o detergente de lavadora, la turbulencia del aire convierte el líquido en espuma densa en cuestión de segundos.",
+        "Esa espuma engaña a la boya flotante haciendo que la máquina corte la succión antes de tiempo, o peor aún, atraviesa los filtros e inunda la turbina del motor. En la alfombra el resultado tampoco mejora: los restos jabonosos se secan como una película pegajosa que atrapa polvo y vuelve a oscurecer la misma mancha en menos de una semana."
+      ],
+      "bullets": [
+        "No mezcles productos distintos dentro del mismo tanque; algunas reacciones anulan la espuma controlada.",
+        "Comprueba la temperatura máxima indicada por el fabricante (habitualmente agua tibia de 40 a 50 °C, nunca hirviendo).",
+        "Enjuaga ambos depósitos con agua limpia al acabar para evitar que el jabón se cristalice en los conductos."
+      ]
+    },
+    {
+      "id": "comparativa-liquidos-compatibles",
+      "heading": "Qué fórmulas funcionan y cuáles conviene descartar",
+      "level": 2,
+      "paragraphs": [
+        "La compatibilidad química depende tanto del cabezal de la máquina como de la fibra de la alfombra. Esta tabla resume qué echar en el depósito y qué dejar fuera de la recarga."
+      ],
+      "table": {
+        "headers": ["Producto o mezcla", "¿Apto en tanque?", "Nivel de espuma", "Nota de uso y seguridad"],
+        "rows": [
+          ["Fórmula oficial baja espuma (BISSELL / Kärcher)", "Sí", "Muy bajo", "Dosis exacta según marca del tanque"],
+          ["Limpiador enzimático compatible máquinas", "Sí (si lo indica)", "Bajo", "Ideal para olores de mascotas y vómito"],
+          ["Agua tibia + vinagre blanco (10% max)", "Uso puntual", "Nulo", "Solo aclarado final; no usar en piezas con cal"],
+          ["Lavavajillas manual (Fairy, Dawn, etc.)", "No", "Extremo", "Riesgo de saturar motor y residuo pegajoso"],
+          ["Lejía, amoniaco o alcohol puro", "No", "Bajo pero corrosivo", "Daña juntas de goma y destiñe tintes"]
+        ]
+      }
+    },
+    {
+      "id": "truco-pretratamiento-y-aclarado",
+      "heading": "Técnica de dos fases: menos jabón y mejores resultados en la alfombra",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios vierten el doble de detergente creyendo que limpiará más rápido. La estrategia profesional es justamente la opuesta: pulveriza un spray pretratamiento adecuado sobre la mancha, déjalo actuar cinco minutos sin saturar el respaldo, y usa el depósito de tu máquina únicamente con agua tibia limpia (o media dosis de fórmula) para extraer todo.",
+        "Realizar una última pasada de succión sin apretar el gatillo resulta igual de importante que el lavado. Así eliminas restos de detergente y acortas el tiempo de secado a unas pocas horas evitando olores húmedos."
+      ],
+      "callout": {
+        "label": "Qué hacer si accidentalmente aparece espuma en el depósito",
+        "text": "Apaga la máquina al instante, vacía el depósito sucio y añade un chorrito de agua fría o unas gotas de antiespumante específico de extracción. Deja secar el filtro de esponja fuera antes de reanudar."
+      }
+    },
+    {
+      "id": "cuidados-segun-fibra",
+      "heading": "Precauciones con alfombras de lana, viscosa o marcas como Cecotec",
+      "level": 2,
+      "paragraphs": [
+        "En modelos Cecotec Conga PopStar o Kärcher Puzzi se aplican idénticas reglas hidráulicas que en BISSELL: la marca comercial del líquido importa menos que la certificación expresa de baja espuma y pH neutro. Si limpias una alfombra de lana natural, evita oxígeno activo o enzimas agresivas y opta exclusivamente por champú neutro apto para lana probado antes en una esquina oculta.",
+        "En alfombras de viscosa o seda artificial nunca uses máquinas de agua caliente porque la humedad ablanda y amarillea la fibra. Si no conoces la composición exacta, consulta la etiqueta trasera antes de pulverizar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Pierdo la garantía de BISSELL o Cecotec si uso detergente de otra marca?",
+      "answer": "Algunas marcas recomiendan sus propias fórmulas en el manual, aunque los fallos suelen asociarse a espuma excesiva, disolventes o arena aspirada. Usar siempre fórmula de baja espuma diseñada para extracción evita daños mecánicos y problemas de succión."
+    },
+    {
+      "question": "¿Puedo echar agua con vinagre blanco en el depósito de una lava-aspiradora?",
+      "answer": "Una dilución suave (una parte de vinagre blanco de limpieza por diez de agua) sirve para un aclarado puntual antiolores en sintéticos, pero conviene enjuagar después con agua sola para cuidar juntas internas y bombas."
+    },
+    {
+      "question": "¿Cuántas pasadas en seco hay que dar después de limpiar una mancha?",
+      "answer": "Entre tres y cinco pasadas lentas solo en modo succión sin pulsar el gatillo, hasta que prácticamente no salga agua por la boquilla transparente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-aspiradoras-lava-alfombras-tapicerias",
+    "mejores-quitamanchas-limpiadores-enzimaticos-alfombras",
+    "bissell-spotclean-hydrosteam-3700n-analisis-opiniones"
+  ]
+}

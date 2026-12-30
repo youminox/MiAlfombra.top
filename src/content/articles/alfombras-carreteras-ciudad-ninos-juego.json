@@ -1,0 +1,288 @@
+{
+  "id": 106,
+  "slug": "alfombras-carreteras-ciudad-ninos-juego",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "alfombras-infantiles-juego",
+  "title": "Mejores alfombras de carreteras y ciudad para jugar",
+  "metaDescription": "Mejores alfombras de carreteras y ciudad para jugar: comparamos Melissa & Doug, Paco Home, Lorena Canals Road e IVY&CO con medidas y lavado.",
+  "primaryKeyword": "alfombras carreteras niños",
+  "secondaryKeywords": [
+    "alfombras carreteras niños opiniones",
+    "Melissa & Doug amazon",
+    "alfombras infantiles juego comparativa",
+    "medidas alfombras carreteras niños"
+  ],
+  "searchIntentSummary": "Guía de compra enfocada en un tipo específico de producto, estancia, material o presupuesto.",
+  "amazonBrandsModels": [
+    "Melissa & Doug",
+    "Paco Home Carreteras",
+    "Lorena Canals Road",
+    "IVY&CO"
+  ],
+  "rugSpecBadge": {
+    "dimensionsRange": "91×100 a 160×230 cm (3'×3'3\" – 5'3\"×7'7\")",
+    "material": "Algodón lavable, nailon o polipropileno plano",
+    "pileHeightMm": "4 – 12 mm (rodaje fluido de coches)",
+    "careOrBacking": "Antideslizante · Carros estables"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1374,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores alfombras de carreteras y ciudad combinan un pelo muy raso (4 a 8 mm) para que los cochecitos rueden y aparquen sin volcar, base antideslizante segura y tintes libres de tóxicos. Melissa & Doug destaca como clásico indestructible que incluye coches de madera; Paco Home ofrece los formatos más grandes y económicos con sello OEKO-TEX; Lorena Canals Road lidera en estética nórdica lavable de algodón; e IVY&CO aporta colores neutros modernos para habitaciones serenas.",
+  "comparisonTable": {
+    "caption": "Comparativa de las cuatro alfombras de ciudad y carreteras más recomendadas.",
+    "headers": [
+      "Modelo",
+      "Medidas habituales",
+      "Material principal",
+      "Lavable / Base",
+      "Estilo visual"
+    ],
+    "rows": [
+      [
+        "Melissa & Doug Round the Town",
+        "91×100 o 100×200 cm (3'×3'3\" – 3'3\"×6'7\")",
+        "Nailon/poliéster plano tejido",
+        "Lavado superficie · Base goma",
+        "Ciudad colorida clásica + 4 coches"
+      ],
+      [
+        "Paco Home Carreteras",
+        "80×150 a 160×230 cm (2'7\"×4'11\" – 5'3\"×7'7\")",
+        "Polipropileno / poliamida OEKO-TEX",
+        "Aspirado / paño · Base antideslizante*",
+        "Mapa urbano, campo y circuitos"
+      ],
+      [
+        "Lorena Canals Path / Road",
+        "120×160 a 140×200 cm (4'×5'3\" – 4'7\"×6'7\")",
+        "100% algodón natural artesanal",
+        "Lavadora 30 °C · Sin base goma",
+        "Nórdico minimalista en gris y crudo"
+      ],
+      [
+        "IVY&CO Ciudad Moderna",
+        "100×150 a 150×200 cm (3'3\"×5' – 5'×6'7\")",
+        "Poliéster suave o terciopelo corto",
+        "Lavable / paño · Reverso antideslizante",
+        "Tonos pastel, beige y gris moderno"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Melissa & Doug Round the Town Road Rug & Car Set",
+      "badge": "Clásico más completo con coches",
+      "bestFor": "Regalos a partir de 3 años que buscan un circuito inmediato listo para jugar al abrir la caja.",
+      "dimensionsSpec": "91×100 cm estándar y formato grande hasta 100×200 cm (3'×3'3\" a 3'3\"×6'7\")",
+      "materialSpec": "Tejido plano resistente con base antideslizante de látex",
+      "pileSpec": "4 – 5 mm (ultraliso para ruedas pequeñas)",
+      "careSpec": "Lavado localizado / lavadora fría modelos pequeños",
+      "priceRange": "32 – 65 €/$",
+      "keySpecs": [
+        "Incluye 4 vehículos de madera maciza",
+        "Granja, hospital, escuela, gasolinera y rotondas",
+        "Bordes remallados reforzados anti-deshilachado"
+      ],
+      "pros": [
+        "Los cochecitos metálicos tipo Hot Wheels o de madera deslizan sin trabarse ni caerse",
+        "Resiste años de arrastre de rodillas, golpes y limpieza rápida con paño húmedo",
+        "Fomenta juego simbólico rico con señales y edificios bien dibujados"
+      ],
+      "cons": [
+        "El tamaño de 91×100 cm se queda justo para dos hermanos jugando a la vez",
+        "Estética clásica muy saturada si buscas armonía nórdica en el salón"
+      ],
+      "analysis": "Melissa & Doug mantiene el reinado histórico en alfombras infantiles de carreteras porque está diseñada desde el punto de vista de un niño real: carriles proporcionados al ancho de los coches, zonas numeradas para aparcar y una base pesada que no se enrolla al derrapar un camión de bomberos.",
+      "queryES": "Melissa and Doug alfombra carreteras coches",
+      "queryUS": "Melissa & Doug Round the Town road rug"
+    },
+    {
+      "name": "Paco Home Alfombra Carreteras Ciudad OEKO-TEX",
+      "badge": "Mejor relación tamaño-precio",
+      "bestFor": "Cuartos infantiles donde quieres cubrir gran parte del suelo para jugar en grupo o entre hermanos.",
+      "dimensionsSpec": "80×150, 120×170, 140×200 y 160×230 cm (hasta 5'3\"×7'7\")",
+      "materialSpec": "100% poliamida o polipropileno plano certificado OEKO-TEX",
+      "pileSpec": "5 – 8 mm",
+      "careSpec": "Aspirado frecuente · Quitamanchas suave",
+      "priceRange": "25 – 79 €/$",
+      "keySpecs": [
+        "Gran variedad de mapas (ciudad, zoo, pista carreras, pastel)",
+        "Certificación europea libre de tóxicos",
+        "Compatible con suelo radiante"
+      ],
+      "pros": [
+        "Precio excelente en tallas grandes de 140×200 o 160×230 cm",
+        "Versiones modernas en gris y beige además de la clásica verde brillante",
+        "Bordes bien cosidos que aguantan carritos y trenes de madera"
+      ],
+      "cons": [
+        "Los modelos de poliamida más delgados resultan más fríos sobre cerámica que el algodón grueso",
+        "Algunas variantes no incluyen puntos antideslizantes y precisan malla debajo"
+      ],
+      "analysis": "Cuando dos niños comparten habitación, un tapete mini acaba en discusiones por el espacio. Paco Home resuelve ese frente con medidas de alfombra real de dormitorio a precios sumamente económicos, permitiendo elegir tanto carreteras alegres como pistas de estética escandinava que no cansan visualmente con los años.",
+      "queryES": "Paco Home alfombra carreteras ciudad infantil",
+      "queryUS": "Paco Home kids city road play rug"
+    },
+    {
+      "name": "Lorena Canals Path / Road Algodón Lavable",
+      "badge": "Mejor material natural lavable",
+      "bestFor": "Familias que priorizan algodón 100%, diseño calmado y lavado frecuente en lavadora doméstica.",
+      "dimensionsSpec": "120×160 y 140×200 cm aprox. (4'×5'3\" – 4'7\"×6'7\")",
+      "materialSpec": "100% algodón natural con tintes no tóxicos",
+      "pileSpec": "8 – 12 mm (con textura de carril en contraste)",
+      "careSpec": "Lavadora 30 °C · Tintes naturales",
+      "priceRange": "159 – 225 €/$",
+      "keySpecs": [
+        "Hecha a mano sin látex rígido",
+        "Incluye a veces complementos de tela tipo casitas o coches",
+        "Apta para bebés y pieles sensibles"
+      ],
+      "pros": [
+        "Preciosa integración decorativa en habitaciones Montessori y de estilo nórdico",
+        "Cálida al sentarse directamente en el suelo durante horas de invierno",
+        "Se mete entera en una lavadora de 7–8 kg cuando toca limpieza a fondo"
+      ],
+      "cons": [
+        "Precio notablemente superior a las opciones sintéticas de juego",
+        "Al ser más mullida, los coches pequeñísimos con ruedas duras no ruedan tan veloz como en nailon plano"
+      ],
+      "analysis": "Lorena Canals demuestra que una alfombra de carreteras no tiene por qué desentonar con el resto de la decoración de la casa. Ofrece una pista minimalista en tonos grafito, crema y toques tierra muy agradable para niños pequeños que también gatean o leen cuentos sentados encima, asumiendo que está más orientada a coches de madera medianos que a carreras rápidas de Hot Wheels.",
+      "queryES": "Lorena Canals alfombra carreteras algodon",
+      "queryUS": "Lorena Canals road washable cotton rug"
+    },
+    {
+      "name": "IVY&CO Alfombra Ciudad Moderna Pastel / Gris",
+      "badge": "Mejor diseño suave para cuarto moderno",
+      "bestFor": "Habitaciones compartidas o salones donde buscas una pista discreta en tonos neutros.",
+      "dimensionsSpec": "100×150, 120×170 y 150×200 cm (3'3\"×5' a 5'×6'7\")",
+      "materialSpec": "Poliéster suave de pelo corto con base antideslizante",
+      "pileSpec": "6 – 8 mm",
+      "careSpec": "Fácil limpieza con paño o lavado suave",
+      "priceRange": "39 – 85 €/$",
+      "keySpecs": [
+        "Estética minimalista beige, salvia y gris",
+        "Base con agarre integrado para tarima",
+        "Buena nitidez de curvas y pasos de cebra"
+      ],
+      "pros": [
+        "Equilibrio fantástico entre decoración serena y juego atractivo para el niño",
+        "Más cálida al tacto que el tejido liso de poliamida tradicional",
+        "No suelta pelusa y aguanta bien las ruedas de madera o plástico"
+      ],
+      "cons": [
+        "Catálogo de tamaños grandes menos amplio que Paco Home",
+        "Los fondos arena claros acusan antes marcas de zapatos de calle"
+      ],
+      "analysis": "IVY&CO encaja justo en el medio entre el juguete puro de Melissa & Doug y la inversión artesanal de Lorena Canals. Sus carreteras sin colores neón resultan relajantes para dormitorios infantiles donde el niño también duerme y descansa, manteniendo una rodadura muy fluida para la colección habitual de vehículos.",
+      "queryES": "IVY CO alfombra carreteras ciudad infantil",
+      "queryUS": "IVY&CO city road kids play rug"
+    }
+  ],
+  "sections": [
+    {
+      "id": "altura-de-pelo-ideal-para-coches",
+      "heading": "Altura de pelo ideal para rodar coches",
+      "level": 2,
+      "paragraphs": [
+        "Si el pelo supera 12 mm, las ruedas pequeñas se frenan y las figuras se caen. El punto óptimo son 4–8 mm planos o cortos densos."
+      ],
+      "bullets": [
+        "4–5 mm (nailon plano): máxima velocidad para cochecitos.",
+        "6–8 mm (poliamida/poliéster): equilibrio juego y confort.",
+        "10–12 mm (algodón): ideal gateo y coches grandes de madera."
+      ]
+    },
+    {
+      "id": "elegir-medida-para-uno-o-dos-ninos",
+      "heading": "Tamaño según edad y número de niños",
+      "level": 2,
+      "paragraphs": [
+        "Si juegan hermanos o amigos, salta directamente a 120×170 o 140×200 cm."
+      ],
+      "table": {
+        "headers": [
+          "Uso",
+          "Medida (cm)",
+          "Pies"
+        ],
+        "rows": [
+          [
+            "1 niño pequeño",
+            "91×100 cm",
+            "3'×3'3\""
+          ],
+          [
+            "Dormitorio estándar",
+            "120×170 cm",
+            "4'×5'7\""
+          ],
+          [
+            "Hermanos / grupo",
+            "140×200–160×230 cm",
+            "4'7\"×6'7\"–5'3\"×7'7\""
+          ]
+        ]
+      }
+    },
+    {
+      "id": "seguridad-tintes-y-antideslizante",
+      "heading": "Tintes seguros y base antideslizante",
+      "level": 2,
+      "paragraphs": [
+        "Exige certificación OEKO-TEX o ASTM/CPSIA y añade malla antideslizante recortada 5 cm menor si tu modelo no incluye reverso adherente."
+      ],
+      "callout": {
+        "label": "Más años de uso",
+        "text": "Los mapas en gris, crema y madera envejecen mucho mejor al pasar a primaria que el verde neón."
+      }
+    },
+    {
+      "id": "limpieza-y-conservacion",
+      "heading": "Limpieza de plastilina y zumos",
+      "level": 2,
+      "paragraphs": [
+        "Aspira la pista una vez por semana para que las ruedas no aplasten migas ni arena en el dibujo. Si cae plastilina, enfríala con un cubito de hielo envuelto antes de despegarla suavemente con una espátula roma; trata zumo, chocolate o barro con paño húmedo y jabón neutro. Los modelos 100% algodón admiten ciclo frío delicado a 30 °C y secado plano a la sombra."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué alfombra de carreteras elegir",
+    "paragraphs": [
+      "Melissa & Doug es el regalo redondo listo para estrenar con coches de madera incluidos y rodaje ultrarrápido; Paco Home destaca en formatos grandes certificados OEKO-TEX a bajo coste para compartir entre hermanos.",
+      "IVY&CO y Lorena Canals Road lideran en diseño sereno moderno para dormitorios nórdicos y habitaciones Montessori. Prioriza siempre pelo bajo de 4 a 8 mm si buscas velocidad de rodaje fluida."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Desde qué edad usarla?",
+      "answer": "La alfombra desde los 6–9 meses con tintes certificados; los cochecitos con piezas pequeñas a partir de los 3 años según normativa."
+    },
+    {
+      "question": "¿Ruedan bien Hot Wheels en algodón?",
+      "answer": "En algodón mullido de más de 10 mm se frenan un poco más que en nailon plano de 4 mm; para coches rápidos rinden mejor Melissa & Doug o Paco Home."
+    },
+    {
+      "question": "¿Mejor tela o tapete de espuma XPE?",
+      "answer": "XPE acolcha más para bebés pequeños y se limpia en segundos; el textil dura más años y resiste mejor muebles y mascotas."
+    },
+    {
+      "question": "¿Se puede enrollar y guardar fácil?",
+      "answer": "Sí: enróllala con la cara impresa hacia afuera para que las esquinas caigan planas al volver a extenderla."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-acolchadas-plegables-bebe-gateo",
+    "mejores-alfombras-infantiles-lavables-habitacion",
+    "lorena-canals-abc-redonda-analisis"
+  ]
+}

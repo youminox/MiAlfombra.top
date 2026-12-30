@@ -1,0 +1,187 @@
+{
+  "id": 301,
+  "slug": "como-guardar-alfombra-terraza-en-invierno",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-exterior-oficina",
+  "title": "Cómo preparar y guardar tu alfombra de exterior al acabar el verano",
+  "metaDescription": "Guía para limpiar, secar y guardar una alfombra de exterior en invierno sin moho ni malos olores: enrollado correcto, fundas transpirables y tabla.",
+  "primaryKeyword": "guardar alfombra terraza invierno",
+  "secondaryKeywords": [
+    "guardar alfombra terraza guía práctica",
+    "guardar alfombra terraza trucos casa",
+    "alfombras exterior oficina consejos",
+    "cuidados guardar alfombra terraza"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "120×180 hasta 275×365 cm",
+    "material": "Polipropileno UV / PET reciclado",
+    "careOrBacking": "Secado total + enrollado transpirable"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "5 min de lectura",
+  "wordCount": 1035,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para guardar tu alfombra de terraza al acabar el verano sin moho ni malos olores, lávala primero con manguera y jabón neutro, sécala por completo durante dos o tres días por ambas caras, enróllala con la cara vista hacia dentro sobre un tubo rígido y protégela con tela transpirable o funda de algodón, nunca plástico hermético.",
+  "products": [
+    {
+      "name": "Safavieh Courtyard CY6258",
+      "badge": "Fácil de lavar y guardar",
+      "bestFor": "Terrazas y porches urbanos donde se busca una alfombra plana de polipropileno que se limpia en minutos y resiste años guardada.",
+      "materialSpec": "Polipropileno trenzado resistente a rayos UV",
+      "careSpec": "Manguera con jabón neutro y secado al aire",
+      "priceRange": "75 – 225 €/$",
+      "keySpecs": [
+        "Secado rápido",
+        "No se pudre ni cría moho fácil"
+      ],
+      "pros": [
+        "Recupera su forma plana rápidamente al desenrollarla en primavera"
+      ],
+      "cons": [
+        "Hay que vigilar el secado del reverso antes de guardarla"
+      ],
+      "analysis": "Su estructura sintética de bajo perfil permite un lavado otoñal veloz antes de almacenarla en trastero o bajo la cama.",
+      "queryES": "Safavieh Courtyard alfombra exterior terraza",
+      "queryUS": "Safavieh Courtyard outdoor rug"
+    },
+    {
+      "name": "Bolsa transpirable de almacenamiento para alfombra",
+      "badge": "Accesorio recomendado",
+      "bestFor": "Evitar polvo de trastero, arañazos y condensación durante los meses de lluvia y frío.",
+      "materialSpec": "Tela no tejida transpirable o lona de algodón",
+      "careSpec": "Cremallera y correas de sujeción",
+      "priceRange": "15 – 29 €/$",
+      "keySpecs": [
+        "Permite circulación de aire",
+        "Protege contra polvo e insectos"
+      ],
+      "pros": [
+        "Mucho más segura frente al moho que las bolsas plásticas de mudanza"
+      ],
+      "cons": [
+        "No es impermeable si el suelo del trastero sufre inundaciones"
+      ],
+      "analysis": "Mantener un mínimo intercambio de aire impide la condensación que suele manchar de negro los rollos encerrados en film plástico.",
+      "queryES": "funda almacenamiento alfombra enrollada transpirable",
+      "queryUS": "breathable rug storage bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "limpieza-profunda-de-otono",
+      "heading": "Por qué no debes guardarla tal como está al llegar las lluvias",
+      "level": 2,
+      "paragraphs": [
+        "Después de meses en el exterior, incluso una alfombra de apariencia limpia acumula polen, esporas microscópicas, restos de crema solar, grasa de barbacoa y polvo callejero dentro del trenzado. Si la enrollas sin lavar y la guardas en un trastero cerrado durante cinco meses, esa materia orgánica se transforma en manchas oscuras y olor a humedad difícil de erradicar en primavera.",
+        "Escoge una mañana soleada con algo de brisa para barrerla enérgicamente, lavarla con manguera y cepillo suave de cerdas medias con agua jabonosa neutra (sin lejía) y aclararla por completo hasta que el agua salga transparente."
+      ],
+      "bullets": [
+        "Evita hidrolimpiadoras de presión extrema a corta distancia porque pueden deshilachar el ribete.",
+        "Repasa con especial cuidado los bordes que estuvieron en contacto con macetas húmedas.",
+        "Si ha aparecido musgo leve, deja actuar agua templada con un chorro pequeño de vinagre blanco y aclara bien."
+      ]
+    },
+    {
+      "id": "tabla-almacenamiento-exterior",
+      "heading": "Cómo preparar y almacenar cada tipo de alfombra exterior según material",
+      "level": 2,
+      "paragraphs": [
+        "No todas las piezas de terraza se guardan del mismo modo. Consulta esta tabla rápida antes de decidir dónde pasarán el invierno."
+      ],
+      "table": {
+        "headers": [
+          "Material exterior",
+          "Secado previo mínimo",
+          "Cómo doblar o enrollar",
+          "Funda aconsejada"
+        ],
+        "rows": [
+          [
+            "Polipropileno trenzado (Courtyard)",
+            "24 – 48 h (ambas caras)",
+            "Enrollar con diseño hacia dentro",
+            "Sábana vieja o funda transpirable"
+          ],
+          [
+            "Plástico reciclado / paja sintética",
+            "12 – 24 h a la sombra",
+            "Enrollar o plegar por costuras",
+            "Bolsa de lona abierta"
+          ],
+          [
+            "Poliéster reciclado PET (tipo tela)",
+            "48 – 72 h aireado",
+            "Enrollar sobre tubo de cartón",
+            "Algodón o TNT transpirable"
+          ],
+          [
+            "Alfombra de fibras mixtas en porche",
+            "72 h interior ventilado",
+            "Enrollar flojo sin apretar",
+            "Tela + bolsita sílice absorbente"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "el-error-del-plastico-hermetico",
+      "heading": "Por qué envolverla en film de mudanza puede arruinarla en un trastero",
+      "level": 2,
+      "paragraphs": [
+        "Es uno de los fallos más costosos en pisos con trastero frío o garaje subterráneo. El plástico hermético parece proteger contra la humedad externa, pero en realidad atrapa cualquier traza microscópica de agua que haya quedado dentro de las fibras. Con las bajadas térmicas nocturnas esa humedad condensa en el interior creando el caldo de cultivo perfecto para hongos.",
+        "Sustituye siempre las bolsas de basura gigantes y el papel film por una sábana vieja de algodón transpirable, papel kraft grueso o una funda de almacenamiento específica de tela porosa. Ata el rollo con cuerdas de tela o cintas de velcro holgadas en lugar de apretar con cinta americana que deja residuo adhesivo."
+      ],
+      "callout": {
+        "label": "Posición horizontal siempre que sea posible",
+        "text": "Si el trastero lo permite, guarda el rollo tumbado en horizontal sobre dos cajas o una estantería elevada unos centímetros del suelo. Almacenarlo de pie en vertical durante meses suele aplastar y deformar el borde inferior."
+      }
+    },
+    {
+      "id": "secado-por-ambas-caras-y-enrollado",
+      "heading": "La prueba de la palma para saber si ya está realmente seca",
+      "level": 2,
+      "paragraphs": [
+        "El sol del mediodía seca rápidamente la cara vista mientras el reverso pegado a la baldosa conserva frío y humedad. Cuelga la alfombra sobre una barandilla robusta o dos sillas separadas para que el aire circule por debajo y gírala pasado un día.",
+        "Para comprobar si está lista para guardarse, presiona con la palma seca durante diez segundos el centro del revés y los cantos más gruesos: si percibes frescor húmedo, déjala un día más ventilándose en interior. Enrolla luego despacio la cara decorativa hacia dentro para proteger el diseño de roces y facilitar que al abrirla en mayo caiga totalmente plana."
+      ]
+    },
+    {
+      "id": "reapertura-en-primavera",
+      "heading": "Qué hacer si tienes poco espacio interior y debe quedarse en terraza",
+      "level": 2,
+      "paragraphs": [
+        "En apartamentos urbanos sin trastero donde una alfombra 100% sintética de polipropileno no tiene sitio dentro de casa, déjala preferiblemente recogida bajo el alero más protegido en posición horizontal y elevada del suelo para que no absorba charcos de lluvia constante.",
+        "Antes de volver a disfrutarla en primavera, desenróllala un día soleado, aspira el polvo invernal y déjala reposar unas horas con un par de macetas ligeras en las puntas para recuperar al instante la planitud perfecta. Revisa de paso los remates perimetrales para cortar con tijera cualquier hilacha suelta antes del uso estival."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo enrollarla con el dibujo hacia fuera o hacia dentro?",
+      "answer": "En alfombras de exterior resistentes suele preferirse con la cara decorativa hacia dentro para proteger los hilos del roce y la luz. Así las puntas tenderán además a asentarse contra el suelo cuando la desenrolles en primavera."
+    },
+    {
+      "question": "¿Puedo poner bolas antipolillas o ambientadores dentro del rollo?",
+      "answer": "No hacen falta en polipropileno ni en poliéster porque las polillas no atacan fibras sintéticas, y además dejarían un olor penetrante. Si el trastero es húmedo, basta una bolsita neutra de gel de sílice o carbón activo."
+    },
+    {
+      "question": "¿Cuánto dura una alfombra de exterior bien guardada cada invierno?",
+      "answer": "Guardándola seca y protegida de heladas y sol invernal innecesario, una alfombra de polipropileno UV de calidad media puede superar fácilmente los cinco a ocho veranos conservando buen color."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-exterior-impermeables-terraza-jardin",
+    "mejores-alfombras-protectoras-silla-oficina-parquet",
+    "safavieh-courtyard-cy6258-exterior-analisis"
+  ]
+}

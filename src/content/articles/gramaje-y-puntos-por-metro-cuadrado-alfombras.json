@@ -1,0 +1,189 @@
+{
+  "id": 222,
+  "slug": "gramaje-y-puntos-por-metro-cuadrado-alfombras",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-salon-modernas",
+  "title": "Qué significa el gramaje (g/m²) y los puntos por m² en alfombras",
+  "metaDescription": "Qué significan el gramaje (g/m²) y los puntos por m² en alfombras: rangos de calidad real, tabla técnica y cómo leer una ficha antes de comprar.",
+  "primaryKeyword": "qué es gramaje alfombra",
+  "secondaryKeywords": [
+    "qué es gramaje guía práctica",
+    "qué es gramaje trucos casa",
+    "alfombras salon modernas consejos",
+    "cuidados qué es gramaje"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Estándar de evaluación técnica textil",
+    "material": "Polipropileno, poliéster, lana y yute",
+    "densityGsmOrPower": "1.200 – 4.000+ g/m² · 150k – 1M puntos/m²",
+    "careOrBacking": "Guía para interpretar fichas de compra"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "publishedAt": "2027-04-13",
+  "updatedAt": "2027-04-13",
+  "readTime": "5 min de lectura",
+  "wordCount": 1008,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El gramaje (g/m²) indica cuánto pesa un metro cuadrado completo de alfombra, midiendo su solidez y cantidad total de fibra más respaldo. Los puntos por metro cuadrado reflejan cuántas puntadas o nudos hay en esa superficie, determinando la nitidez del dibujo y su resistencia al aplastamiento. Juntos evitan comprar piezas aparentemente gruesas pero huecas.",
+  "products": [
+    {
+      "name": "Safavieh Adirondack / Evoke (Alta Densidad Turca)",
+      "badge": "Referencia equilibrada",
+      "bestFor": "Quienes buscan una alfombra de telar mecánico con buena densidad y dibujo nítido en salón.",
+      "materialSpec": "Polipropileno mejorado en telar mecánico",
+      "pileSpec": "9,6 – 12,7 mm",
+      "priceRange": "59 – 249 €/$",
+      "keySpecs": [
+        "Tejido tupido sin calvas al doblar",
+        "Baja deformación en zonas de paso"
+      ],
+      "pros": [
+        "Buen equilibrio entre peso real, nitidez de medallón y precio"
+      ],
+      "cons": [
+        "No lavable en lavadora doméstica"
+      ],
+      "analysis": "Un ejemplo práctico de ficha honesta en gama media: densidad compacta que aguanta años sin dejar ver el soporte blanco al flexionar el tejido.",
+      "queryES": "Safavieh Evoke alfombra salon alta densidad",
+      "queryUS": "Safavieh Evoke high density area rug"
+    },
+    {
+      "name": "Gorilla Grip Felt Rubber Rug Pad",
+      "badge": "Extra de cuerpo bajo alfombras finas",
+      "bestFor": "Mejorar la pisada y el aislamiento de alfombras lavables ligeras de bajo gramaje.",
+      "materialSpec": "Fieltro denso + caucho natural (6,3 mm)",
+      "priceRange": "28 – 115 €/$",
+      "keySpecs": [
+        "Suma masa y absorción acústica",
+        "Protege el parquet de marcas"
+      ],
+      "pros": [
+        "Convierte una alfombra de 1.300 g/m² en una experiencia mucho más mullida"
+      ],
+      "cons": [
+        "Aumenta la altura total bajo puertas bajas"
+      ],
+      "analysis": "Si priorizas una alfombra fina de lavado fácil en lavadora, añadir fieltro de alta densidad debajo recupera el confort que sacrifica su bajo gramaje.",
+      "queryES": "Gorilla Grip base fieltro caucho alfombra",
+      "queryUS": "Gorilla Grip felt rubber rug pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-gramaje-y-puntos-m2",
+      "heading": "Gramaje (g/m²) frente a puntos/m²: no miden lo mismo",
+      "level": 2,
+      "paragraphs": [
+        "Cuando comparas dos alfombras parecidas por Internet es fácil confundir peso con densidad. El gramaje total (expresado en g/m², gramos por metro cuadrado, o en oz/sq yd en tiendas americanas) pesa la alfombra completa: fibras del pelo, urdimbre interior y respaldo trasero.",
+        "Los puntos por metro cuadrado (points/m² o densidad de nudos en piezas artesanales) miden cuántas lazadas independientes se han tejido en un cuadrado de un metro por un metro. Dos alfombras pueden pesar igual (2.400 g/m²), pero una tener pelo largo y suelto y la otra pelo corto extraordinariamente apretado y nítido."
+      ],
+      "bullets": [
+        "Mayor gramaje = pieza más asentada en el suelo, menos arrugas y mayor aislamiento térmico.",
+        "Más puntos/m² = dibujos geométricos o persas más definidos y menos aplastamiento con el tiempo."
+      ]
+    },
+    {
+      "id": "rangos-reales-de-calidad",
+      "heading": "Rangos habituales para interpretar cualquier ficha técnica",
+      "level": 2,
+      "paragraphs": [
+        "Las cifras óptimas cambian radicalmente según la categoría: no esperes 3.500 g/m² en una alfombra diseñada para doblarse dentro de una lavadora doméstica de 7 kg, ni aceptes 1.300 g/m² en una pieza de salón gruesa que promete lujo clásico."
+      ],
+      "table": {
+        "caption": "Tabla de referencia de gramaje y densidad por tipo de alfombra.",
+        "headers": [
+          "Tipo de alfombra",
+          "Gramaje habitual (g/m²)",
+          "Puntos / m² orientativos",
+          "Qué esperar en casa"
+        ],
+        "rows": [
+          [
+            "Lavable ultrafina / impresa",
+            "900 – 1.450 g/m²",
+            "No aplica (plana)",
+            "Muy manejable para tambor; poco cuerpo"
+          ],
+          [
+            "Flatweave / Jacquard plano",
+            "1.400 – 1.900 g/m²",
+            "Alta trama horizontal",
+            "Firme, bajo puertas y fácil de aspirar"
+          ],
+          [
+            "Pelo corto salón gama media",
+            "1.800 – 2.500 g/m²",
+            "250.000 – 500.000 pts/m²",
+            "Equilibrio diario ideal y buena definición"
+          ],
+          [
+            "Pelo corto alta densidad / clásica",
+            "2.600 – 3.500 g/m²",
+            "600.000 – 1.000.000+ pts/m²",
+            "Acabado casi persa, máxima durabilidad"
+          ],
+          [
+            "Lana gruesa o Shaggy premium",
+            "2.800 – 4.200 g/m²",
+            "Varía según grosor hilo",
+            "Pisada muy mullida y gran abrigo térmico"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "el-truco-de-la-altura-hueca",
+      "heading": "Por qué la altura de pelo en milímetros puede engañarte",
+      "level": 2,
+      "paragraphs": [
+        "Muchas alfombras económicas de 40 o 50 mm anuncian pelo superlargo pero omiten el gramaje porque utilizan muy pocos gramos de hilo separados entre sí. Al principio parecen esponjosas al sacarlas de la caja; a los cuatro meses las hebras se abren dejando ver la trama de rejilla blanca debajo.",
+        "Si un vendedor en Amazon no publica el dato de g/m², puedes calcularlo tú mismo con dos datos que casi siempre aparecen en la ficha: el peso total del envío (restando ~0,5–1 kg de embalaje) dividido por el área en metros cuadrados (por ejemplo, 1,6 × 2,3 = 3,68 m²). Un resultado de 8,5 kg dividido entre 3,68 m² arroja ~2.300 g/m² reales."
+      ],
+      "callout": {
+        "label": "Fórmula rápida de comprobación",
+        "text": "Peso neto (g) ÷ (largo en m × ancho en m) = g/m² real. Por ejemplo, una alfombra de 200×300 cm (6 m²) que pesa 12 kg ofrece unos 2.000 g/m² honestos."
+      }
+    },
+    {
+      "id": "cuando-menos-gramaje-es-mejor",
+      "heading": "Cuándo conviene elegir un gramaje moderado o bajo",
+      "level": 2,
+      "paragraphs": [
+        "Más pesado no siempre es mejor decisión. Para una cocina o un cuarto de bebé donde vas a meter la alfombra en una lavadora de 7 kg, un gramaje alto (por encima de 2.600 g/m²) saturaría el tambor en agua impidiendo el centrifugado y tardaría dos días en secar.",
+        "Igualmente, en pasillos muy transitados con puertas rasantes o bajo sillas de escritorio, un tejido plano jacquard de 1.500 g/m² con gran tensión horizontal resulta mucho más cómodo y longevo que una pieza pesada de pelo largo.",
+        "Por último, al comparar dos alfombras de polipropileno heatset o poliéster con similar gramaje, comprueba también la altura del pelo y el tipo de remate lateral: un sobrehilado firme y un hilo retorcido de doble cabo resisten el aplastamiento en zonas de paso frente al televisor mucho mejor que una fibra suelta pensada únicamente para dar volumen visual en tienda."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la equivalencia entre g/m² y oz/sq yd en tiendas americanas?",
+      "answer": "Multiplica las onzas por yarda cuadrada (oz/sq yd) por 33,9 para obtener g/m². Por ejemplo, una alfombra de 44 oz/sq yd equivale aproximadamente a 1.492 g/m²."
+    },
+    {
+      "question": "¿El peso total de una alfombra puede inflarse con látex en el reverso?",
+      "answer": "Sí, en algunos modelos de baja gama se usa un reverso grueso de látex o apresto pesado para dar sensación de calidad al levantarla. Por eso conviene evaluar simultáneamente el gramaje y la densidad de puntos o el aspecto real del pelo al doblarlo."
+    },
+    {
+      "question": "¿Un millón de puntos por m² significa que es de lana natural?",
+      "answer": "No necesariamente. Los telares mecánicos modernos fabrican alfombras de polipropileno heatset o poliéster con un millón de puntos por m² para imitar la nitidez visual de los nudos persas hechos a mano por una fracción de su precio."
+    },
+    {
+      "question": "¿Qué prueba manual hacer cuando recibes una alfombra en casa?",
+      "answer": "Dóblala hacia atrás formando un ángulo cerrado con los dedos: si el dibujo se abre dejando ver líneas anchas de urdimbre blanca o gris en la base, la densidad de puntos es baja; si el pelo sigue cerrando compacto, es buena señal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-salon-modernas-calidad-precio",
+    "mejores-alfombras-yute-fibras-naturales-salon",
+    "nuloom-rigo-alfombra-yute-trenzado-analisis"
+  ]
+}

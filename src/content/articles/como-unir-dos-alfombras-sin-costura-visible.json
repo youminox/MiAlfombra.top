@@ -1,0 +1,169 @@
+{
+  "id": 326,
+  "slug": "como-unir-dos-alfombras-sin-costura-visible",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bases-antideslizantes-fijacion",
+  "title": "Cómo unir dos alfombras juntas por detrás con cinta de unión",
+  "metaDescription": "Aprende cómo unir dos alfombras por debajo sin costura visible ni tropiezos: cinta de unión textil, preparación del pelo, trucos de alineación y base.",
+  "primaryKeyword": "unir dos alfombras por debajo",
+  "secondaryKeywords": [
+    "unir dos alfombras guía práctica",
+    "unir dos alfombras trucos casa",
+    "bases antideslizantes fijacion consejos",
+    "cuidados unir dos alfombras"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Cintas de 7,5 – 15 cm de ancho × 5 – 20 m",
+    "material": "Tejido de refuerzo + adhesivo acrílico o termofusible",
+    "careOrBacking": "Unión reversible en reverso · Sin pegar al suelo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1068,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para unir dos alfombras por detrás sin costura visible, dales la vuelta sobre una superficie plana, alinea sus bordes respetando la dirección del pelo y aplica una cinta de unión textil ancha (mínimo 8–10 cm) centrada sobre la junta, sin pegarla jamás al suelo. Después coloca una base antideslizante completa debajo para estabilizar el conjunto y evitar escalones.",
+  "products": [
+    {
+      "name": "Gorilla Grip Felt Rubber Rug Pad",
+      "badge": "Estabilizador inferior",
+      "bestFor": "Colocar bajo dos alfombras ya unidas por el reverso para que actúen como una pieza monolítica sin moverse.",
+      "dimensionsSpec": "180×275 y 240×300 cm (6'×9' y 8'×10')",
+      "materialSpec": "Fieltro denso + caucho natural",
+      "pileSpec": "6,3 mm (1/4\")",
+      "careSpec": "Sin pegamentos · recortable",
+      "priceRange": "42 – 115 €/$",
+      "keySpecs": [
+        "Mantiene nivelada la unión central",
+        "Protege parquet de posibles roces de la cinta"
+      ],
+      "pros": [
+        "Evita que las dos mitades se separen al empujar una silla o pasar el aspirador"
+      ],
+      "cons": [
+        "Hay que recortarla 5 cm más pequeña que el perímetro total combinado"
+      ],
+      "analysis": "Una cinta trasera sostiene el empalme a tracción, pero el verdadero secreto para que la junta no se abra con las pisadas es apoyar ambas piezas sobre un único pad continuo de fieltro y caucho.",
+      "queryES": "Gorilla Grip base fieltro caucho alfombra grande",
+      "queryUS": "Gorilla Grip felt and rubber rug pad 8x10"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-compensa-unir-dos-alfombras",
+      "heading": "Preparativos clave antes de pegar las dos piezas por el reverso",
+      "level": 2,
+      "paragraphs": [
+        "Unir dos alfombras idénticas —por ejemplo dos modelos de 140×200 cm para cubrir 200×280 cm en un salón amplio o en una zona de paso— suele resultar mucho más económico y manejable para lavar que encargar una pieza gigante a medida. Sin embargo, para que la línea de encuentro pase inadvertida, ambas deben compartir idéntico espesor, mismo tono de lote y orientación del pelo.",
+        "Antes de sacar la cinta, extiende las dos alfombras boca arriba en el suelo tal como van a lucir y camina alrededor observándolas con luz lateral. Si una brilla más clara que la otra, gírala 180 grados: la dirección natural en la que tumba la fibra cambia completamente la reflexión luminosa."
+      ],
+      "bullets": [
+        "Aspira el polvo del reverso de ambas piezas y espera 24 horas si han estado enrolladas para que pierdan memoria.",
+        "No intentes unir una alfombra de pelo largo de 25 mm con una fina de 5 mm; la diferencia creará un borde de tropiezo permanente.",
+        "Si tienen festón o ribete lateral grueso, valora si el encuentro queda mejor enfrentando los cantos cosidos limpios o recortando solo con profesional en moquetas sin ribete."
+      ]
+    },
+    {
+      "id": "comparativa-cintas-y-metodos-union",
+      "heading": "Comparativa de sistemas para unir alfombras por debajo",
+      "level": 2,
+      "paragraphs": [
+        "No todas las cintas adhesivas soportan la tensión del paso diario. Elegir una cinta de carrocero o americana corriente acaba despegándose en pocos días o soltando pegamento blando sobre el parquet."
+      ],
+      "table": {
+        "headers": [
+          "Sistema de unión",
+          "Ancho ideal",
+          "Duración y fuerza",
+          "Reversible",
+          "Mejor uso"
+        ],
+        "rows": [
+          [
+            "Cinta de unión textil en frío (carpet seam)",
+            "7,5 – 10 cm",
+            "Alta",
+            "Sí (con cuidado)",
+            "Dos alfombras de salón sin plancha"
+          ],
+          [
+            "Cinta termofusible con plancha",
+            "8 – 10 cm",
+            "Muy alta",
+            "No (permanente)",
+            "Moqueta o piezas sintéticas fijas"
+          ],
+          [
+            "Tira de velcro gancho-bucle plana",
+            "5 – 10 cm",
+            "Media-alta",
+            "Total (lavables)",
+            "Unir piezas que se separan para lavar"
+          ],
+          [
+            "Cinta doble cara pegada al suelo",
+            "5 cm",
+            "Media",
+            "Riesgo en parquet",
+            "No recomendada como unión principal"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-sin-costura-visible",
+      "heading": "Cómo aplicar la cinta de unión paso a paso para un acabado invisible",
+      "level": 2,
+      "paragraphs": [
+        "Trabaja siempre con las dos alfombras boca abajo, empujando sus bordes hasta que se toquen sin montarse uno encima del otro. Corta la cinta de unión en tramos continuos —o de una sola pieza igual al largo de la junta— y centra exactamente la línea divisoria sobre la mitad del ancho del adhesivo.",
+        "Retira primero el papel protector de un lado, presiona firmemente contra el reverso de la primera alfombra usando un rodillo de cocina o la base de una botella de vidrio, y a continuación junta el borde de la segunda pieza manteniéndolo raso antes de alisar el resto. Termina reforzando los primeros y últimos 20 cm de cada extremo, que son los puntos que primero reciben tirones al caminar o aspirar."
+      ],
+      "callout": {
+        "label": "Truco con alfombras lavables",
+        "text": "Si quieres meter cada mitad por separado en la lavadora más adelante, sustituye la cinta adhesiva definitiva por tiras de velcro textil ultrafino cosidas o fijadas al reverso. Así desenganchas la unión en segundos y vuelves a cuadrarla tras el secado."
+      }
+    },
+    {
+      "id": "cuidados-y-estabilidad-sobre-parquet",
+      "heading": "Cómo ocultar la línea por el derecho y evitar marcas en el suelo",
+      "level": 2,
+      "paragraphs": [
+        "Al girar la alfombra ya unida hacia arriba, pasa la mano o un cepillo suave de goma a favor y en contra de la junta para mezclar ligeramente los pelos vecinos. En alfombras shaggy o de pelo medio de lana, ese gesto hace literalmente desaparecer la separación a vista de pájaro.",
+        "Jamás utilices la cinta mirando hacia abajo con adhesivo pegado a la tarima barnizada o madera aceitada: la combinación de humedad, presión y calor ambiental acaba transfiriendo residuos pegajosos. Al apoyar todo el conjunto unido sobre una base continua de fieltro y caucho, mantienes la junta protegida, ganas comodidad de pisada y cuidas el suelo de tu vivienda.",
+        "Si en algún momento necesitas separar las dos mitades para trasladarte de piso o enviar una de ellas a limpieza profesional, retira la cinta de unión en frío tirando suavemente en ángulo raso —nunca en vertical de golpe— para no arrancar hebras del entramado trasero. Si quedara algún resto gomoso leve en el yute del reverso, frótalo en seco con goma de borrar escolar limpia o una bola de cinta de carrocero nueva hasta despejar la zona."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede usar cinta americana gris para unir dos alfombras?",
+      "answer": "No es recomendable a largo plazo: su adhesivo de caucho tiende a reblandecerse con el tiempo, pierde agarre con la tracción lateral del aspirador y puede manchar tanto el yute del reverso como el barniz del suelo."
+    },
+    {
+      "question": "¿Qué hago si el ribete perimetral deja un pequeño abultamiento en la unión?",
+      "answer": "Presiona la línea desde arriba con un peso plano durante 24 horas y apoya ambas alfombras sobre una base de fieltro de 6 mm que absorba ligeramente ese milímetro extra. En futuras compras elige modelos de borde doblado fino."
+    },
+    {
+      "question": "¿Conviene pegar todo el largo o solo tramos sueltos?",
+      "answer": "Para un acabado continuo y sin huecos que se abran con los pies o las patas de la mesa de centro, aplica una tira ininterrumpida a lo largo de toda la unión en lugar de parches aislados."
+    },
+    {
+      "question": "¿Funciona este método para unir dos pasilleras en un corredor largo?",
+      "answer": "Sí, resulta muy práctico en pasillos de más de tres metros. Asegúrate únicamente de alinear las franjas laterales en línea recta usando el rodapié como guía y colocar debajo una base antideslizante continua que impida que se desplacen al caminar rápido."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-mallas-antideslizantes-bajo-alfombra",
+    "mejores-cintas-tensores-esquinas-fijar-alfombras",
+    "gorilla-grip-felt-rubber-rug-pad-analisis"
+  ]
+}

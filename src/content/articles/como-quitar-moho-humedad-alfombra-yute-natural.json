@@ -1,0 +1,179 @@
+{
+  "id": 221,
+  "slug": "como-quitar-moho-humedad-alfombra-yute-natural",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-salon-modernas",
+  "title": "Cómo prevenir y tratar humedad o moho en fibras naturales",
+  "metaDescription": "Cómo prevenir y tratar humedad o moho en alfombras de yute o sisal sin dañarlas: secado rápido, vinagre suave y cuándo descartar la pieza.",
+  "primaryKeyword": "moho en alfombra de yute",
+  "secondaryKeywords": [
+    "moho en alfombra guía práctica",
+    "moho en alfombra trucos casa",
+    "alfombras salon modernas consejos",
+    "cuidados moho en alfombra"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "120×170 a 240×300 cm (4'×5'7\" a 7'10\"×9'10\")",
+    "material": "Yute, sisal, bambú y sea grass",
+    "careOrBacking": "Secado aireado rápido · Nunca agua abundante ni lejía"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1023,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para tratar manchas leves de moho en una alfombra de yute natural sin empaparla, sácala al exterior o a una estancia muy ventilada, aspira las esporas secas en superficie, aplica una bruma muy ligera de agua y vinagre blanco (1:1) solo en la zona afectada con un paño casi seco y sécala completamente al aire y luz suave.",
+  "products": [
+    {
+      "name": "Safavieh Courtyard CY6258 (Polipropileno Interior/Exterior)",
+      "badge": "Alternativa inmune al moho",
+      "bestFor": "Zonas húmedas, sótanos, casas de costa o cocinas donde el yute natural siempre corre riesgo.",
+      "materialSpec": "Polipropileno tejido plano efecto natural hidrófugo",
+      "careSpec": "Lavado con agua y secado muy rápido al aire",
+      "priceRange": "49 – 189 €/$",
+      "keySpecs": [
+        "No absorbe humedad ambiental",
+        "Resiste moho y olor a cerrado"
+      ],
+      "pros": [
+        "Estética orgánica trenzada sin sufrir hongos ni manchas por condensación"
+      ],
+      "cons": [
+        "Tacto sintético ligeramente más firme que el yute puro"
+      ],
+      "analysis": "En climas costeros o plantas bajas sin buena ventilación, sustituir el yute vegetal por polipropileno plano evita tener que pelear cada invierno contra el moho.",
+      "queryES": "Safavieh Courtyard alfombra exterior efecto yute",
+      "queryUS": "Safavieh Courtyard indoor outdoor jute look rug"
+    },
+    {
+      "name": "Benuta Greta (Sisal Natural)",
+      "badge": "Mejor fibra vegetal transpirable",
+      "bestFor": "Salones interiores secos con ventilación normal que desean fibra vegetal auténtica de perfil fino.",
+      "materialSpec": "100% sisal tejido plano fino",
+      "careSpec": "Solo aspirado seco · levantar tras fregar suelos",
+      "priceRange": "149 – 649 €/$",
+      "keySpecs": [
+        "Perfil fino de 6–8 mm",
+        "Menor retención de agua que trenzas gruesas"
+      ],
+      "pros": [
+        "Seca más deprisa que una alfombra de yute gruesa si cae una gota accidental"
+      ],
+      "cons": [
+        "Sigue prohibido fregar o usar vapor abundante"
+      ],
+      "analysis": "Su trama compacta y plana reduce las bolsas oscuras donde suele instalarse la humedad en estancias templadas.",
+      "queryES": "Benuta Greta alfombra sisal natural",
+      "queryUS": "Benuta Greta flatweave sisal rug"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-aparece-moho-en-yute",
+      "heading": "Por qué el yute y el sisal son imanes para la humedad y el moho",
+      "level": 2,
+      "paragraphs": [
+        "El yute y el sisal son fibras celulósicas higroscópicas: absorben y retienen vapor de agua del aire como una esponja silenciosa. En pisos cerrados de costa, bajos con humedad capilar o salones donde se apoya la alfombra sobre un suelo recién fregado, la humedad queda atrapada entre el reverso trenzado y la baldosa fría sin circulación de aire.",
+        "Cuando la humedad relativa supera el 65% durante varios días seguidos, las esporas ambientales encuentran oscuridad y materia orgánica vegetal perfecta para multiplicarse. Primero surge olor agrio a tierra mojada y después motas verdosas, negras o blancas cerca de los bordes."
+      ],
+      "bullets": [
+        "Descarta el yute natural en baños, sótanos húmedos, cocinas y terrazas sin cubrir.",
+        "Espera siempre a que el suelo fregado esté 100% seco al tacto antes de bajar la alfombra.",
+        "Una base fina perforada o de fieltro fino transpirable evita el contacto directo con baldosas frías que condensan."
+      ]
+    },
+    {
+      "id": "gravedad-y-accion-recomendada",
+      "heading": "Cuándo puedes salvar la alfombra y cuándo conviene desecharla",
+      "level": 2,
+      "paragraphs": [
+        "No todas las afecciones por humedad merecen el mismo tratamiento. Actuar según la extensión evita dispersar esporas dentro de casa o empeorar el manchón con agua."
+      ],
+      "table": {
+        "headers": [
+          "Nivel de humedad / moho",
+          "Señales visibles",
+          "Tratamiento seguro",
+          "¿Se puede salvar?"
+        ],
+        "rows": [
+          [
+            "Solo olor a humedad (sin motas)",
+            "Tacto frío o aroma a sótano",
+            "Sol indirecto + ventilador 24 h por ambas caras",
+            "Sí, totalmente"
+          ],
+          [
+            "Moho superficial pequeño (< 15 cm)",
+            "Polvo blanco/verde reciente en borde",
+            "Aspirar fuera + vinagre/agua 1:1 en paño muy escurrido",
+            "Sí en mayoría de casos"
+          ],
+          [
+            "Manchas negras profundas",
+            "Fibra débil, cerco oscuro extendido",
+            "Falta de seguridad respiratoria; no empapar con lejía",
+            "Mejor sustituir la pieza"
+          ],
+          [
+            "Derrame líquido reciente",
+            "Agua, té o café antes de 2 horas",
+            "Prensar con toallas secas y elevar con ventilador",
+            "Sí (evita moho futuro)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "protocolo-seguro-sin-empapar",
+      "heading": "Paso a paso seguro para tratar motas leves sin usar lejía",
+      "level": 2,
+      "paragraphs": [
+        "Jamás uses lejía ni quitamanchas clorados sobre fibras vegetales: además de quemar el tono dorado dejando un parche blanco irreversible, debilita la celulosa provocando que el trenzado se deshaga al aspirar. Tampoco frotes con cepillo mojado en el salón porque esparcirás esporas por la estancia.",
+        "Lleva la alfombra al exterior (o abre todas las ventanas usando mascarilla básica) y aspira primero la zona afectada en seco; después desecha la bolsa o vacía el depósito en el exterior. Humedece ligeramente un paño blanco con mezcla a partes iguales de agua y vinagre blanco de limpieza —muy bien escurrido, sin gotear—, da toques suaves sin empapar y coloca la pieza elevada sobre dos sillas para que el aire corra por ambas caras hasta secarse del todo."
+      ],
+      "callout": {
+        "label": "Prevención clave durante el invierno en casas cerradas",
+        "text": "Mantén la humedad interior entre el 40% y el 55% con ventilación diaria cruzada o deshumidificador en estancias costeras, y levanta media alfombra una vez al mes para confirmar que no hay condensación bajo ella."
+      }
+    },
+    {
+      "id": "cuidado-con-el-sol-directo",
+      "heading": "Cuánto sol ayuda a desinfectar y cómo guardarla sin riesgo en verano",
+      "level": 2,
+      "paragraphs": [
+        "Unas horas de luz solar suave y aire corriente ayudan mucho a frenar el moho superficial y eliminar el olor a guardado. Sin embargo, dejar una pieza de yute días enteros bajo el sol fuerte de verano aclara el pigmento natural de manera desigual, sobre todo si solo expones una cara. Dala la vuelta a mitad de la tarde y guárdala en cuanto esté seca.",
+        "Si piensas retirarla durante los meses cálidos, nunca la encierres en bolsas de plástico selladas ni en trasteros húmedos sin circulación. Enróllala con la cara vista hacia dentro, envuélvela en una sábana vieja de algodón transpirable y añade un par de saquitos de gel de sílice o cedro natural lejos de paredes frías.",
+        "Ante un accidente grande de lluvia por una ventana abierta o fuga de agua, eleva de inmediato la alfombra apoyando banquetas debajo para impedir que siga en contacto con el charco, presiona con toallas secas de baño cambiando de cara cada minuto y fuerza ventilación continua durante al menos 48 horas antes de volver a apoyar muebles."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El bicarbonato quita el moho de una alfombra de yute?",
+      "answer": "El bicarbonato ayuda a absorber algo de olor y humedad residual cuando ya está seca, pero no elimina por sí solo las esporas de moho vivas. Funciona mejor como paso posterior al aireado y al toque controlado con vinagre diluido."
+    },
+    {
+      "question": "¿Puedo usar un deshumidificador en la habitación para secarla más rápido?",
+      "answer": "Sí, es el método más seguro en pisos sin terraza. Coloca la alfombra elevada sobre sillas o un tendedero, apunta un ventilador normal hacia su cara inferior y deja el deshumidificador encendido en la sala cerrada."
+    },
+    {
+      "question": "¿Las manchas marrones que deja el agua en el yute son siempre moho?",
+      "answer": "No necesariamente. Muchas veces se trata de taninos naturales de la planta que afloran al mojarse y secarse despacio. Si la mancha no tiene olor rancio ni textura aterciopelada o verdosa, suele ser una aureola mineral de secado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-salon-modernas-calidad-precio",
+    "mejores-alfombras-yute-fibras-naturales-salon",
+    "nuloom-rigo-alfombra-yute-trenzado-analisis"
+  ]
+}

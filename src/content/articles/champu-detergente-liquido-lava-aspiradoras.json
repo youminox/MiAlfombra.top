@@ -1,0 +1,267 @@
+{
+  "id": 168,
+  "slug": "champu-detergente-liquido-lava-aspiradoras",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "limpieza-cuidado-alfombras",
+  "title": "Mejores detergentes y champús para lava-aspiradoras",
+  "metaDescription": "Comparativa de mejores detergentes líquidos para lava-aspiradoras: BISSELL Wash & Protect, Kärcher RM 519, Cecotec y Hoover Paws & Claws con dosis.",
+  "primaryKeyword": "líquido detergente para lava-aspiradoras",
+  "secondaryKeywords": [
+    "líquido detergente para opiniones",
+    "BISSELL Wash & Protect amazon",
+    "limpieza cuidado alfombras comparativa",
+    "medidas líquido detergente para"
+  ],
+  "searchIntentSummary": "Guía de compra enfocada en un tipo específico de producto, estancia, material o presupuesto.",
+  "amazonBrandsModels": [
+    "BISSELL Wash & Protect",
+    "Kärcher RM 519",
+    "Cecotec Clean&Spot",
+    "Hoover Paws & Claws"
+  ],
+  "rugSpecBadge": {
+    "dimensionsRange": "Envases 500 ml – 1,5 L (concentrados)",
+    "material": "Baja espuma para inyección-extracción",
+    "pileHeightMm": "Alfombras sintéticas, tapicerías y coche",
+    "careOrBacking": "Sin lejía ni suavizante · Aclarado rápido"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "readTime": "8 min de lectura",
+  "wordCount": 1533,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mejor líquido detergente para lava-aspiradoras de uso doméstico general es BISSELL Wash & Protect Pro (1,5 L) por su fórmula doblemente concentrada, protección antimanchas StainProtect y baja formación de espuma. Para secado ultrarrápido y excelente rendimiento por litro en equipos de inyección-extracción, Kärcher RM 519 es el referente europeo. En hogares con mascotas destacan Hoover Paws & Claws y las soluciones específicas de Cecotec Clean&Spot, siempre evitando detergentes de ropa o lavavajillas.",
+  "comparisonTable": {
+    "caption": "Comparativa de detergentes líquidos concentrados para lava-aspiradoras.",
+    "headers": [
+      "Producto",
+      "Formato habitual",
+      "Rendimiento / dosis",
+      "Enfoque principal",
+      "Secado y espuma"
+    ],
+    "rows": [
+      [
+        "BISSELL Wash & Protect",
+        "1,5 L (doble concentrado)",
+        "Tapón dosificador",
+        "Manchas difíciles + protector",
+        "Baja espuma · sin lejía"
+      ],
+      [
+        "Kärcher RM 519",
+        "1 L concentrado",
+        "100–200 ml / 4 L (rinde 40 L)",
+        "Limpieza rápida multifibra",
+        "Fórmula de secado rápido"
+      ],
+      [
+        "Cecotec Clean&Spot",
+        "500 ml – 1 L específico",
+        "Dosis suave baja espuma",
+        "Equipos Conga y tapicerías",
+        "Segura para juntas y bombas"
+      ],
+      [
+        "Hoover Paws & Claws",
+        "1 L fórmula mascotas",
+        "Dosis según suciedad",
+        "Olores y manchas de perro/gato",
+        "Neutraliza olor sin cloro"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BISSELL Wash & Protect",
+      "badge": "Mejor fórmula global",
+      "bestFor": "Alfombras de salón de alto tránsito, manchas de café o comida y equipos portátiles SpotClean o lava-aspiradoras verticales.",
+      "dimensionsSpec": "Botella de 1,5 L (1.500 ml) — ref. Pro 1089N con tapón medidor",
+      "materialSpec": "Fórmula líquida 2× concentrada con tensioactivos no iónicos/aniónicos y StainProtect",
+      "pileSpec": "Apta para alfombras sintéticas, tapicerías y moquetas lavables al agua",
+      "careSpec": "Sin lejía ni fosfatos · Baja espuma · No usar en seda ni viscosa",
+      "priceRange": "19 – 29 €/$",
+      "keySpecs": [
+        "Doble concentración de larga duración",
+        "Tecnología StainProtect para repeler futuras manchas",
+        "Aroma limpio suave no invasivo",
+        "Segura para máquinas BISSELL y otros equipos de extracción"
+      ],
+      "pros": [
+        "Elimina cercos antiguos y grasa doméstica dejando sensación fresca sin residuo pegajoso",
+        "Excelente relación coste por lavado gracias a su formato de 1,5 litros",
+        "No corroe las bombas internas ni genera desbordamiento en el depósito sucio"
+      ],
+      "cons": [
+        "Hay que respetar estrictamente la dosis para evitar exceso de jabón en boquillas pequeñas",
+        "En orina muy penetrante conviene combinar con pretratamiento enzimático"
+      ],
+      "analysis": "BISSELL Wash & Protect Professional se ha ganado el puesto de referencia porque resuelve a la vez limpieza profunda y prevención. Además de disolver suciedad incrustada y olores domésticos cotidianos, incorpora un componente protector (StainProtect) que dificulta que el próximo derrame de café o barro penetre rápido en el hilo sintético. Es compatible no solo con equipos BISSELL, sino con la mayoría de limpiatapicerías domésticos de inyección-extracción.",
+      "queryES": "BISSELL Wash and Protect Pro 1.5L detergente",
+      "queryUS": "BISSELL Wash and Protect Pro carpet cleaner formula"
+    },
+    {
+      "name": "Kärcher RM 519",
+      "badge": "Mejor secado rápido",
+      "bestFor": "Quienes necesitan limpiar alfombras, sofás o asientos de coche en climas húmedos o invierno y acelerar el secado.",
+      "dimensionsSpec": "Botella de 1 L (1.000 ml) — ref. 6.295-771.0",
+      "materialSpec": "Detergente líquido concentrado alemán de secado rápido",
+      "pileSpec": "Alfombras, moquetas, tapicerías y textiles de automóvil",
+      "careSpec": "100–200 ml por cada 4 L de agua (< 50 °C) · 1 L rinde hasta 40 L",
+      "priceRange": "12 – 18 €/$",
+      "keySpecs": [
+        "Rinde hasta 40 litros de solución preparada",
+        "Envase fabricado en plástico reciclado",
+        "No exige aclarado extra en suciedad ligera",
+        "Fabricado en Alemania"
+      ],
+      "pros": [
+        "Precio por litro preparado extraordinariamente competitivo",
+        "Acorta sensiblemente el tiempo de humedad residual sobre el tejido",
+        "Ideal para limpiezas de mantenimiento periódico entre estaciones"
+      ],
+      "cons": [
+        "En manchas muy grasas u orgánicas requiere pulverizar previamente y esperar 5 minutos",
+        "Menos enfocado a neutralizar olores intensos de orina de mascota"
+      ],
+      "analysis": "Kärcher RM 519 es la opción favorita en Europa para lava-aspiradoras de trineo o portátiles. Su mayor baza técnica es una formulación equilibrada que no empapa en exceso ni deja restos jabonosos pegajosos que atraigan polvo dos días después. Para alfombras grandes que se lavan una o dos veces al año, su rendimiento de hasta 40 litros con una sola botella la hace imbatible en presupuesto.",
+      "queryES": "Karcher RM 519 limpiador alfombras 1L",
+      "queryUS": "Karcher RM 519 carpet and upholstery cleaner"
+    },
+    {
+      "name": "Cecotec Clean&Spot",
+      "badge": "Ideal para equipos Conga",
+      "bestFor": "Propietarios de limpiatapicerías Cecotec Conga Carpet&Spot Clean que desean líquidos específicos seguros para su máquina y tapicería.",
+      "dimensionsSpec": "Envases habituales de 500 ml a 1 L para diluir en depósito de agua limpia",
+      "materialSpec": "Solución líquida jabonosa de baja espuma orientada a textiles de hogar",
+      "pileSpec": "Alfombras lavables al agua, sofás, colchones y coche",
+      "careSpec": "Diluir con agua templada sin superar límites térmicos del depósito",
+      "priceRange": "10 – 19 €/$",
+      "keySpecs": [
+        "Pensado para máquinas compactas tipo Clean&Spot",
+        "Control estricto de espuma para proteger el motor",
+        "Aplicación polivalente en sofá y alfombra"
+      ],
+      "pros": [
+        "Precio muy asequible y fácil acceso en tiendas españolas",
+        "No deja olor químico intenso en colchones ni sofás de salón"
+      ],
+      "cons": [
+        "Menor disponibilidad fuera del mercado europeo",
+        "En suciedad incrustada de varios años ofrece algo menos de empuje que Wash & Protect"
+      ],
+      "analysis": "Las lava-aspiradoras compactas como la serie Conga Carpet&Spot tienen depósitos pequeños y sensores sensibles al exceso de espuma. Usar una fórmula dedicada de baja espuma evita errores típicos como llenar la manguera de burbujas y protege la garantía de la bomba y las juntas internas, resultando muy práctica para el mantenimiento trimestral de alfombras y sofás.",
+      "queryES": "Cecotec detergente limpiatapicerias Conga Clean Spot",
+      "queryUS": "low foam upholstery carpet cleaner solution"
+    },
+    {
+      "name": "Hoover Paws & Claws",
+      "badge": "Especial mascotas",
+      "bestFor": "Hogares con perros o gatos que necesitan retirar huellas de barro, babas y accidentes recientes con acción desodorizante.",
+      "dimensionsSpec": "Botella de 1 L (1.000 ml) / formatos equivalentes en US (oz)",
+      "materialSpec": "Solución líquida desodorizante pensada para suciedad animal",
+      "pileSpec": "Alfombras sintéticas, tapicerías y zonas de descanso de mascotas",
+      "careSpec": "Segura para uso doméstico frecuente tras secado completo",
+      "priceRange": "14 – 24 €/$",
+      "keySpecs": [
+        "Orientada a manchas y olores de mascotas",
+        "Compatible con limpiadores portátiles Hoover y similares",
+        "Acción refrescante sobre tejidos muy usados"
+      ],
+      "pros": [
+        "Supera a las fórmulas estándar neutralizando olor a perro mojado o huellas",
+        "Sencilla de dosificar para intervenciones rápidas en manchas puntuales"
+      ],
+      "cons": [
+        "No sustituye un pretratamiento enzimático puro en orina seca de hace semanas",
+        "Stock más variable en Amazon ES frente a Kärcher o BISSELL"
+      ],
+      "analysis": "Si el motivo principal por el que sacas la lava-aspiradora del armario son las huellas del paseo lluvioso o el olor residual donde suele dormir tu perro, Hoover Paws & Claws entrega un refuerzo desodorizante muy agradecido sin recurrir a perfumes empalagosos que irriten el olfato del animal.",
+      "queryES": "Hoover Paws and Claws limpiador alfombras mascotas",
+      "queryUS": "Hoover Paws and Claws carpet cleaner solution"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-usar-jabon-normal",
+      "heading": "Por qué jamás debes echar lavavajillas, detergente de ropa ni suavizante al depósito",
+      "level": 2,
+      "paragraphs": [
+        "Es la consulta más repetida tras estrenar una lava-aspiradora: si en casa ya tengo jabón líquido de lavadora o friegaplatos, ¿por qué pagar por un champú específico? La respuesta es física y mecánica. Los jabones domésticos generan espuma densa diseñada para agitación en tambor o fregadero, no para circuitos presurizados de extracción.",
+        "Cuando esa espuma entra en el depósito de agua sucia, satura el flotador de seguridad, apaga el motor antes de tiempo o incluso se cuela hacia la turbina causando averías costosas. Además, el residuo pegajoso que dejan esos detergentes en la alfombra actúa como un imán de polvo: a la semana siguiente la mancha parece haber vuelto más oscura."
+      ],
+      "bullets": [
+        "Los líquidos específicos incorporan agentes antiespumantes que cuidan juntas y motor.",
+        "Mantienen pH equilibrado para no desteñir tintes textiles sintéticos.",
+        "Se extraen casi al 100% durante la pasada de succión en seco sin dejar película grasa."
+      ]
+    },
+    {
+      "id": "como-dosificar-y-temperatura-agua",
+      "heading": "Regla de oro de dosificación y temperatura segura del agua",
+      "level": 2,
+      "paragraphs": [
+        "Mide siempre con el tapón dosificador sobre agua tibia (máximo 45–50 °C según manual). Doblar la dosis obliga a dar más pasadas de aclarado y alarga el secado; evita el agua hirviendo porque fija manchas proteicas y ablanda el látex."
+      ],
+      "callout": {
+        "label": "Aclarado final con agua limpia",
+        "text": "Una última pasada solo con agua tibia y doble succión evita residuos jabonosos y recupera el brillo del pelo."
+      }
+    },
+    {
+      "id": "compatibilidad-entre-marcas-y-tejidos",
+      "heading": "Compatibilidad entre marcas y tejidos delicados",
+      "level": 2,
+      "paragraphs": [
+        "Las fórmulas de baja espuma como Kärcher RM 519 o BISSELL Wash & Protect funcionan bien en casi cualquier lava-aspiradora respetando siempre la dilución del fabricante y el nivel máximo del tanque limpio. No obstante, revisa el manual si tu equipo sigue en garantía para confirmar qué aditivos recomienda la marca.",
+        "En textiles, estos champús líquidos rinden de maravilla sobre poliéster, polipropileno, poliamida y tapicerías lavables al agua. Evita aplicarlos en seda, viscosa, yute o sisal, y haz siempre una prueba discreta en una esquina oculta antes de abordar una alfombra de color oscuro intenso o de algodón artesanal."
+      ]
+    },
+    {
+      "id": "cuanto-dura-y-almacenamiento",
+      "heading": "Rendimiento y conservación",
+      "level": 2,
+      "paragraphs": [
+        "Un litro de Kärcher RM 519 rinde hasta 40 litros de mezcla útil, suficiente para varias limpiezas anuales en sofás y alfombras medianas. BISSELL Wash & Protect de 1,5 L dura meses incluso en hogares con mascotas y niños que recurren a la máquina cada pocas semanas.",
+        "Guarda siempre las botellas bien cerradas en posición vertical, lejos de heladas invernales, radiadores y luz solar directa para conservar la estabilidad de los tensioactivos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: qué detergente elegir según tu equipo",
+    "paragraphs": [
+      "Elige BISSELL Wash & Protect Pro (1,5 L) por su poder antimanchas con StainProtect. Prefiere Kärcher RM 519 si buscas ahorro por litro y secado rápido.",
+      "Para equipos Conga Carpet&Spot encaja Cecotec Clean&Spot, mientras que Hoover Paws & Claws sobresale contra olores de mascotas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar vinagre blanco en el depósito?",
+      "answer": "No de forma habitual: su acidez puede deteriorar juntas internas y no sustituye a un detergente antiespumante."
+    },
+    {
+      "question": "¿Sirven estos champús en alfombras de lana?",
+      "answer": "Solo si el fabricante lo autoriza y probando antes en una esquina oculta; la lana pide pH neutro y mínima humedad."
+    },
+    {
+      "question": "¿Por qué quedó la alfombra acartonada?",
+      "answer": "Por exceso de jabón sin aclarar. Da una pasada solo con agua tibia y dos pasadas de succión en seco."
+    },
+    {
+      "question": "¿Valen también para sofás y asientos de coche?",
+      "answer": "Sí, están formulados para textiles sintéticos de tapicería lavables al agua y tapicerías de automóvil."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-aspiradoras-lava-alfombras-tapicerias",
+    "mejores-quitamanchas-limpiadores-enzimaticos-alfombras",
+    "bissell-spotclean-hydrosteam-3700n-analisis-opiniones"
+  ]
+}

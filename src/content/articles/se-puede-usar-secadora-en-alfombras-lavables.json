@@ -1,0 +1,178 @@
+{
+  "id": 188,
+  "slug": "se-puede-usar-secadora-en-alfombras-lavables",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-lavables",
+  "title": "¿Se puede meter una alfombra lavable en la secadora?",
+  "metaDescription": "Descubre si puedes usar secadora en alfombras lavables según el tejido y su base TPR o algodón, con tabla de riesgos y secado seguro en casa.",
+  "primaryKeyword": "alfombra lavable en secadora",
+  "secondaryKeywords": [
+    "alfombra lavable en guía práctica",
+    "alfombra lavable en trucos casa",
+    "alfombras lavables consejos",
+    "cuidados alfombra lavable en"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Todos los formatos lavables",
+    "material": "Algodón, poliéster, TPR y 2 piezas",
+    "careOrBacking": "Secado al aire · Solo fundas sin goma"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "5 min de lectura",
+  "wordCount": 997,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Por regla general, no conviene meter una alfombra lavable en la secadora con calor. Las altas temperaturas encogen el algodón, agrietan la base antideslizante de goma TPR o látex y deforman los bordes. Solo las fundas textiles separables sin goma, como Ruggable, admiten secado suave a baja temperatura; para el resto, el secado horizontal a la sombra sigue siendo la opción más segura.",
+  "products": [
+    {
+      "name": "Ruggable Kamran Lavable 2 piezas",
+      "badge": "Apta secadora baja",
+      "bestFor": "Quienes necesitan lavar y secar rápido fundas grandes sin depender de tendederos ni balcones.",
+      "materialSpec": "Funda poliéster separable sin base pegada",
+      "careSpec": "Lavadora 30 °C · Secadora baja temperatura",
+      "priceRange": "229 – 449 €/$",
+      "keySpecs": [
+        "Funda independiente del pad antideslizante",
+        "Resiste ciclos frecuentes de secado suave"
+      ],
+      "pros": [
+        "Única categoría pensada específicamente para tolerar tambor de secadora baja"
+      ],
+      "cons": [
+        "La base Cling nunca debe entrar en la secadora"
+      ],
+      "analysis": "Al separar el tejido superior de la lámina de sujeción, eliminas el riesgo de derretir adhesivos o cuartear gomas durante el ciclo térmico.",
+      "queryES": "Ruggable alfombra lavable dos piezas",
+      "queryUS": "Ruggable two piece washable rug"
+    },
+    {
+      "name": "Tendedero plegable de alas XL",
+      "badge": "Secado seguro en casa",
+      "bestFor": "Secar en horizontal alfombras de algodón o TPR evitando marcas de pinzas y calor destructivo.",
+      "materialSpec": "Acero / aluminio con varillas reforzadas",
+      "careSpec": "Soporte de hasta 20 kg · Plegado compacto",
+      "priceRange": "35 – 65 €/$",
+      "keySpecs": [
+        "Dos alas anchas para repartir peso",
+        "Ideal para interior ventilado o terraza a la sombra"
+      ],
+      "pros": [
+        "Alarga años la vida de bases TPR y evita encogimientos"
+      ],
+      "cons": [
+        "Requiere más espacio durante las horas de secado"
+      ],
+      "analysis": "Es el accesorio más rentable si lavas alfombras de una sola pieza en invierno: reparte la carga uniformemente sin deformar esquinas.",
+      "queryES": "tendedero grande plegable alas reforzado alfombras",
+      "queryUS": "heavy duty folding drying rack for rugs"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-ocurre-dentro-del-tambor-caliente",
+      "heading": "Qué le pasa realmente a una alfombra cuando entra en la secadora",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de una sábana o una toalla fina, una alfombra combina capas distintas que reaccionan de manera opuesta al calor. La superficie textil absorbe humedad y se contrae al perder agua rápidamente, mientras el respaldo —ya sea goma TPR, puntos de silicona, látex o adhesivo textil— se ablanda, pierde elasticidad y se reseca al enfriarse.",
+        "Cuando esa base vuelve al suelo del salón, empieza a soltar polvillo blanco cada vez que mueves la pieza o pierde el agarre antideslizante convirtiendo el pasillo en una pista resbaladiza. Además, el peso húmedo concentrado contra las palas del tambor fuerza los rodamientos y puede desencadenar vibraciones fuertes."
+      ],
+      "bullets": [
+        "En algodón natural (como Lorena Canals), el calor intenso provoca encogimientos de hasta el 6 % al 8 %.",
+        "En modelos baratos de poliéster con base TPR, aparecen burbujas, bordes ondulados y grietas permanentes.",
+        "En secadoras con bomba de calor o condensación, el exceso de pelusa de algodón obstruye rápidamente los filtros."
+      ]
+    },
+    {
+      "id": "tabla-compatibilidad-secadora-por-tipo",
+      "heading": "Compatibilidad real con secadora según el tipo de alfombra lavable",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pulsar el botón de inicio, comprueba siempre la etiqueta cosida al reverso y compara tu modelo con esta tabla orientativa de comportamiento térmico."
+      ],
+      "table": {
+        "headers": [
+          "Tipo de alfombra lavable",
+          "Secadora permitida",
+          "Temperatura segura",
+          "Riesgo principal con calor"
+        ],
+        "rows": [
+          [
+            "Funda 2 piezas (Ruggable)",
+            "Sí, solo la funda",
+            "Baja o aire frío",
+            "Arrugas leves si se deja parada"
+          ],
+          [
+            "Algodón artesanal (Lorena Canals)",
+            "No (salvo aire frío breve)",
+            "Sin calor (0–20 °C)",
+            "Encogimiento y exceso de pelusa"
+          ],
+          [
+            "1 pieza poliéster + base TPR (Lahome)",
+            "No recomendada",
+            "Ninguna",
+            "Cuarteo y pérdida de adherencia"
+          ],
+          [
+            "Polipropileno plano / vinilo / lana",
+            "Nunca",
+            "Ninguna",
+            "Deformación severa o fusión"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "alternativas-secado-rapido-invierno",
+      "heading": "Cómo secar una alfombra lavada rápido en invierno sin estropearla",
+      "level": 2,
+      "paragraphs": [
+        "Que no debas usar la secadora no significa esperar tres días con la alfombra húmeda. El truco empieza en la lavadora: programa un centrifugado moderado de 400 a 600 rpm que retire el agua sobrante sin machacar la base de goma. Nada más terminar, sacúdela con energía dos veces para soltar las fibras y evitar pliegues duros.",
+        "Extiéndela después horizontalmente sobre un tendedero de alas paralelo o encima de dos sillas separadas en una habitación con ventana entreabierta. Si hay humedad ambiental alta, apunta un ventilador oscilante de salón en diagonal hacia la cara superior; la circulación constante de aire seco reduce el tiempo total casi a la mitad sin aplicar calor agresivo."
+      ],
+      "callout": {
+        "label": "Error típico con pinzas y radiadores",
+        "text": "Nunca cuelgues una alfombra mojada de dos pinzas ni la apoyes encima de un radiador caliente. El peso estira las esquinas en forma de trapecio y el contacto térmico directo reseca el reverso en una sola tarde."
+      }
+    },
+    {
+      "id": "que-hacer-si-ya-entro-en-secadora",
+      "heading": "Qué hacer si ya metiste una alfombra en la secadora por error",
+      "level": 2,
+      "paragraphs": [
+        "Si sacaste una alfombra de algodón encogida u ondulada tras un descuido, no la vuelvas a meter. Humedécela ligeramente con un pulverizador de agua fría sobre el suelo limpio, estírala con cuidado en ambos ejes usando las manos y apoya libros pesados planos en las cuatro esquinas durante 24 horas para relajar la fibra. En cambio, si el daño ocurrió en una base TPR resquebrajada o polvorienta, no tiene reparación química: conviene añadir debajo una malla antideslizante nueva para seguir aprovechando la cara superior mientras aguante estéticamente.",
+        "Para evitar repetir el susto en el futuro, revisa el símbolo de secado en la etiqueta textil: un cuadrado con un círculo dentro y una aspa encima prohíbe expresamente cualquier ciclo de tambor. Si necesitas lavar una pieza grande de 160×230 o 200×300 cm en temporada fría, la lavadora industrial de una lavandería autoservicio deja la alfombra muchísimo mejor centrifugada y facilita el secado posterior en casa en apenas media jornada con un ventilador suave."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar al menos el programa de aire frío sin calor?",
+      "answer": "En piezas pequeñas de algodón flexible puede ayudar a soltar pelusa durante 10 o 15 minutos, pero evita meter alfombras con base de goma TPR o formatos pesados que puedan dañar el tambor."
+    },
+    {
+      "question": "¿Cuánto tarda en secarse al aire una alfombra lavable de 140×200 cm?",
+      "answer": "Las de poliéster fino suelen estar listas en 6 a 12 horas en interior ventilado. Las de algodón denso necesitan entre 18 y 36 horas según la humedad ambiental."
+    },
+    {
+      "question": "¿Es seguro volver a ponerla sobre parquet si aún está algo fresca?",
+      "answer": "No. Asegúrate siempre de que el reverso esté completamente seco antes de apoyarla en madera o tarima laminada, porque la humedad atrapada oscurece el barniz y genera olor a cerrado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-lavables-lavadora-calidad-precio",
+    "mejores-alfombras-lavables-mascotas-perros-gatos",
+    "lorena-canals-bereber-criss-cross-analisis-opiniones"
+  ]
+}

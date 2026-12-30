@@ -1,0 +1,189 @@
+{
+  "id": 201,
+  "slug": "como-elegir-grosor-alfombra-lavable-bajo-puertas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-lavables",
+  "title": "Qué grosor máximo de alfombra permite abrir puertas sin rozar",
+  "metaDescription": "Qué grosor máximo de alfombra permite abrir puertas sin rozar: cómo medir la holgura exacta en milímetros, tabla por material y soluciones.",
+  "primaryKeyword": "grosor alfombra para que abra la puerta",
+  "secondaryKeywords": [
+    "grosor alfombra para guía práctica",
+    "grosor alfombra para trucos casa",
+    "alfombras lavables consejos",
+    "cuidados grosor alfombra para"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Holgura puerta: medir en mm reales",
+    "material": "Tejido plano, lavables, felpudos y base",
+    "pileHeightMm": "3 – 10 mm perfil bajo compatible",
+    "careOrBacking": "Resta 2–3 mm de margen de seguridad"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-20",
+  "publishedAt": "2027-04-20",
+  "updatedAt": "2027-04-20",
+  "readTime": "5 min de lectura",
+  "wordCount": 979,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El grosor máximo seguro para abrir una puerta sin rozar equivale a la holgura libre medida en su punto más bajo menos 2 a 3 milímetros de margen (por ejemplo, si caben 12 mm, elige máximo 9–10 mm sumando alfombra y base). Las alfombras lavables planas o felpudos de 4 a 7 mm encajan bajo casi cualquier puerta.",
+  "products": [
+    {
+      "name": "Ruggable Clásica (Cubierta Plana + Pad Fino)",
+      "badge": "Perfil ultrabajo lavable",
+      "bestFor": "Recibidores, cocinas y pasillos con puertas interiores muy ajustadas al suelo (8–10 mm libres).",
+      "materialSpec": "Poliéster plano hidrófobo + base fina adherente",
+      "pileSpec": "Aprox. 6 – 7 mm totales con pad estándar",
+      "priceRange": "129 – 289 €/$",
+      "keySpecs": [
+        "No se atasca bajo puertas estándar",
+        "Funda desmontable lavable a 30 °C"
+      ],
+      "pros": [
+        "Combina perfil ultrafino con excelente agarre antideslizante"
+      ],
+      "cons": [
+        "Evita pedir el pad acolchado grueso si tu puerta es baja"
+      ],
+      "analysis": "Cuando tienes menos de un centímetro bajo la hoja de entrada, las lavables en tejido plano de una o dos piezas evitan cepillar la puerta o doblar la esquina cada vez que entras.",
+      "queryES": "Ruggable alfombra lavable fina entrada",
+      "queryUS": "Ruggable low pile classic washable rug"
+    },
+    {
+      "name": "XFasten Cinta Doble Cara Ultrafina (0,25 mm)",
+      "badge": "Fijación sin sumar altura",
+      "bestFor": "Asegurar alfombras bajo puertas donde una base de fieltro de 3–6 mm haría que rozase la madera.",
+      "materialSpec": "Malla adhesiva siliconada (0,25 mm)",
+      "priceRange": "12 – 26 €/$",
+      "keySpecs": [
+        "Suma prácticamente cero milímetros reales",
+        "Retirada limpia sobre suelos sellados"
+      ],
+      "pros": [
+        "Impide que la puerta empuje y arrugue el borde textil al abrir"
+      ],
+      "cons": [
+        "No aporta acolchado térmico bajo el pie"
+      ],
+      "analysis": "En entradas justísimas, sustituir una base de goma por cinta ultrafina te regala los 3 mm críticos para que la puerta deslice libre sin enganchar la alfombra.",
+      "queryES": "XFasten cinta alfombra ultrafina",
+      "queryUS": "XFasten thin double sided rug tape"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-medir-holgura-real-en-tres-puntos",
+      "heading": "Cómo medir la holgura real (el suelo nunca es totalmente plano)",
+      "level": 2,
+      "paragraphs": [
+        "Medir únicamente el hueco bajo la puerta cerrada lleva a cientos de devoluciones cada mes. Muchos pisos de parquet, baldosa antigua o madera maciza presentan leves desniveles de 2 a 4 mm a lo largo del arco de giro.",
+        "Toma una regla milimetrada o monedas apiladas (una moneda de 2 € mide unos 2,2 mm de grosor; una de 1 € ronda 2,3 mm) y comprueba la distancia en tres puntos: junto a las bisagras, en el centro del recorrido y en el extremo de apertura completa de la hoja. Usa siempre la medida más pequeña de las tres y réstale 2–3 mm de seguridad."
+      ],
+      "bullets": [
+        "Ojo a la altura total del producto: muchos anuncios citan solo la altura del pelo y omiten los 2–3 mm del respaldo.",
+        "Si añades base antideslizante, suma también su espesor exacto antes de comprar.",
+        "Recuerda que el borde cosido o ribete de algunas alfombras es 1–2 mm más alto que el pelo central."
+      ]
+    },
+    {
+      "id": "tabla-grosor-por-tipo-alfombra",
+      "heading": "Grosor real habitual (con base incluida) por tipo de alfombra",
+      "level": 2,
+      "paragraphs": [
+        "Utiliza esta tabla de referencia rápida para descartar al instante modelos que bloquearían tu puerta de entrada o armario."
+      ],
+      "table": {
+        "caption": "Compatibilidad orientativa de grosores frente a la holgura libre de la puerta.",
+        "headers": [
+          "Tipo de alfombra",
+          "Grosor total habitual",
+          "Holgura mínima recomendada",
+          "Riesgo de roce"
+        ],
+        "rows": [
+          [
+            "Lavable ultrafina / jacquard plano",
+            "3 – 6 mm",
+            "8 – 9 mm",
+            "Muy bajo"
+          ],
+          [
+            "Ruggable clásica + pad estándar",
+            "6 – 8 mm",
+            "10 – 11 mm",
+            "Bajo"
+          ],
+          [
+            "Flatweave polipropileno / sisal",
+            "6 – 9 mm",
+            "11 – 12 mm",
+            "Bajo-medio"
+          ],
+          [
+            "Algodón lavable (tipo Lorena Canals)",
+            "12 – 15 mm",
+            "17 – 18 mm",
+            "Alto si puerta justa"
+          ],
+          [
+            "Shaggy / pelo largo dormitorio",
+            "35 – 50 mm",
+            "Solo fuera del arco de puerta",
+            "Casi seguro"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-ficha-amazon-grosor",
+      "heading": "La trampa de la ficha: \"altura del pelo\" no es \"grosor total\"",
+      "level": 2,
+      "paragraphs": [
+        "Un fallo muy común en fichas de Amazon consiste en leer \"altura de pelo: 8 mm\" y dar por hecho que entrará bajo una puerta con 10 mm libres. Si la alfombra incorpora urdimbre gruesa de yute más látex antideslizante inferior o borde sobrehilado, el espesor total físico alcanza fácilmente los 11 o 12 mm.",
+        "Además, incluso cuando roza ligeramente sin atascarse, el barrido repetido de la madera termina deshilachando el hilo del borde y empujando el extremo formando un bulto antiestético justo al abrir."
+      ],
+      "callout": {
+        "label": "Truco con el pie de la puerta",
+        "text": "Si tu alfombra actual se engancha solo por uno o dos milímetros y no quieres devolverla, comprueba si es posible elevar la hoja con arandelas de latón en las bisagras (solución limpia y completamente reversible en pisos de alquiler)."
+      }
+    },
+    {
+      "id": "soluciones-si-la-puerta-ya-roza",
+      "heading": "Qué opciones tienes si la holgura de tu casa es inferior a 8 mm",
+      "level": 2,
+      "paragraphs": [
+        "En viviendas modernas con puertas acorazadas muy herméticas o suelos recién recrecidos sobre baldosa antigua, a veces solo quedan entre 4 y 7 mm de espacio libre. En ese caso, coloca la alfombra ligeramente desplazada 15–20 cm más allá del radio de apertura de la hoja, o busca felpudos vinílicos de 2–3 mm pegados a ras de suelo con cinta ultrafina.",
+        "Si es una puerta interior de madera maciza de tu propiedad y quieres usar una pieza más mullida de 12 mm, cepillar 3–5 mm en la base inferior es una operación rápida para un carpintero que resuelve el problema para siempre sin alterar el aspecto frontal."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una alfombra de algodón de 15 mm se aplasta lo suficiente para dejar pasar una puerta de 12 mm?",
+      "answer": "Aunque el pelo blando cede ligeramente, la puerta arrastra la tela al abrir, arruga el borde y acaba rompiendo las costuras o levantando la esquina hacia arriba. Mejor mantener siempre un margen positivo de 2–3 mm."
+    },
+    {
+      "question": "¿Sirven las arandelas en las bisagras para todas las puertas?",
+      "answer": "Únicamente si hay holgura libre arriba en el marco superior (cercos) y en la chapa del resbalón. Si la puerta ya toca el marco superior al cerrarla, levantarla impedirá que el pestillo cierre con suavidad."
+    },
+    {
+      "question": "¿Las bases antideslizantes siempre estorban bajo las puertas?",
+      "answer": "Las de fieltro mullido suman entre 3,3 y 6,3 mm y sí pueden bloquear una hoja ajustada. Si el espacio es crítico, recurre a cinta doble cara ultrafina de 0,25 mm o a una alfombra que ya incluya microventosas o goma fina TPR integrada."
+    },
+    {
+      "question": "¿Cambia la holgura de una puerta de madera entre verano e invierno?",
+      "answer": "Sí, en zonas muy húmedas o junto al mar la madera maciza puede hincharse entre 1 y 2 mm durante el invierno, razón adicional para no apurar jamás la medida exacta al milímetro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-lavables-lavadora-calidad-precio",
+    "mejores-alfombras-lavables-mascotas-perros-gatos",
+    "lorena-canals-bereber-criss-cross-analisis-opiniones"
+  ]
+}

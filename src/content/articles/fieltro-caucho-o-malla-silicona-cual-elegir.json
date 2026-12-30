@@ -1,0 +1,184 @@
+{
+  "id": 320,
+  "slug": "fieltro-caucho-o-malla-silicona-cual-elegir",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bases-antideslizantes-fijacion",
+  "title": "Fieltro + caucho vs malla de silicona: guía según tu tipo de suelo",
+  "metaDescription": "Compara bases de fieltro con caucho frente a mallas de silicona o PVC bajo alfombras: agarre, protección del parquet, suelo radiante y tabla guía.",
+  "primaryKeyword": "fieltro o goma bajo alfombra",
+  "secondaryKeywords": [
+    "fieltro o goma guía práctica",
+    "fieltro o goma trucos casa",
+    "bases antideslizantes fijacion consejos",
+    "cuidados fieltro o goma"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Recortables a 60×120 – 240×340 cm",
+    "material": "Fieltro + caucho natural o malla PVC/silicona",
+    "careOrBacking": "Sin plastificantes en vinilo o barniz"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "5 min de lectura",
+  "wordCount": 1006,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Elige una base de fieltro con caucho natural si buscas amortiguación extra, aislamiento acústico y protección real bajo alfombras pesadas en salón o dormitorio. Opta por una malla fina de silicona o PVC libre de ftalatos cuando tengas puertas muy bajas, alfombras lavables ligeras o presupuesto ajustado, comprobando siempre que no manche suelos de vinilo ni parquet recién barnizado.",
+  "products": [
+    {
+      "name": "Gorilla Grip Felt & Rubber Rug Pad",
+      "badge": "Protección completa",
+      "bestFor": "Salones y dormitorios con parquet, madera natural o baldosa que buscan suavidad y cero desplazamiento.",
+      "materialSpec": "Fieltro denso reciclado + caucho natural",
+      "careSpec": "Recortable con tijeras · Limpieza con paño húmedo",
+      "priceRange": "30 – 85 €/$",
+      "keySpecs": [
+        "Grosor disponible 3–6 mm",
+        "Sin pegamento ni olor fuerte"
+      ],
+      "pros": [
+        "Protege el barniz de la madera y amortigua el paso diario"
+      ],
+      "cons": [
+        "No apta si la puerta pasa muy justa del suelo"
+      ],
+      "analysis": "La doble cara permite apoyar el caucho texturizado contra suelos lisos y el fieltro contra el reverso de la alfombra, evitando tanto el deslizamiento como las marcas abrasivas de bases rígidas de yute.",
+      "queryES": "Gorilla Grip base fieltro caucho alfombra",
+      "queryUS": "Gorilla Grip felt and rubber rug pad"
+    },
+    {
+      "name": "Floordirekt Base de Vellón Antideslizante",
+      "badge": "Ideal suelo radiante",
+      "bestFor": "Suelos calefactados o vinilos delicados que necesiten un soporte transpirable y fino sin goma pegajosa.",
+      "materialSpec": "Vellón punzonado de poliéster transpirable",
+      "careSpec": "Lavable 30 °C solo agua · Recortable",
+      "priceRange": "18 – 55 €/$",
+      "keySpecs": [
+        "Perfil ultrafino 2–3 mm",
+        "Baja resistencia térmica"
+      ],
+      "pros": [
+        "Deja pasar el calor con eficiencia y cuida tarimas sensibles"
+      ],
+      "cons": [
+        "Menos acolchamiento que el fieltro con caucho grueso"
+      ],
+      "analysis": "Una solución especialmente inteligente si tienes calefacción radiante o temes las reacciones químicas entre mallas plásticas baratas y suelos laminados o de madera aceitada.",
+      "queryES": "Floordirekt base vellon antideslizante alfombra",
+      "queryUS": "fleece breathable rug pad underfloor heating"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-estructural-materiales",
+      "heading": "Cómo funciona cada base debajo de la alfombra",
+      "level": 2,
+      "paragraphs": [
+        "No todas las bases antideslizantes cumplen la misma función. Una malla abierta económica trabaja por simple fricción puntual: su estructura perforada frena el deslizamiento de alfombras ligeras sobre baldosa o tarima, pero no aporta apenas colchón ni impide que el reverso áspero de una alfombra de yute o polipropileno raye el barniz con la arenilla acumulada debajo.",
+        "Por su parte, un pad combinado de fieltro prensado y caucho natural actúa en dos frentes. El fieltro superior agarra las fibras de la alfombra y absorbe el peso de las pisadas y las patas de los muebles, mientras el caucho natural inferior ofrece adherencia continua sin migrar plastificantes hacia el pavimento."
+      ]
+    },
+    {
+      "id": "tabla-eleccion-por-tipo-de-suelo",
+      "heading": "Qué base elegir según tu tipo de suelo y uso real",
+      "level": 2,
+      "paragraphs": [
+        "El material del pavimento determina qué base es segura a largo plazo y cuál podría dejar sombras, amarilleamiento o huellas de rejilla tras unos meses."
+      ],
+      "table": {
+        "headers": [
+          "Tipo de suelo",
+          "Mejor opción",
+          "Alternativa válida",
+          "Precaución fundamental"
+        ],
+        "rows": [
+          [
+            "Parquet o madera natural barnizada",
+            "Fieltro + caucho natural 4–6 mm",
+            "Vellón transpirable 2–3 mm",
+            "Evitar mallas PVC baratas y látex sintético"
+          ],
+          [
+            "Laminado o tarima flotante",
+            "Fieltro + caucho natural 3–4 mm",
+            "Malla silicona sin ftalatos",
+            "No usar adhesivos agresivos permanentes"
+          ],
+          [
+            "Vinilo (LVT / SPC) o linóleo",
+            "Vellón de poliéster o fieltro puro",
+            "Malla etiquetada «safe for vinyl»",
+            "El caucho y el PVC reaccionan decolorando el vinilo"
+          ],
+          [
+            "Gres porcelánico, mármol o terrazo",
+            "Fieltro + caucho o malla densa",
+            "Malla silicona reforzada",
+            "Limpiar bien el polvo antes de colocarla"
+          ],
+          [
+            "Suelo radiante (agua o eléctrico)",
+            "Vellón fino o caucho natural abierto",
+            "Fieltro fino de 2–3 mm",
+            "Mantener resistencia térmica total <= 0,15 m²K/W"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "riesgo-quimico-y-marcas-cuadricula",
+      "heading": "Por qué algunas mallas baratas dejan marcada la cuadrícula en el suelo",
+      "level": 2,
+      "paragraphs": [
+        "En hogares con madera barnizada al agua, suelos de vinilo o mármol poroso, el problema más temido ocurre al levantar una malla barata de PVC tras el verano: aparece una sombra amarillenta en forma de rejilla difícil de pulir. Ese daño suele deberse a la migración de plastificantes cuando sube la temperatura ambiente o el sol incide de forma directa sobre la alfombra.",
+        "Para evitar sustos, comprueba siempre tres factores: elige caucho natural puro o fieltro libre de adhesivos, espera entre dos y tres meses tras un barnizado o aceitado reciente antes de apoyar cualquier base y levanta la alfombra cada trimestre para ventilar y retirar microarenilla atrapada."
+      ],
+      "callout": {
+        "label": "Cómo recortar sin estropear el borde",
+        "text": "Corta cualquier base entre 2 y 3 cm (1 pulgada) más pequeña por cada lado que la alfombra. Así el perímetro cae suavemente hasta tocar el suelo, evitando rebordes duros que provoquen tropiezos."
+      }
+    },
+    {
+      "id": "confort-acustico-y-durabilidad",
+      "heading": "Amortiguación, aislamiento de ruido y compatibilidad con robots",
+      "level": 2,
+      "paragraphs": [
+        "Añadir 5 o 6 mm de fieltro bajo una alfombra delgada de algodón o un diseño plano estampado transforma radicalmente su pisada: da sensación de alfombra de gama alta, alarga la vida de la urdimbre al reducir el aplastamiento contra la cerámica dura y mejora de forma sensible la atenuación del ruido de pisadas hacia los vecinos de abajo.",
+        "Si utilizas una alfombra muy pequeña en el baño o ante un fregadero donde la puerta deja pocos milímetros, una malla lavable de buena calidad sí compensa por su delgadez y facilidad de aclarado bajo el grifo. Eso sí, revísala una vez al año: cuando el tacto se vuelva resbaladizo o suelte polvo blanco, toca reemplazarla."
+      ],
+      "bullets": [
+        "En alfombras pesadas de lana de 200×300 cm, una base de fieltro puro suele bastar porque el propio peso evita desplazamientos.",
+        "Para pasillos estrechos con mucho paso, prioriza caucho natural de buen agarre y altura contenida de 3 mm.",
+        "Aspira también por encima de la base cada seis meses para que el polvo fino no actúe como lija bajo la alfombra."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El fieltro solo (sin goma) resbala en el parquet?",
+      "answer": "Bajo alfombras ligeras o estrechas sí puede deslizarse sobre tarima pulida. Funciona mejor con alfombras pesadas de salón parcialmente sujetas por el sofá o combinando una capa inferior de caucho natural."
+    },
+    {
+      "question": "¿Puedo lavar en lavadora una base antideslizante de fieltro y caucho?",
+      "answer": "No conviene meter las gruesas de fieltro + caucho en lavadora porque deforman la capa adherente. En cambio, las bases finas de vellón sintético y algunas mallas de silicona sí admiten lavado suave a 30 °C solo con agua."
+    },
+    {
+      "question": "¿Qué lado va hacia el suelo en una base mixta de fieltro y caucho?",
+      "answer": "Sobre suelos duros (parquet, laminado o baldosa), la cara rugosa de caucho va contra el suelo y el fieltro suave hacia arriba agarrando la alfombra. Si la colocas encima de moqueta, invierte la orientación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-mallas-antideslizantes-bajo-alfombra",
+    "mejores-cintas-tensores-esquinas-fijar-alfombras",
+    "gorilla-grip-felt-rubber-rug-pad-analisis"
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "id": 184,
+  "slug": "que-temperatura-detergente-usar-alfombra-algodon",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-lavables",
+  "title": "Temperatura y detergente ideal para alfombras de algodón",
+  "metaDescription": "Temperatura exacta y detergente recomendado para lavar alfombras de algodón sin encoger ni desteñir: dosis, productos prohibidos y tabla por manchas.",
+  "primaryKeyword": "temperatura lavado alfombra algodón",
+  "secondaryKeywords": [
+    "temperatura lavado alfombra guía práctica",
+    "temperatura lavado alfombra trucos casa",
+    "alfombras lavables consejos",
+    "cuidados temperatura lavado alfombra"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Todas las alfombras lavables de algodón",
+    "material": "100% algodón y tintes naturales",
+    "careOrBacking": "Máx. 30 °C · Jabón líquido neutro"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "5 min de lectura",
+  "wordCount": 1010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La temperatura ideal para lavar una alfombra de algodón es agua fría (20 °C) o un máximo de 30 °C en ciclo delicado, evitando siempre 40 °C o más para frenar el encogimiento y la pérdida de color. Usa media dosis de detergente líquido neutro sin blanqueadores ópticos, suavizante ni lejía, con centrifugado suave de 400 a 600 rpm.",
+  "products": [
+    {
+      "name": "Lorena Canals Azteca Natural",
+      "badge": "Referencia en tintes naturales",
+      "bestFor": "Familias que buscan algodón libre de tóxicos preparado para lavados frecuentes a 30 °C.",
+      "materialSpec": "100% algodón natural sin base rígida",
+      "careSpec": "Lavado delicado 30 °C máx.",
+      "priceRange": "159 – 219 €/$",
+      "keySpecs": [
+        "Sin colas ni látex",
+        "Certificación infantil AITEX"
+      ],
+      "pros": [
+        "Diseñada específicamente para sobrevivir decenas de ciclos suaves"
+      ],
+      "cons": [
+        "Requiere jabón neutro sin perfume agresivo ni suavizante"
+      ],
+      "analysis": "En alfombras teñidas de forma natural sin fijadores químicos fuertes, respetar el límite de 30 °C y el detergente suave resulta decisivo para mantener intacto el tono crema y los trazos oscuros.",
+      "queryES": "Lorena Canals Azteca Natural alfombra lavable",
+      "queryUS": "Lorena Canals Azteca Natural washable rug"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-30-grados-es-el-limite-exacto",
+      "heading": "Qué ocurre con el algodón a 20 °C, 30 °C, 40 °C y 60 °C",
+      "level": 2,
+      "paragraphs": [
+        "Las fibras vegetales de algodón se contraen naturalmente en contacto con el agua caliente y la agitación mecánica. En una prenda pequeña quizá apenas notes un centímetro, pero en una alfombra de 140×200 cm o 170×240 cm un encogimiento del 6% o 7% supone perder más de diez centímetros de largo y generar bordes ondulados difíciles de estirar.",
+        "Por eso las principales marcas textiles coinciden en el techo de 30 °C: es la temperatura suficiente para activar un detergente líquido moderno y eliminar suciedad cotidiana, pero lo bastante fría para proteger los tintes naturales, evitar transferencias entre fondo crema y dibujo oscuro y mantener estable el tamaño."
+      ],
+      "bullets": [
+        "20 °C (frío): ideal para polvo rutinario y mantenimiento mensual en cuartos de bebé.",
+        "30 °C: máximo recomendado para suciedad visible, grasa leve o manchas de comida.",
+        "40 °C o superior: nunca recomendado en alfombras artesanales de algodón."
+      ]
+    },
+    {
+      "id": "tabla-temperatura-detergente-segun-suciedad",
+      "heading": "Guía rápida: temperatura, detergente y pretratamiento según el uso",
+      "level": 2,
+      "paragraphs": [
+        "Adapta el ajuste de tu lavadora al nivel real de suciedad en lugar de abusar siempre del calor o del exceso de jabón."
+      ],
+      "table": {
+        "headers": [
+          "Escenario de lavado",
+          "Temperatura",
+          "Detergente y dosis",
+          "Pretratamiento previo"
+        ],
+        "rows": [
+          [
+            "Refresco estacional / polvo",
+            "Frío (20 °C)",
+            "Líquido neutro (1/3 dosis)",
+            "Aspirado en seco"
+          ],
+          [
+            "Uso diario con niños / bebé",
+            "20 – 30 °C",
+            "Neutro hipoalergénico (1/2 dosis)",
+            "Sacudido y retirada de migas"
+          ],
+          [
+            "Mancha de café, zumo o barro",
+            "30 °C máx.",
+            "Líquido neutro sin lejía (1/2 dosis)",
+            "Toques fríos con jabón de Marsella"
+          ],
+          [
+            "Olor suave de mascota",
+            "30 °C máx.",
+            "Neutro + aclarado con vinagre blanco",
+            "Limpiador enzimático puntual antes"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mejor-detergente-liquido-y-que-evitar",
+      "heading": "Detergente líquido vs en polvo, suavizante, lejía y percarbonato",
+      "level": 2,
+      "paragraphs": [
+        "Usa siempre jabón líquido neutro —preferiblemente de ropa delicada o bebé, transparente y sin blanqueadores ópticos— en la mitad de la dosis habitual. El detergente en polvo se disuelve peor en agua fría (20–30 °C) y deja pequeños gránulos calcáreos atrapados en la raíz del algodón que endurecen la pisada.",
+        "Los grandes enemigos del algodón artesanal son tres: el suavizante (crea una película cerosa que apelmaza el pelo y atrapa polvo antes), la lejía (debilita la fibra celulósica y genera cercos amarillentos) y los quitamanchas agresivos con cloro. Incluso el percarbonato sódico requiere precaución porque trabaja mejor en agua caliente y puede aclarar los dibujos oscuros."
+      ],
+      "callout": {
+        "label": "Alternativa segura al suavizante",
+        "text": "Si el agua de tu zona tiene mucha cal y notas la alfombra algo tiesa tras secar, añade medio tapón de vinagre blanco de limpieza exclusivamente en el compartimento del aclarado: suaviza la fibra de forma natural sin dejar residuo ni olor."
+      }
+    },
+    {
+      "id": "como-proteger-tintes-oscuros-y-flecos",
+      "heading": "Precauciones para que los colores no destiñan sobre el fondo crema",
+      "level": 2,
+      "paragraphs": [
+        "Las alfombras de algodón con trazos negros, carbón, terracota o azul marino sobre base cruda suelen emplear tintes no tóxicos más sensibles que los químicos industriales. Lavarla completamente sola evita que otra prenda se tiña, pero también conviene sacar la alfombra del tambor nada más terminar el centrifugado.",
+        "Dejar una alfombra húmeda durante horas hecha un ovillo en la lavadora es la causa número uno de transferencia de tinte entre partes que se tocan entre sí. Si tiene flecos o trenzas laterales, anúdalos suavemente en mechones flojos antes de lavar para evitar que se enreden."
+      ]
+    },
+    {
+      "id": "aclarado-extra-y-pelo-residual",
+      "heading": "La importancia del aclarado extra para pieles atópicas y bebés",
+      "level": 2,
+      "paragraphs": [
+        "Una alfombra es mucho más densa que una camiseta o una sábana. Si pones demasiada espuma o un programa ultracorto sin buen aclarado, quedan restos de tensioactivos en la base que atraen suciedad nueva en pocos días e incluso pueden irritar pieles muy sensibles durante el gateo.",
+        "Activar la función de 'aclarado extra' en agua fría con la mitad de dosis de jabón asegura que las fibras salgan completamente limpias, suaves y listas para recuperar volumen natural una vez secas en horizontal a la sombra. Al finalizar, limpia el filtro inferior de pelusa y deja la puerta abierta para ventilar el tambor antes de programar tu próxima colada oscura.",
+        "Si vives en una zona con agua muy dura o calcárea, alternar un aclarado con vinagre blanco cada dos o tres lavados evita que las fibras vegetales se acartonen con el tiempo. Este gesto económico mantiene intacta la sensación mullida del algodón sin recurrir a perfumes artificiales ni suavizantes que atrapan el polvo doméstico."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar cápsulas de detergente (pods) para lavar una alfombra de algodón?",
+      "answer": "No son la mejor opción porque suelen traer dosis concentrada diseñada para 5–6 kg de ropa muy sucia y en ciclos fríos la película exterior puede no disolverse bien dejando marcas pegajosas. Mejor usa detergente líquido dosificado a mano."
+    },
+    {
+      "question": "¿El vinagre blanco destiñe las alfombras de colores?",
+      "answer": "En pequeña cantidad dentro del compartimento del aclarado final y muy diluido en agua fría no destiñe; al contrario, ayuda a fijar ligeramente tintes naturales y neutralizar cal y olores suaves."
+    },
+    {
+      "question": "¿Qué hago si ya la lavé a 40 °C y se notó algo rígida o encogida?",
+      "answer": "En el próximo lavado vuelve a 20 °C sin suavizante y, mientras aún esté ligeramente húmeda extendida en el suelo sobre toallas, estira suavemente los laterales con las manos para recuperar parte de la holgura perdida."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-lavables-lavadora-calidad-precio",
+    "mejores-alfombras-lavables-mascotas-perros-gatos",
+    "lorena-canals-bereber-criss-cross-analisis-opiniones"
+  ]
+}

@@ -1,0 +1,289 @@
+{
+  "id": 39,
+  "slug": "mejores-alfombras-paco-home-catalogo",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "alfombras-salon-modernas",
+  "title": "Mejores alfombras Paco Home: líneas salón, lavables y 3D",
+  "metaDescription": "Guía comparativa de alfombras Paco Home en Amazon: líneas Escandinava, Bouclé, Shaggy y Kids con medidas en cm y pies, gramaje, precios y pros.",
+  "primaryKeyword": "alfombras Paco Home",
+  "secondaryKeywords": [
+    "alfombras Paco Home opiniones",
+    "Paco Home Escandinava amazon",
+    "alfombras salon modernas comparativa",
+    "medidas alfombras Paco Home"
+  ],
+  "searchIntentSummary": "Guía comparativa de las líneas y modelos actuales de una marca líder en Amazon.",
+  "amazonBrandsModels": [
+    "Paco Home Escandinava",
+    "Paco Home Bouclé",
+    "Paco Home Shaggy",
+    "Paco Home Kids"
+  ],
+  "rugSpecBadge": {
+    "dimensionsRange": "80×150 a 240×340 cm (2'7\"×4'11\" – 8'×11')",
+    "material": "Polipropileno / poliéster certificado OEKO-TEX",
+    "pileHeightMm": "6 – 40 mm según colección",
+    "careOrBacking": "Suelo radiante · Gran stock en Amazon EU"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1367,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las alfombras Paco Home destacan en Amazon por su enorme variedad de tallas métricas europeas, precios muy competitivos y certificación OEKO-TEX Standard 100 en casi todo el catálogo. Su gama Escandinava de pelo corto es la más polivalente para salón y comedor; Bouclé ofrece textura trenzada apta para interior y exterior; Shaggy apuesta por pelo largo muy mullido en dormitorios; y Kids reúne motivos en relieve 3D suaves y seguros para habitaciones infantiles.",
+  "comparisonTable": {
+    "caption": "Comparativa de las cuatro colecciones más vendidas de Paco Home en Amazon.",
+    "headers": [
+      "Línea Paco Home",
+      "Altura de pelo",
+      "Composición típica",
+      "Limpieza",
+      "Estancia ideal"
+    ],
+    "rows": [
+      [
+        "Paco Home Escandinava",
+        "9 – 13 mm",
+        "100% polipropileno / poliéster",
+        "Aspirado regular · Localizada",
+        "Salón moderno y comedor"
+      ],
+      [
+        "Paco Home Bouclé",
+        "5 – 7 mm (tejido plano)",
+        "100% polipropileno resistente",
+        "Manguera o aspirado suave",
+        "Terraza cubierta, cocina y pasillo"
+      ],
+      [
+        "Paco Home Shaggy",
+        "30 – 40 mm",
+        "100% poliéster / polipropileno",
+        "Aspirado suave sin rodillo duro",
+        "Dormitorio y zona relax"
+      ],
+      [
+        "Paco Home Kids",
+        "10 – 14 mm (relieve 3D)",
+        "100% polipropileno OEKO-TEX",
+        "Aspirado + paño húmedo",
+        "Cuarto infantil y juego"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Paco Home Alfombra Escandinava Pelo Corto",
+      "badge": "La más versátil del catálogo",
+      "bestFor": "Salones actuales de estilo nórdico o boho con sofá neutro y tránsito diario.",
+      "dimensionsSpec": "80×150, 120×170, 160×230, 200×290 y 240×340 cm (hasta 8'×11')",
+      "materialSpec": "Polipropileno o poliéster con certificación OEKO-TEX",
+      "pileSpec": "9 – 13 mm (pelo corto / relieve high-low)",
+      "careSpec": "Apta robot aspirador · Limpieza húmeda puntual",
+      "priceRange": "39 – 149 €/$",
+      "keySpecs": [
+        "Efecto 3D sutil en diseños de rombos",
+        "Compatible con suelo radiante",
+        "Reverso textil de yute o algodón"
+      ],
+      "pros": [
+        "Excelente equilibrio entre confort al caminar y facilidad para pasar la aspiradora",
+        "Paleta serena en crema, beige, topo, gris y terracota fácil de combinar",
+        "Precio difícil de igualar en medidas amplias como 200×290 cm (6'7\"×9'6\")"
+      ],
+      "cons": [
+        "Algunas referencias llegan bastante enrolladas y necesitan 48 horas con peso en las esquinas",
+        "No incluye malla antideslizante en la base de yute"
+      ],
+      "analysis": "La serie Escandinava es el buque insignia de Paco Home porque resuelve lo que pide la mayoría de pisos: un dibujo limpio con volumen ligero que viste el salón sin disparar el presupuesto ni complicar la limpieza semanal. Los modelos con contorno 3D tallado alrededor de las líneas geométricas ofrecen una riqueza visual sorprendente para su franja de precio.",
+      "queryES": "Paco Home alfombra escandinava pelo corto",
+      "queryUS": "Paco Home Scandinavian short pile rug"
+    },
+    {
+      "name": "Paco Home Alfombra Bouclé Tejido Plano",
+      "badge": "Mejor todo-terreno interior/exterior",
+      "bestFor": "Cocinas, comedores de batalla, pasillos con mascotas o balcones cubiertos.",
+      "dimensionsSpec": "80×150, 120×170, 160×230 y 200×290 cm (2'7\"×4'11\" a 6'7\"×9'6\")",
+      "materialSpec": "100% polipropileno plano trenzado tipo sisal",
+      "pileSpec": "5 – 7 mm",
+      "careSpec": "Manguera suave o aspirado · Secado rápido",
+      "priceRange": "32 – 125 €/$",
+      "keySpecs": [
+        "Aspecto natural imitación sisal sin aspereza",
+        "Resistente a humedad e intemperie moderada",
+        "Sillas deslizables sin enganchar el borde"
+      ],
+      "pros": [
+        "Mucho más tolerante a manchas líquidas y lluvia que una alfombra real de yute",
+        "No se deshilacha con el arrastre diario de sillas de comedor",
+        "Acabado muy limpio en tonos arena, moka, antracita y gris ceniza"
+      ],
+      "cons": [
+        "Tacto firme sin mullido blando; no es la opción más cálida para estar sentado en el suelo",
+        "En exteriores a pleno sol directo intenso conviene recogerla fuera de temporada"
+      ],
+      "analysis": "Si adoras la estética orgánica de las fibras vegetales pero te preocupa arruinar el yute con una taza de café o con patas húmedas en el balcón, Paco Home Bouclé imita ese trenzado rústico en polipropileno prácticamente indestructible. Su grosor bajo también evita cualquier tropiezo frente a puertas correderas de terraza.",
+      "queryES": "Paco Home alfombra boucle plana",
+      "queryUS": "Paco Home flatweave indoor outdoor rug"
+    },
+    {
+      "name": "Paco Home Alfombra Shaggy Pelo Largo",
+      "badge": "Más acogedora para dormitorio",
+      "bestFor": "Salas de lectura, dormitorios con suelo frío y estancias de bajo tránsito descalzo.",
+      "dimensionsSpec": "60×110, 80×150, 120×170, 160×230 y 200×290 cm",
+      "materialSpec": "Poliéster o polipropileno de pelo alto certificado OEKO-TEX",
+      "pileSpec": "30 – 40 mm",
+      "careSpec": "Aspirado suave sin cepillo motorizado",
+      "priceRange": "35 – 139 €/$",
+      "keySpecs": [
+        "Gramaje generoso en gama Deluxe y My Home",
+        "Disponible en lisos y con dibujo bereber",
+        "Amortiguación térmica y acústica elevada"
+      ],
+      "pros": [
+        "Aislamiento inmediato sobre suelos cerámicos fríos de invierno",
+        "Gama inmensa de formatos, incluyendo redondas y estrechas pie de cama",
+        "Suavidad agradable en las líneas de poliéster sedoso sin soltar pelusa constante"
+      ],
+      "cons": [
+        "Las migas y arena caen hasta el fondo del pelo y requieren sacudidas o aspirado paciente",
+        "No recomendada bajo mesas de comedor ni para hogares con gatos propensos a marcar"
+      ],
+      "analysis": "Dentro de la gama de alfombras Paco Home, Shaggy sigue acumulando miles de valoraciones positivas porque ofrece el volumen mullido que el público espera de un dormitorio acogedor a un precio muy contenido. Si eliges los modelos con ligero trenzado en rombos crema-gris en lugar del blanco liso, disimularás mucho mejor el paso de los meses.",
+      "queryES": "Paco Home alfombra shaggy pelo largo",
+      "queryUS": "Paco Home shaggy high pile rug"
+    },
+    {
+      "name": "Paco Home Alfombra Kids Relieve 3D",
+      "badge": "Mejor opción infantil de uso diario",
+      "bestFor": "Habitaciones infantiles desde los primeros juegos en el suelo hasta edad escolar.",
+      "dimensionsSpec": "80×150, 120×170, 160×230 y redondas de 120/160 cm",
+      "materialSpec": "100% polipropileno tallado con sello OEKO-TEX",
+      "pileSpec": "10 – 14 mm (contorno recortado 3D)",
+      "careSpec": "Aspirado regular · Quitamanchas neutro",
+      "priceRange": "35 – 119 €/$",
+      "keySpecs": [
+        "Contorno en relieve táctil (estrellas, nubes, animales, arcoíris)",
+        "Sin olor químico ni tintes irritantes",
+        "Superficie firme para construir bloques o pistas"
+      ],
+      "pros": [
+        "Los niños disfrutan la textura tallada al jugar descalzos sin hundirse como en una shaggy",
+        "Resiste manchas de plastilina, zumo y rotulador lavable mucho mejor que el algodón claro",
+        "Precios moderados que permiten renovar la decoración al cambiar de etapa"
+      ],
+      "cons": [
+        "Los modelos estándar no entran en lavadora (aunque Paco Home tiene algunas series lavables aparte)",
+        "Sobre parquet pulido conviene añadir base antideslizante infantil debajo"
+      ],
+      "analysis": "Paco Home Kids logra un compromiso muy sensato frente a los diseños lavables caros: no busca durar una generación entera ni pasar cada domingo por la lavadora, pero sí ofrecer una alfombra resistente, divertida, firme para apoyar juguetes y certificada contra sustancias nocivas por alrededor de 60 a 80 euros en medida mediana.",
+      "queryES": "Paco Home alfombra infantil 3D OEKO-TEX",
+      "queryUS": "Paco Home kids 3D contour rug"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-leer-calidades-y-gramaje-paco-home",
+      "heading": "Cómo leer las gamas Paco Home",
+      "level": 2,
+      "paragraphs": [
+        "En Amazon conviven decenas de sublíneas con fotos similares pero distinta densidad real. Revisa siempre altura de pelo en milímetros, tipo de fibra (polipropileno termofijado frente a poliéster fino) y sello OEKO-TEX Standard 100. Una altura entre 10 y 14 mm aguanta mucho mejor sofás y tránsito diario que un pelo largo de 35 mm pensado solo para dormitorios."
+      ],
+      "bullets": [
+        "Reverso de yute: aporta estructura firme pero pide malla inferior.",
+        "Series etiquetadas como 'Lavable': trasera antideslizante apta para tambor 30 °C.",
+        "Tallas métricas europeas reales: 160×230 y 200×290 cm encajan más exactas."
+      ]
+    },
+    {
+      "id": "comparativa-uso-por-estancia",
+      "heading": "Línea ideal por estancia",
+      "level": 2,
+      "paragraphs": [
+        "Una ventaja clara de Paco Home es coordinar fácilmente colores neutros y geometrías entre salón, pasillo y cuarto infantil manteniendo presupuestos predecibles:"
+      ],
+      "table": {
+        "headers": [
+          "Estancia",
+          "Línea",
+          "Medida típica"
+        ],
+        "rows": [
+          [
+            "Salón 3 plazas",
+            "Escandinava 3D",
+            "200×290 cm (6'7\"×9'6\")"
+          ],
+          [
+            "Comedor / terraza",
+            "Bouclé plana",
+            "160×230 cm (5'3\"×7'7\")"
+          ],
+          [
+            "Dormitorio frío",
+            "Shaggy",
+            "80×150–160×230 cm"
+          ],
+          [
+            "Cuarto infantil",
+            "Kids 3D",
+            "120×170–160×230 cm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "envio-doblado-vs-enrollado-y-olores",
+      "heading": "Empaquetado, ondas y robots",
+      "level": 2,
+      "paragraphs": [
+        "Mientras los tamaños medianos suelen viajar enrollados en tubo, las alfombras de 200×290 cm o mayores llegan a veces dobladas en caja para facilitar el porte. Extiéndela en un cuarto templado con libros planos en las esquinas durante 48 horas; el olor a embalaje desaparece ventilando dos o tres días."
+      ],
+      "callout": {
+        "label": "Robots aspiradores",
+        "text": "Escoge Escandinava (9–13 mm) o Bouclé (5–7 mm); Shaggy de más de 30 mm suele atascar los cepillos giratorios."
+      }
+    },
+    {
+      "id": "paco-home-vs-marcas-premium",
+      "heading": "Paco Home frente a gamas premium",
+      "level": 2,
+      "paragraphs": [
+        "No busca competir en lana artesanal con Safavieh ni en modularidad de dos piezas con Ruggable, pero ofrece diseño nórdico actual, certificación europea libre de tóxicos y stock rápido en Amazon Europa por una fracción del precio."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué línea Paco Home elegir",
+    "paragraphs": [
+      "Apuesta por Escandinava si solo vas a renovar el salón principal; completa comedor o terraza cubierta con Bouclé plana; reserva Shaggy para el confort descalzo del dormitorio y elige Kids 3D para zonas infantiles con juegos en el suelo.",
+      "Añade siempre una malla antideslizante delgada si la pieza no queda pisada bajo muebles pesados y gira la alfombra cada seis meses junto a ventanales soleados."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Todas se lavan en lavadora?",
+      "answer": "No: solo las etiquetadas expresamente como 'Lavables'. Las gamas con base de yute se limpian de forma localizada con paño húmedo y jabón neutro."
+    },
+    {
+      "question": "¿Cómo quitar marcas de mueble?",
+      "answer": "Deja derretir un cubito de hielo sobre la zona hundida, seca el exceso con papel y levanta el pelo suavemente con los dedos o una cuchara."
+    },
+    {
+      "question": "¿Se decoloran con el sol?",
+      "answer": "El polipropileno resiste bien la luz indirecta; en ventanales con sol intenso conviene girarla 180 grados cada seis meses."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-salon-modernas-calidad-precio",
+    "mejores-alfombras-yute-fibras-naturales-salon",
+    "nuloom-rigo-alfombra-yute-trenzado-analisis"
+  ]
+}

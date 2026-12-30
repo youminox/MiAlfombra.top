@@ -1,0 +1,219 @@
+{
+  "id": 219,
+  "slug": "equivalencia-medidas-alfombras-cm-pies-pulgadas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-salon-modernas",
+  "title": "Equivalencia de medidas de alfombras: cm (España) vs pies (USA)",
+  "metaDescription": "Tabla rápida de equivalencia de medidas de alfombras en cm (España/Europa) frente a pies y pulgadas (USA): 5x8, 8x10, 9x12 y trucos para no equivocarte.",
+  "primaryKeyword": "medidas alfombras cm a pies",
+  "secondaryKeywords": [
+    "medidas alfombras cm guía práctica",
+    "medidas alfombras cm trucos casa",
+    "alfombras salon modernas consejos",
+    "cuidados medidas alfombras cm"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "60×90 a 274×366 cm (2'×3' a 9'×12')",
+    "material": "Equivalencias métricas e imperiales",
+    "careOrBacking": "1 pie = 30,48 cm · 1 pulgada = 2,54 cm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "5 min de lectura",
+  "wordCount": 987,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para convertir medidas de alfombras americanas en pies a centímetros multiplica cada cifra por 30,48 (y cada pulgada por 2,54). Así, las tallas más comunes equivalen aproximadamente a: 4'×6' son 122×183 cm, 5'×8' son 152×244 cm, 8'×10' equivalen a 244×305 cm y 9'×12' corresponden a 274×366 cm, con tolerancias de fabricación habituales.",
+  "products": [
+    {
+      "name": "nuLOOM Rigo Yute Trenzado (5'×8' / 8'×10')",
+      "badge": "Referencia tallas USA",
+      "bestFor": "Salones donde buscas las proporciones imperiales exactas de 8'×10' (244×305 cm).",
+      "materialSpec": "100% yute trenzado",
+      "careSpec": "Aspirado suave sin cepillo rotatorio",
+      "priceRange": "129 – 289 €/$",
+      "keySpecs": [
+        "Disponible en tallas americanas exactas",
+        "Tejido reversible"
+      ],
+      "pros": [
+        "Mucho más fácil cuadrar salones anchos con 8'×10' que con 160×230 cm"
+      ],
+      "cons": [
+        "Revisa si el vendedor de Amazon EU redondea la etiqueta"
+      ],
+      "analysis": "Ejemplo clásico de marca estadounidense cuyas proporciones más anchas (244 cm frente a 200 cm europeos) visten mucho mejor sofás de tres plazas.",
+      "queryES": "nuLOOM Rigo alfombra yute 200x300 240x300",
+      "queryUS": "nuLOOM Rigo braided jute rug 8x10"
+    },
+    {
+      "name": "Paco Home Alfombra Salón (160×230 / 200×290 cm)",
+      "badge": "Referencia tallas EU",
+      "bestFor": "Pisos europeos que prefieren dimensiones métricas cerradas en centímetros.",
+      "materialSpec": "100% polipropileno OEKO-TEX",
+      "careSpec": "Aspirado y limpieza puntual",
+      "priceRange": "49 – 119 €/$",
+      "keySpecs": [
+        "Medidas exactas 120×170, 160×230 y 200×290 cm",
+        "Precio competitivo"
+      ],
+      "pros": [
+        "Facilita encajar entre paredes o pasillos medidos en metros"
+      ],
+      "cons": [
+        "La 200×290 cm es algo más estrecha que una 8'×10' USA"
+      ],
+      "analysis": "Si has medido tu salón con cinta métrica en centímetros y compras en Amazon España, trabajar con tallas europeas estándar evita desviaciones de 20 a 40 cm.",
+      "queryES": "Paco Home alfombra salon 160x230 200x290",
+      "queryUS": "Paco Home modern area rug 5x8"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-equivalencia-completa",
+      "heading": "Tabla maestra de equivalencias: pies y pulgadas (USA) a cm (Europa)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando comparas inspiraciones de Pinterest o fichas de marcas como Loloi, Safavieh, Ruggable o nuLOOM, las tallas aparecen en pies (' o ft) y pulgadas (\" o in). En cambio, en tiendas españolas y fabricantes europeos como Lorena Canals, Benuta o Paco Home dominan las medidas métricas redondeadas."
+      ],
+      "table": {
+        "headers": [
+          "Medida USA (pies)",
+          "Exacto en cm",
+          "Equivalente EU más cercano",
+          "Estancia típica"
+        ],
+        "rows": [
+          [
+            "2'×3'",
+            "61×91 cm",
+            "60×90 cm",
+            "Felpudo, fregadero o bajocama"
+          ],
+          [
+            "2'×6' (Runner)",
+            "61×183 cm",
+            "60×180 cm",
+            "Pasillo corto o encimera lineal"
+          ],
+          [
+            "2'×8' (Runner)",
+            "61×244 cm",
+            "60×240 cm",
+            "Pasillo largo o cocina amplia"
+          ],
+          [
+            "3'×5'",
+            "91×152 cm",
+            "80×150 o 90×150 cm",
+            "Recibidor o lateral de cama"
+          ],
+          [
+            "4'×6'",
+            "122×183 cm",
+            "120×170 cm",
+            "Dormitorio infantil o lectura"
+          ],
+          [
+            "5'×8'",
+            "152×244 cm",
+            "160×230 cm (5'3\"×7'6\")",
+            "Salón pequeño o comedor 4 plazas"
+          ],
+          [
+            "6'×9'",
+            "183×274 cm",
+            "170×240 cm (5'7\"×7'10\")",
+            "Salón medio o cama de 150 cm"
+          ],
+          [
+            "8'×10'",
+            "244×305 cm",
+            "200×300 o 240×300 cm",
+            "Salón estándar o cama king"
+          ],
+          [
+            "9'×12'",
+            "274×366 cm",
+            "250×350 cm",
+            "Salón grande o comedor 8 plazas"
+          ],
+          [
+            "Ø 8' Round",
+            "Ø 244 cm",
+            "Ø 240 o 250 cm",
+            "Mesa redonda 4–6 sillas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "formula-conversion-rapida",
+      "heading": "Cómo leer correctamente las comillas y convertir cualquier medida",
+      "level": 2,
+      "paragraphs": [
+        "En tiendas estadounidenses el apóstrofe simple (') indica pies y las comillas dobles (\") indican pulgadas. Por ejemplo, una etiqueta que pone 5'3\"×7'6\" significa 5 pies con 3 pulgadas de ancho por 7 pies con 6 pulgadas de largo.",
+        "Para hacer el cálculo exacto en la calculadora del móvil multiplica los pies por 30,48 y suma las pulgadas multiplicadas por 2,54. En el ejemplo anterior: (5×30,48) + (3×2,54) = 152,4 + 7,62 = 160 cm."
+      ],
+      "bullets": [
+        "Regla mental rápida: cada pie son unos 30 cm largos (en 10 pies se pierden casi 5 cm si redondeas a 30).",
+        "12 pulgadas forman exactamente 1 pie: así 7'6\" equivale a 7,5 pies.",
+        "Para saber si una base antideslizante coincide, compra la medida inmediatamente superior y recórtala 4–5 cm menor."
+      ]
+    },
+    {
+      "id": "diferencia-proporcion-eu-usa",
+      "heading": "Por qué una 160×230 cm europea no siempre equivale a una 5'×8'",
+      "level": 2,
+      "paragraphs": [
+        "Aunque se usan como sinónimos en catálogos traducidos, una 5'×8' americana es más estrecha y más larga (152×244 cm) que la clásica europea 160×230 cm. Esa diferencia de 14 cm en el largo puede dejar las patas de un sofá de 220 cm demasiado al borde o, al contrario, permitir salvar una puerta de balcón.",
+        "En formatos grandes el contraste crece aún más: la 200×290 cm habitual en Europa queda bastante más estrecha que una 8'×10' estadounidense (244 cm de ancho). Comprueba siempre en la ficha si el vendedor ha redondeado los centímetros al traducir la etiqueta."
+      ],
+      "callout": {
+        "label": "Truco antes de pedir online",
+        "text": "Pega cuatro trozos de cinta de carrocero en el suelo reproduciendo las medidas exactas en centímetros de la ficha (no el nombre comercial 5'×8') para comprobar visualmente el paso libre."
+      }
+    },
+    {
+      "id": "tolerancia-fabricacion-artesanal",
+      "heading": "Margen normal de variación en alfombras hechas a mano",
+      "level": 2,
+      "paragraphs": [
+        "Incluso conociendo el número exacto al milímetro, casi todos los fabricantes textiles indican una tolerancia de fabricación del ±2% al ±5%, sobre todo en alfombras de algodón lavable, lana anudada o yute trenzado. En una pieza de 240 cm eso supone hasta 5 a 10 cm de diferencia real tras asentarse o después del primer lavado.",
+        "Si vas a encajar una pasillera en un pasillo estrecho entre dos paredes o armarios empotrados, deja siempre un margen prudente de 4 cm por lado para evitar que el borde suba por el rodapié.",
+        "Por último, al importar modelos estadounidenses para un salón o comedor, recuerda comprobar también la proporción del lado corto: un comedor de seis sillas funciona mucho mejor sobre 8'×10' (244×305 cm) que sobre una 200×300 cm estrecha, donde las patas traseras de las sillas rozan el límite."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto mide exactamente una alfombra 8x10 en centímetros?",
+      "answer": "Una alfombra americana de 8'×10' mide exactamente 243,8×304,8 cm, que suele redondearse comercialmente a 244×305 cm o 240×300 cm en Europa."
+    },
+    {
+      "question": "¿Qué medida europea reemplaza mejor a una 9x12 americana?",
+      "answer": "La equivalencia exacta es 274×366 cm. Si compras en catálogos europeos donde esa talla es poco frecuente, la alternativa más cercana suele ser 250×350 cm o 280×360 cm."
+    },
+    {
+      "question": "¿Las bases antideslizantes USA encajan en alfombras europeas?",
+      "answer": "Solo si recortas el sobrante. Por ejemplo, bajo una alfombra de 160×230 cm necesitarías una base de 5'×8' (recortando 14 cm de largo) o de 6'×9' recortando ambos lados para que quede unos 4 cm oculta."
+    },
+    {
+      "question": "¿Qué significa 'runner' o 'round' en las tablas de tallas de Amazon US?",
+      "answer": "'Runner' designa alfombras pasilleras estrechas (habitualmente 2'×6' o 2'×8', es decir 61×183 o 61×244 cm), mientras que 'Round' indica formato circular donde la cifra única corresponde al diámetro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-salon-modernas-calidad-precio",
+    "mejores-alfombras-yute-fibras-naturales-salon",
+    "nuloom-rigo-alfombra-yute-trenzado-analisis"
+  ]
+}

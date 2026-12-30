@@ -1,0 +1,189 @@
+{
+  "id": 152,
+  "slug": "bases-acolchadas-grosor-extra-acustica",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "bases-antideslizantes-fijacion",
+  "title": "Mejores bases gruesas acústicas para reducir ruido de pisadas",
+  "metaDescription": "Comparamos las mejores bases gruesas acústicas bajo alfombra para reducir ruido de pisadas: Gorilla Grip Felt 1/4, Veken Extra Thick, RugPadUSA y Mohawk.",
+  "primaryKeyword": "base acolchada ruido alfombra",
+  "secondaryKeywords": [
+    "base acolchada ruido opiniones",
+    "Gorilla Grip Felt 1/4 amazon",
+    "bases antideslizantes fijacion comparativa",
+    "medidas base acolchada ruido"
+  ],
+  "searchIntentSummary": "Guía de compra enfocada en un tipo específico de producto, estancia, material o presupuesto.",
+  "amazonBrandsModels": [
+    "Gorilla Grip Felt 1/4",
+    "Veken Extra Thick",
+    "RugPadUSA Cloud"
+  ],
+  "rugSpecBadge": {
+    "dimensionsRange": "60×90 a 270×365 cm (recortables)",
+    "material": "Fieltro prensado denso + caucho natural",
+    "pileHeightMm": "6 – 12 mm (1/4\" a 1/2\")",
+    "careOrBacking": "Aislamiento de impacto · Sin PVC agresivo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "readTime": "8 min de lectura",
+  "wordCount": 1591,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para amortiguar ruido de impacto hacia vecinos inferiores y añadir mullido a una alfombra fina, las bases de fieltro prensado de 6 a 12 mm (1/4\" a 1/2\") son muy superiores a las mallas perforadas de PVC. Gorilla Grip Felt 1/4 destaca como opción mixta equilibrada con caucho antideslizante; RugPadUSA Cloud lidera en grosor acústico y bajas emisiones; y Veken Extra Thick sobresale en relación calidad-precio.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores bases gruesas acolchadas y acústicas bajo alfombra.",
+    "headers": ["Modelo", "Grosor exacto", "Composición", "Agarre antideslizante", "Mejor uso"],
+    "rows": [
+      ["Gorilla Grip Felt 1/4\"", "6,3 mm (1/4\")", "Fieltro denso + caucho natural", "Sí (cara inferior)", "Salones uso diario y puertas estándar"],
+      ["Veken Extra Thick Felt", "6 – 9,5 mm", "Fieltro reciclado + TPR/goma", "Sí (versión dual)", "Mejor relación calidad-precio"],
+      ["RugPadUSA Cloud Comfort", "9,5 – 12,7 mm (3/8\"–1/2\")", "100% fieltro prensado denso", "Bajo (requiere muebles)", "Máxima absorción ruido y alfombras pesadas"],
+      ["Mohawk Home Dual Surface", "6,3 mm (1/4\")", "Fieltro + reverso látex natural", "Sí (reversible)", "Alfombras sobre madera o moqueta"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Gorilla Grip Felt 1/4\" Rug Pad",
+      "badge": "Mejor equilibrio global",
+      "bestFor": "Salones, dormitorios y pisos familiares que buscan combinar silencio, acolchado y agarre en madera o gres.",
+      "dimensionsSpec": "Desde 60×90 hasta 270×365 cm (recortable con tijera)",
+      "materialSpec": "Fieltro prensado de alta densidad + capa de caucho natural",
+      "pileSpec": "6,3 mm (1/4\")",
+      "careSpec": "Aspirar suavemente al levantar; sin PVC ni adhesivos",
+      "priceRange": "35 – 89 €/$",
+      "keySpecs": ["Apta para madera y gres", "Espesor apto casi todas puertas", "Sin olor químico intenso", "Protege nudos"],
+      "pros": ["El grosor de 6,3 mm atenúa claramente talones y juguetes sin crear un escalón alto", "La base de caucho mantiene plana la alfombra incluso en zonas de paso", "Muy sencilla de ajustar a medida con tijeras de cocina fuertes"],
+      "cons": ["No logra la sensación de colchón grueso de 12 mm si buscas mullido extremo", "No apta para exteriores húmedos"],
+      "analysis": "Gorilla Grip Felt 1/4\" acierta en el punto medio que necesitan nueve de cada diez pisos. Resulta suficientemente espesa para absorber vibraciones hacia la planta inferior y convertir una alfombra plana de 4 mm en una pisada placentera, sin bloquear el barrido de la puerta del salón ni encarecer en exceso el conjunto.",
+      "queryES": "Gorilla Grip base fieltro caucho 6mm alfombra",
+      "queryUS": "Gorilla Grip felt and rubber rug pad 1/4 inch"
+    },
+    {
+      "name": "Veken Extra Thick Rug Pad",
+      "badge": "Mejor calidad-precio",
+      "bestFor": "Compradores con presupuesto controlado que quieren silenciar zonas de juego, estudio o salón.",
+      "dimensionsSpec": "120×180, 150×240 y 240×300 cm (4'×6' a 8'×10')",
+      "materialSpec": "Fieltro grueso de poliéster reciclado con agarre antideslizante",
+      "pileSpec": "6 – 9,5 mm (según variante)",
+      "careSpec": "Recortable; limpieza puntual seca",
+      "priceRange": "29 – 69 €/$",
+      "keySpecs": ["Precio contenido", "Tallas estándar americanas/UE", "Amortigua impacto", "Transpirable"],
+      "pros": ["Ahorro palpable frente a RugPadUSA en formatos grandes de 240×300 cm", "Elimina el ruido seco de pasos sobre tarima flotante", "Buena sujeción inferior en suelos laminados y cerámicos"],
+      "cons": ["Conviene verificar el grosor exacto antes de comprar porque Veken vende también mallas finas", "Menor densidad que el fieltro virgen prensado de gama alta"],
+      "analysis": "Veken se ha posicionado muy bien en Amazon porque acerca el concepto del bajoalfombra de fieltro grueso a quienes antes solo veían mallas blancas de PVC. Es ideal bajo alfombras lavables económicas (como Lahome o Jinchan) para ganar confort térmico y acústico al mismo tiempo.",
+      "queryES": "Veken base fieltro gruesa antideslizante alfombra",
+      "queryUS": "Veken extra thick felt rug pad"
+    },
+    {
+      "name": "RugPadUSA Cloud Comfort (3/8\" – 1/2\")",
+      "badge": "Máxima atenuación acústica",
+      "bestFor": "Apartamentos antiguos con forjado de madera, salones con eco marcado o dormitorios con alfombras grandes pesadas.",
+      "dimensionsSpec": "150×240 a 275×365 cm (5'×8' a 9'×12')",
+      "materialSpec": "100% fieltro prensado reciclado de grado comercial",
+      "pileSpec": "9,5 – 12,7 mm (3/8\" a 1/2\")",
+      "careSpec": "Certificado bajos COV · Sin pegamentos ni goma",
+      "priceRange": "59 – 145 €/$",
+      "keySpecs": ["Espesor extra hasta 12,7 mm", "Máxima absorción de impacto", "Seguridad total suelos nobles", "Vida útil >10 años"],
+      "pros": ["Reduce significativamente las pisadas y el eco interior en salas amplias", "Totalmente inocua para parquets aceitados, suelos vinílicos y recién barnizados", "Sostiene alfombras de lana de gran peso protegiendo su urdimbre"],
+      "cons": ["Al no llevar caucho no frena por sí sola alfombras ligeras sin mobiliario encima", "Exige medir muy bien las puertas porque suma más de 1 cm"],
+      "analysis": "Cuando el ruido de vecinos o el suelo excesivamente duro son el problema central, Cloud Comfort ofrece un aislamiento que ninguna malla fina iguala. Combina masa fibrosa real para disipar frecuencias de impacto (tacones, caídas de objetos, sillas) y un tacto lujoso bajo cualquier alfombra.",
+      "queryES": "RugPadUSA Cloud base fieltro acustica gruesa",
+      "queryUS": "RugPadUSA Cloud Comfort felt rug pad"
+    },
+    {
+      "name": "Mohawk Home Dual Surface 1/4\"",
+      "badge": "Mejor opción reversible",
+      "bestFor": "Hogares que cambian alfombras entre habitaciones de tarima dura y estancias enmoquetadas.",
+      "dimensionsSpec": "150×240 y 240×300 cm (5'×8' y 8'×10')",
+      "materialSpec": "Fieltro grueso con capa antideslizante de látex natural",
+      "pileSpec": "6,3 mm (1/4\")",
+      "careSpec": "Certificado Greenguard Gold · Recortable",
+      "priceRange": "39 – 95 €/$",
+      "keySpecs": ["Válida en suelo duro y moqueta", "Bajos COV certificados", "Acolchado equilibrado", "Larga durabilidad"],
+      "pros": ["Una misma base sirve boca arriba en parquet o boca abajo sobre moqueta", "Certificación Greenguard Gold muy valorada en dormitorios infantiles", "Aporta silencio y estabilidad sin deformarse"],
+      "cons": ["Precio algo superior a Veken en tamaños intermedios", "Menos popular en tiendas físicas europeas que Gorilla Grip"],
+      "analysis": "Mohawk Home aporta respaldo industrial sólido y controles de calidad del aire interior. Si tienes alfombras de perfil bajo que tienden a sonar huecas sobre laminado o quieres superponer una pieza persa sobre moqueta de oficina, su diseño de doble cara funciona sin fallos.",
+      "queryES": "Mohawk Home base fieltro antideslizante alfombra",
+      "queryUS": "Mohawk Home dual surface felt rug pad 1/4"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-absorbe-el-ruido-el-fieltro",
+      "heading": "Por qué una base de fieltro reduce el ruido mejor que la goma fina",
+      "level": 2,
+      "paragraphs": [
+        "El ruido que molesta a los vecinos de abajo se llama ruido de impacto: vibraciones que viajan desde el talón o el juguete rígido hacia la tarima flotante y el forjado de hormigón. Una malla fina de goma de 2 mm evita resbalones, pero carece de masa elástica para disipar esa energía.",
+        "En cambio, el fieltro prensado denso de entre 6 y 12 mm actúa como cámara amortiguadora compuesta por miles de fibras entrelazadas y aire inmóvil. Además de atenuar las pisadas, reduce también la reverberación (el eco metálico) en salones modernos con grandes cristales, techos altos y pocos cortinajes."
+      ],
+      "bullets": [
+        "Mayor espesor (9–12 mm) equivale a mejor absorción acústica siempre que la densidad sea alta.",
+        "Fieltro + alfombra de lana o pelo medio superan ampliamente en silencio a un shaggy sobre suelo desnudo.",
+        "Recuerda que el aislamiento es local: cubre los pasillos de juego y la zona de comedor donde se mueven sillas."
+      ]
+    },
+    {
+      "id": "altura-puertas-y-suelo-radiante",
+      "heading": "Dos comprobaciones obligatorias antes de elegir 10 o 12 mm",
+      "level": 2,
+      "paragraphs": [
+        "La primera regla práctica es medir la altura libre de las puertas cercanas. Si entre la puerta del dormitorio y la tarima apenas quedan 15 mm, una alfombra de 10 mm junto a un fieltro de 9,5 mm bloquearán el paso. En ese caso opta por 6,3 mm (1/4\") o retira el conjunto fuera del arco de apertura.",
+        "La segunda comprobación afecta a quienes tienen suelo radiante: las bases gruesas de fieltro actúan como aislante térmico (1,1 a 1,6 TOG). Sumadas a una alfombra densa pueden restar rendimiento a la calefacción por agua. Si tienes aerotermia radiante, quédate en espesores moderados de 3 a 6 mm y revisa el índice TOG total."
+      ],
+      "callout": {
+        "label": "Cortado exacto para que quede invisible",
+        "text": "Compra o recorta la base entre 5 y 8 cm más pequeña en largo y ancho total que tu alfombra (2,5–4 cm por lado). Así el ribete de la alfombra cae elegantemente hacia el pavimento ocultando el fieltro."
+      }
+    },
+    {
+      "id": "sin-caucho-vs-dual",
+      "heading": "Fieltro puro frente a fieltro con caucho: cuándo necesitas agarre",
+      "level": 2,
+      "paragraphs": [
+        "Muchas personas compran RugPadUSA Cloud Comfort para una alfombra pequeña de pasillo y se sorprenden al notar que aún se desliza. El fieltro puro no tiene agarre adhesivo: depende del peso del sofá o de la cama para quedarse quieto.",
+        "Si la alfombra no va sujeta por mobiliario pesado (como en zonas infantiles, entradas o salones con mesas de centro ligeras), elige siempre un modelo híbrido de doble capa —fieltro arriba, caucho natural abajo— como Gorilla Grip Felt 1/4\", Veken Dual o Mohawk."
+      ]
+    },
+    {
+      "id": "seguridad-parquet-y-duracion",
+      "heading": "Compatibilidad con madera barnizada y mantenimiento sencillo",
+      "level": 2,
+      "paragraphs": [
+        "Una ventaja adicional de las bases acústicas de calidad es que sustituyen a las colas plásticas agresivas de las mallas PVC económicas. Tanto el fieltro prensado como el caucho natural sin ftalatos respetan parquets aceitados, suelos vinílicos SPC y mármol pulido durante más de siete años.",
+        "Basta aspirar suavemente el pavimento y la cara superior del fieltro una vez al trimestre para mantener el ambiente libre de polvo fino y conservar intacta la elasticidad del conjunto."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Recomendación final según tu prioridad de ruido y sujeción",
+    "paragraphs": [
+      "Si buscas reducir el ruido de pisadas en un salón o dormitorio cotidiano sin complicaciones con puertas ni deslizamientos, Gorilla Grip Felt 1/4\" ofrece el equilibrio más sólido del mercado gracias a su combinación de fieltro denso y caucho natural seguro para madera.",
+      "Para un presupuesto más ajustado o debajo de alfombras lavables ligeras, Veken Extra Thick resuelve muy bien el aislamiento a menor coste. En cambio, si tu alfombra es grande, está fijada por un sofá o cama pesada y necesitas máxima atenuación acústica, RugPadUSA Cloud Comfort en 9,5 o 12,7 mm marca una diferencia real desde el primer día."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Una base acústica bajo la alfombra elimina por completo las pisadas hacia el vecino?",
+      "answer": "No insonoriza el forjado completo como una obra flotante, pero sí amortigua de forma perceptible golpes secos, tacones, arrastre de sillas y caídas de juguetes en la superficie cubierta."
+    },
+    {
+      "question": "¿Cómo se corta una base gruesa de fieltro de 6 a 10 mm en casa?",
+      "answer": "Marca con regla y rotulador sobre la cara trasera y usa unas tijeras resistentes de sastre o cocina bien afiladas (o cúter sobre tabla de corte); los bordes no se deshilachan."
+    },
+    {
+      "question": "¿Se puede poner una base de fieltro bajo una alfombra lavable fina?",
+      "answer": "Sí: es de hecho el truco más eficaz para transformar una alfombra lavable económica de 5 mm en una pieza cálida, silenciosa y mullida, dejando el fieltro quieto mientras lavas únicamente la alfombra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-mallas-antideslizantes-bajo-alfombra",
+    "mejores-cintas-tensores-esquinas-fijar-alfombras",
+    "gorilla-grip-felt-rubber-rug-pad-analisis"
+  ]
+}

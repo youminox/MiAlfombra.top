@@ -1,0 +1,228 @@
+{
+  "id": 32,
+  "slug": "tapiso-maya-geometrica-3d-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "alfombras-salon-modernas",
+  "title": "Tapiso Maya geométrica 3D: análisis OEKO-TEX y opiniones",
+  "metaDescription": "Análisis de la alfombra Tapiso Maya geométrica 3D: certificación OEKO-TEX, pelo corto de 8 mm, medidas cm/pies, pros, contras y comparativa real.",
+  "primaryKeyword": "Tapiso Maya",
+  "secondaryKeywords": [
+    "Tapiso Maya opiniones",
+    "Tapiso Maya amazon",
+    "alfombras salon modernas comparativa",
+    "medidas Tapiso Maya"
+  ],
+  "searchIntentSummary": "Análisis individual profundo de modelo concreto de Amazon con ficha técnica, pros/contras y alternativas.",
+  "amazonBrandsModels": [
+    "Tapiso Maya",
+    "Paco Home Escandinava 3D",
+    "JONATHAN Y Skagen"
+  ],
+  "rugSpecBadge": {
+    "dimensionsRange": "80×150 a 200×300 cm (2'7\"×4'11\" a 6'7\"×9'10\")",
+    "material": "100% polipropileno BCF · OEKO-TEX",
+    "pileHeightMm": "8 mm (relieve 3D tallado)",
+    "careOrBacking": "Trasera de yute · Apta robot y suelo radiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1326,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Tapiso Maya geométrica 3D es una alfombra turca de pelo corto (8 mm) pensada para salones modernos que necesitan estética estructurada, precio contenido y mantenimiento sencillo. Fabricada en polipropileno BCF certificado OEKO-TEX con gramaje aproximado de 1.350 g/m², soporta el paso diario, convive sin enganches con robots aspiradores y tolera calefacción por suelo radiante. No busca la mullidez de una shaggy ni incorpora reverso antideslizante, pero rinde con sobriedad si añades una malla fina bajo parquet.",
+  "comparisonTable": {
+    "caption": "Tapiso Maya frente a sus alternativas escandinavas con relieve 3D.",
+    "headers": [
+      "Modelo",
+      "Material y certificación",
+      "Altura de pelo",
+      "Gramaje aprox.",
+      "Mejor uso"
+    ],
+    "rows": [
+      [
+        "Tapiso Maya",
+        "100% polipropileno BCF · OEKO-TEX",
+        "8 mm (corte plano/3D)",
+        "1.350 g/m²",
+        "Salón de paso medio-alto y robot"
+      ],
+      [
+        "Paco Home Escandinava 3D",
+        "100% polipropileno / poliéster · OEKO-TEX",
+        "11 – 13 mm (alto-bajo)",
+        "1.800 – 2.200 g/m²",
+        "Salón acogedor con textura marcada"
+      ],
+      [
+        "JONATHAN Y Skagen",
+        "100% polipropileno tejido mecánico",
+        "6 – 8 mm (low-pile)",
+        "1.500 – 1.700 g/m²",
+        "Comedores y estilos nórdicos sobrios"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Tapiso Maya",
+      "badge": "Modelo analizado",
+      "bestFor": "Salones modernos, pisos de alquiler y hogares con robot aspirador que priorizan facilidad de limpieza y precio ajustado.",
+      "dimensionsSpec": "80×150, 120×170, 160×230 y 200×300 cm (hasta 6'7\"×9'10\")",
+      "materialSpec": "100% polipropileno BCF certificado OEKO-TEX Standard 100",
+      "pileSpec": "8 mm de pelo corto con contraste geométrico 3D",
+      "careSpec": "Aspirado regular · Limpieza localizada con paño húmedo",
+      "priceRange": "39 – 119 €/$",
+      "keySpecs": [
+        "Densidad aproximada de 1.350 g/m²",
+        "Tejido mecánico fabricado en Turquía",
+        "Compatible con calefacción radiante",
+        "Reverso textil sin base de goma"
+      ],
+      "pros": [
+        "El perfil de 8 mm permite abrir puertas interiores y subir robots aspiradores sin atascos",
+        "Resiste polvo, migas y rozaduras diarias sin soltar pelusa constante",
+        "Certificación OEKO-TEX apta para zonas familiares y personas alérgicas al polvo acumulado"
+      ],
+      "cons": [
+        "Su tacto es firme y contenido; quien busque efecto nube deberá subir a 13 mm o más",
+        "Carece de recubrimiento antideslizante integrado, por lo que patina sobre gres o tarima lisa"
+      ],
+      "analysis": "El atractivo de Tapiso Maya radica en el equilibrio honesto entre diseño visual y resistencia doméstica. Sus líneas geométricas en tonos gris, crema, grafito o topo disimulan bastante bien pisadas cotidianas y aportan profundidad sin abigarrar salones pequeños. Al tratarse de polipropileno BCF de 1.350 g/m², las fibras no absorben líquidos de inmediato, dando margen para secar con papel absorbente antes de que penetre la mancha.",
+      "queryES": "Tapiso Maya alfombra salon moderna geometrica",
+      "queryUS": "Tapiso Maya geometric modern area rug"
+    },
+    {
+      "name": "Paco Home Escandinava 3D",
+      "badge": "Más relieve y suavidad",
+      "bestFor": "Quienes prefieren un efecto tridimensional más pronunciado bajo los pies y mayor aislamiento térmico en invierno.",
+      "dimensionsSpec": "120×170, 160×230 y 200×290 cm (4'×5'7\" a 6'7\"×9'6\")",
+      "materialSpec": "Polipropileno frisé con hilo retráctil OEKO-TEX",
+      "pileSpec": "11 – 13 mm (surcos esculpidos)",
+      "careSpec": "Aspiradora sin cepillo agresivo · Limpieza en seco o espuma suave",
+      "priceRange": "55 – 149 €/$",
+      "keySpecs": [
+        "Mayor gramaje visual y acústico",
+        "Dibujo de rombos en alto y bajo relieve",
+        "Buena recuperación tras retirar muebles ligeros"
+      ],
+      "pros": [
+        "Pisada bastante más mullida para caminar descalzo frente al sofá",
+        "Los surcos de distintas alturas crean sombras decorativas muy cálidas"
+      ],
+      "cons": [
+        "Los canales profundos acumulan migas pequeñas si no se aspira en varias direcciones",
+        "No entra en lavadora ni seca rápido tras derrames abundantes"
+      ],
+      "analysis": "Frente a la contención práctica de Tapiso Maya, la serie Escandinava 3D de Paco Home apuesta por un tacto más envolvente. Es mejor elección para salones tranquilos o dormitorios donde el pie descalzo manda, aunque requiere un aspirado un poco más minucioso en los rebajes geométricos del diseño.",
+      "queryES": "Paco Home alfombra escandinava 3D pelo corto",
+      "queryUS": "Paco Home scandinavian 3D geometric rug"
+    },
+    {
+      "name": "JONATHAN Y Skagen",
+      "badge": "Alternativa para comedor",
+      "bestFor": "Comedores de estética nórdica o minimalista donde las sillas se arrastran con frecuencia.",
+      "dimensionsSpec": "122×183, 152×244 y 244×305 cm (4'×6', 5'×8' y 8'×10')",
+      "materialSpec": "100% polipropileno tejido de bajo mantenimiento",
+      "pileSpec": "6 – 8 mm uniforme",
+      "careSpec": "Aspirado frecuente · Limpieza puntual con jabón neutro",
+      "priceRange": "75 – 189 €/$",
+      "keySpecs": [
+        "Tallas imperiales amplias para mesas de 6 a 8 comensales",
+        "Bordes rematados resistentes a sillas de madera",
+        "Estética minimalista en neutros suaves"
+      ],
+      "pros": [
+        "Acabado muy limpio en estancias de estilo contemporáneo o japandi",
+        "Permite deslizar patas de comedor sin deformar el dibujo"
+      ],
+      "cons": [
+        "Disponibilidad irregular en Europa frente al catálogo de Tapiso",
+        "Precio ligeramente más elevado en formatos grandes de 244×305 cm"
+      ],
+      "analysis": "Si tu prioridad es el mercado estadounidense o buscas un formato generoso de 8'×10' (244×305 cm) con trazos geométricos más discretos, la colección Skagen ofrece un tejido mecánico sólido y muy fácil de mantener bajo la mesa del comedor.",
+      "queryES": "JONATHAN Y Skagen alfombra geometrica minimalista",
+      "queryUS": "JONATHAN Y Skagen minimalist area rug"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-polipropileno-y-sello-oeko-tex",
+      "heading": "Qué aporta el polipropileno BCF con certificación OEKO-TEX en el uso real",
+      "level": 2,
+      "paragraphs": [
+        "La colección Maya de Tapiso se teje en Turquía con hilo BCF (Bulked Continuous Filament) de polipropileno al 100%, un filamento continuo que frena las bolitas y evita la pelusa suelta típica de alfombras baratas recién abiertas. Con 1.350 g/m² de densidad total, ofrece un peso intermedio pensado para asentarse rápido y aguantar la rutina diaria sin inflar el precio.",
+        "La certificación OEKO-TEX Standard 100 garantiza que el hilo y los colorantes están libres de sustancias nocivas reguladas, útil en hogares con niños o alergias. Al desenrollarla solo queda durante unas horas el olor suave del plástico protector, que se disipa ventilando la estancia media tarde."
+      ],
+      "bullets": [
+        "Filamento continuo BCF: apenas suelta pelusa y tolera rozaduras cotidianas.",
+        "Comportamiento hidrófobo: repele agua y café unos segundos antes de calar.",
+        "Propiedades antiestáticas frente a meses secos de invierno."
+      ]
+    },
+    {
+      "id": "diseno-geometrico-y-compatibilidad-robot",
+      "heading": "Comportamiento del relieve 3D con robots aspiradores y tránsito diario",
+      "level": 2,
+      "paragraphs": [
+        "El contraste entre pelo denso y surcos geométricos crea relieve tridimensional discreto. Al mantenerse en 8 mm de altura, los robots aspiradores suben el borde sin atascar los cepillos laterales.",
+        "Como la trasera textil carece de lámina antideslizante, los robots con empuje fuerte pueden desplazar piezas pequeñas de 80×150 cm que no queden bajo el sofá. Una malla fina recortable o cuatro tensores de esquina resuelven ese detalle en minutos."
+      ]
+    },
+    {
+      "id": "guia-de-medidas-cm-y-pies",
+      "heading": "Cómo acertar con el tamaño de la Tapiso Maya en salón, pasillo o dormitorio",
+      "level": 2,
+      "paragraphs": [
+        "La gama Maya abarca desde 80×150 cm (2'7\"×4'11\") hasta 200×300 cm (6'7\"×9'10\"). Para un sofá de tres plazas de 200 a 220 cm, 160×230 cm (5'3\"×7'7\") suele equilibrar mejor la sala metiendo las patas delanteras unos 20 cm sobre la tela. En salones grandes o con chaise longue conviene subir a 200×300 cm; en despachos o cuartos juveniles encaja 120×170 cm (3'11\"×5'7\").",
+        "Respecto al color, las variantes crema y gris perla iluminan suelos oscuros de nogal o cerámica antracita, mientras que los diseños en grafito o topo anclan mejor salones muy soleados con madera clara de roble o pino."
+      ],
+      "callout": {
+        "label": "Consejo para eliminar marcas de enrollado",
+        "text": "Desenróllala en sentido inverso durante 24 horas y apoya libros planos en los extremos para recuperar la planitud rápido."
+      }
+    },
+    {
+      "id": "limpieza-y-durabilidad-a-largo-plazo",
+      "heading": "Mantenimiento real, manchas frecuentes y errores que acortan su vida útil",
+      "level": 2,
+      "paragraphs": [
+        "Una o dos pasadas semanales de aspirador sin cepillo turbo al máximo bastan para mantener el relieve limpio. No admite lavadora doméstica porque su trasera rígida terminaría ondulada.",
+        "Ante líquidos, absorbe primero con papel blanco sin frotar y limpia con agua tibia y jabón neutro desde el borde hacia el centro. Evita vaporeta directa pegada al hilo para no aplastar el rizo sintético. Rotarla 180 grados cada seis meses iguala el desgaste y mantiene uniforme el tono frente al sofá y los ventanales."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: ¿merece la pena comprar la Tapiso Maya?",
+    "paragraphs": [
+      "La Tapiso Maya acierta cuando quieres renovar el salón con presupuesto realista y priorizas practicidad diaria. Sus 8 mm de pelo, el sello OEKO-TEX y el buen trabajo con robots aspiradores la sitúan entre las compras más equilibradas en Amazon.",
+      "Solo conviene saltarla si buscas mullidez gruesa para leer descalzo —mejor Paco Home Escandinava 3D— o lavado íntegro en lavadora por accidentes continuos de mascotas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Tapiso Maya sirve para casas con gatos o perros?",
+      "answer": "Sí. El pelo corto de 8 mm retiene menos pelo y su hilo continuo evita enganches de uñas; las manchas puntuales salen con paño húmedo y jabón enzimático suave."
+    },
+    {
+      "question": "¿Se puede meter la Tapiso Maya en la lavadora?",
+      "answer": "No. Su trama trasera rígida de tipo textil/yute se deformaría al centrifugar. Límpiala siempre en seco con aspirado y quitamanchas localizado."
+    },
+    {
+      "question": "¿Apto su grosor para suelo radiante y puertas bajas?",
+      "answer": "Sí. Con 8 a 10 mm totales deja pasar bien el calor radiante y suele librar la holgura habitual de puertas interiores."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-salon-modernas-calidad-precio",
+    "mejores-alfombras-yute-fibras-naturales-salon",
+    "nuloom-rigo-alfombra-yute-trenzado-analisis"
+  ]
+}

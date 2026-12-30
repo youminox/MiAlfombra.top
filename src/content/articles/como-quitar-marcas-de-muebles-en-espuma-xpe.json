@@ -1,0 +1,139 @@
+{
+  "id": 286,
+  "slug": "como-quitar-marcas-de-muebles-en-espuma-xpe",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-infantiles-juego",
+  "title": "Cómo evitar marcas permanentes de tronas o juegos sobre espuma XPE",
+  "metaDescription": "Aprende cómo evitar y reducir marcas permanentes de tronas, corralitos o muebles sobre alfombras de espuma XPE: protectores, rotación y recuperación.",
+  "primaryKeyword": "marcas presión espuma XPE",
+  "secondaryKeywords": [
+    "marcas presión espuma guía práctica",
+    "marcas presión espuma trucos casa",
+    "alfombras infantiles juego consejos",
+    "cuidados marcas presión espuma"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "150×180 a 200×180 cm (10–15 mm)",
+    "material": "Espuma XPE de celda cerrada y PVC elástico",
+    "careOrBacking": "Cargas distribuidas · Sin calor directo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1001,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evitar marcas permanentes en una alfombra de espuma XPE, nunca apoyes tronas, parques ni mesas de centro directamente con patas estrechas: usa fieltros anchos o discos repartidores de carga y mueve los muebles cada semana. Si ya existe una hendidura leve, retira el peso y deja reposar en zona templada o aplica un paño tibio sin plancha directa.",
+  "products": [
+    {
+      "name": "Parklon Pure Soft Mat (PVC alta recuperación)",
+      "badge": "Alternativa con memoria elástica",
+      "bestFor": "Familias que necesitan colocar corralitos o mesas ligeras infantiles sin que la colchoneta quede marcada.",
+      "materialSpec": "Espuma de PVC multicapa de alta recuperación",
+      "careSpec": "Paño húmedo con jabón neutro",
+      "priceRange": "115 – 179 €/$",
+      "keySpecs": ["Grosor 12–15 mm", "Recupera tras presión moderada", "Impermeable libre de ftalatos"],
+      "pros": ["Mucho mayor rebote elástico frente a cargas puntuales que el XPE económico", "Superficie mate resistente a arañazos de juguetes"],
+      "cons": ["Pesa más al moverla y cuesta bastante más"],
+      "analysis": "Cuando sabes que una trona o un parque modular descansará horas sobre la misma esquina, el PVC de celda elástica reduce sustancialmente el riesgo de hundimiento irreversible.",
+      "queryES": "Parklon alfombra bebe alta densidad recuperacion",
+      "queryUS": "Parklon pure soft high density baby mat"
+    },
+    {
+      "name": "Almohadillas protectoras anchas de fieltro y silicona",
+      "badge": "Solución preventiva barata",
+      "bestFor": "Poner bajo patas de tronas, sillas infantiles, caballetes o torres de aprendizaje.",
+      "materialSpec": "Fieltro denso o discos de goma antideslizante",
+      "careSpec": "Comprobar limpieza antes de apoyar sobre el XPE",
+      "priceRange": "9 – 18 €/$",
+      "keySpecs": ["Diámetros 40–60 mm", "Aumentan el área de apoyo", "Evitan cortes en la película"],
+      "pros": ["Multiplican la superficie de apoyo repartiendo los kilos de la trona", "Impiden además que las patas rasguen el dibujo impreso"],
+      "cons": ["No evitan marcas si se colocan sofás o muebles muy pesados"],
+      "analysis": "Un simple disco de 5 cm bajo cada pata reduce la presión por centímetro cuadrado a una fracción, protegiendo las celdas internas de la espuma XPE desde el primer día.",
+      "queryES": "protectores patas fieltro ancho sillas trona",
+      "queryUS": "wide furniture coaster pads felt rubber"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-xpe-se-hunde",
+      "heading": "Por qué la espuma XPE recuerda la huella de una pata durante semanas",
+      "level": 2,
+      "paragraphs": [
+        "La espuma de polietileno reticulado (XPE) se valora en alfombras de bebé porque pesa muy poco, es impermeable y aísla bien del frío. Sin embargo, su estructura ligera de celdas cerradas se comprime mucho antes que el PVC de alta densidad o la goma EVA firme de gimnasio. Cuando el peso de una trona con un niño se concentra sobre cuatro tapones de 2 cm, las microceldas se aplastan superando su límite elástico.",
+        "Una presión breve de dos horas suele recuperarse sola en medio día. En cambio, dejar una torre de aprendizaje, un sofá infantil pesado o la esquina de una estantería durante semanas colapsa las paredes celulares y crea un surco permanente acompañado a veces de un arrugado en la lámina impresa."
+      ],
+      "bullets": [
+        "El calor de un radiador cercano o del sol de verano acelera el colapso bajo carga.",
+        "Los juguetes con ruedas finas de plástico duro dejan carriles similares si un niño se sube encima.",
+        "Las uniones plegables del XPE son aún más sensibles a cargas concentradas en el borde."
+      ]
+    },
+    {
+      "id": "tabla-recuperacion-segun-dano",
+      "heading": "Cuándo se puede recuperar una marca y qué métodos son seguros",
+      "level": 2,
+      "paragraphs": [
+        "Antes de aplicar calor por desesperación, evalúa qué tipo de huella tiene tu colchoneta. Un exceso de temperatura funde instantáneamente la película superior del XPE."
+      ],
+      "table": {
+        "headers": ["Tipo de marca", "Profundidad / tiempo", "¿Reversible?", "Método seguro"],
+        "rows": [
+          ["Hendidura ligera de silla o rodilla", "Horas o 1–2 días", "Sí (90–100%)", "Retirar peso y reposo 24–48 h"],
+          ["Marca moderada de corralito", "1–2 semanas", "Parcial (50–80%)", "Paño húmedo tibio (no caliente) + masaje"],
+          ["Surco profundo de sofá o mueble fijo", "Meses continuos", "No (celda colapsada)", "Colocar la cara menos marcada hacia arriba"],
+          ["Arañazo o perforación de la lámina", "Daño superficial", "No", "Proteger borde con cinta suave sin rebabas"]
+        ]
+      }
+    },
+    {
+      "id": "metodos-caseros-seguros-vs-peligrosos",
+      "heading": "Qué funciona para suavizar una hendidura y qué jamás debes hacer",
+      "level": 2,
+      "paragraphs": [
+        "Para ayudar a que las celdas cedan menos tensión, coloca la alfombra descargada en una estancia templada (20–24 °C) durante dos días. En marcas moderadas, apoya un paño de microfibra escurrido en agua tibia sobre la zona cinco minutos, seca y frota con suavidad usando la palma de la mano para estimular el rebote superficial.",
+        "Descarta tajantemente planchas de vapor, secadores de pelo en posición caliente o cubitos de hielo combinados con calor extremo (un truco pensado para moqueta textil, no para espuma plástica). El polietileno se encoge y se deforma irremediablemente si sobrepasa su umbral térmico, dejando una mancha brillante y rígida peor que la marca inicial."
+      ],
+      "callout": {
+        "label": "Distribuye la carga con posavasos o discos",
+        "text": "En lugar de dejar el corralito apoyado en cuatro tacos finos, coloca cada esquina sobre un protector plano de silicona o madera de 6 a 8 cm de diámetro, o ubica la estructura justo fuera del borde de la alfombra."
+      }
+    },
+    {
+      "id": "prevencion-rotacion-y-diseno",
+      "heading": "Cómo organizar el área de juego para mantener la alfombra lisa años",
+      "level": 2,
+      "paragraphs": [
+        "Si tu alfombra es reversible, gírala y voltéala una vez cada dos o tres semanas. Así ninguna pata cae siempre sobre el mismo cuadrante y además igualas el roce del sol. Si tienes un parque modular grande (180×150 cm / 5'11\"×4'11\"), elige una alfombra ligeramente más pequeña que encaje dentro del perímetro para que las paredes del corralito apoyen directamente en el suelo duro.",
+        "En habitaciones donde conviven juegos y escritorio infantil, la solución más inteligente es reservar el XPE únicamente para la zona blanda de suelo y usar una alfombra vinílica plana o de algodón lavable bajo la mesa y las sillas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El secador de pelo en modo tibio sirve para levantar marcas en espuma XPE?",
+      "answer": "Solo con extremo cuidado en modo templado suave a más de 30 cm de distancia y pocos segundos. El aire muy caliente deforma y abomba la lámina decorativa impresa de forma irreversible."
+    },
+    {
+      "question": "¿Qué material de alfombra infantil resiste mejor patas de muebles?",
+      "answer": "La espuma de PVC denso de una pieza (como Parklon o similares) recupera su forma bastante mejor que el XPE ligero. Para muebles permanentes, una alfombra de algodón lavable o polipropileno plano siempre es más resistente."
+    },
+    {
+      "question": "¿Es seguro usar protectores adhesivos de fieltro si hay bebés?",
+      "answer": "Sí mientras estén firmemente pegados bajo la base de la pata y no sean piezas sueltas pequeñas accesibles al bebé. Revisa periódicamente que no se despeguen con el roce."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-acolchadas-plegables-bebe-gateo",
+    "mejores-alfombras-infantiles-lavables-habitacion",
+    "lorena-canals-abc-redonda-analisis"
+  ]
+}

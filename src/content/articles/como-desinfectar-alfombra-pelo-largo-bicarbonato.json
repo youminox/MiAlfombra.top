@@ -1,0 +1,179 @@
+{
+  "id": 238,
+  "slug": "como-desinfectar-alfombra-pelo-largo-bicarbonato",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-dormitorio-pelo-largo",
+  "title": "Cómo quitar olores de una alfombra shaggy con bicarbonato sin dañar",
+  "metaDescription": "Aprende cómo quitar olores de una alfombra shaggy con bicarbonato sin dañar el pelo ni la aspiradora: dosis justa, tiempos de reposo y errores.",
+  "primaryKeyword": "desinfectar alfombra bicarbonato",
+  "secondaryKeywords": [
+    "desinfectar alfombra bicarbonato guía práctica",
+    "desinfectar alfombra bicarbonato trucos casa",
+    "alfombras dormitorio pelo largo consejos",
+    "cuidados desinfectar alfombra bicarbonato"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Shaggy 30 – 50 mm",
+    "material": "Poliéster, polipropileno y lana*",
+    "careOrBacking": "Limpieza en seco · Aspirado lento"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "5 min de lectura",
+  "wordCount": 1009,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para quitar olores de una alfombra shaggy con bicarbonato sin dañarla, aspírala primero en seco, espolvorea una capa muy fina y uniforme usando un colador y déjala reposar entre cuatro y doce horas con la habitación ventilada. Luego retira todo el residuo con dos pasadas lentas de aspirador en succión suave sin cepillo giratorio para proteger el motor y el pelo largo.",
+  "products": [
+    {
+      "name": "Bicarbonato de Sodio Alimentario en Cubo Grande (2–5 kg)",
+      "badge": "Básico económico desodorante",
+      "bestFor": "Mantenimiento periódico en seco de alfombras de pelo largo y colchones sin humedecer.",
+      "materialSpec": "Bicarbonato sódico puro de grano fino",
+      "careSpec": "Espolvoreo seco + aspirado completo",
+      "priceRange": "8 – 16 €/$",
+      "keySpecs": [
+        "Formato ahorro multiusos hogar",
+        "Sin perfumes sintéticos fuertes"
+      ],
+      "pros": [
+        "Neutraliza olores ácidos de sudor, humedad leve y tabaco de forma económica"
+      ],
+      "cons": [
+        "Un abuso de dosis satura los filtros de aspiradoras sin bolsa"
+      ],
+      "analysis": "Tener un envase de grano fino facilita aplicar lloviznas ligeras con colador sin caer en grumos pesados que se quedan pegados al fondo.",
+      "queryES": "bicarbonato sodio limpieza hogar cubo grande",
+      "queryUS": "baking soda large bag carpet deodorizer"
+    },
+    {
+      "name": "Rocco & Roxie Stain & Odor Eliminator (Enzimático)",
+      "badge": "Cuando el olor es orina real",
+      "bestFor": "Olores persistentes de mascotas que el bicarbonato en seco no alcanza a neutralizar.",
+      "materialSpec": "Fórmula bioenzimática líquida segura",
+      "careSpec": "Aplicación puntual y secado al aire",
+      "priceRange": "19 – 28 €/$",
+      "keySpecs": [
+        "Rompe el ácido úrico en profundidad",
+        "Apto mascotas y niños"
+      ],
+      "pros": [
+        "Deshace de verdad el foco biológico del olor sin enmascararlo"
+      ],
+      "cons": [
+        "Requiere dejar secar totalmente las cerdas largas del shaggy"
+      ],
+      "analysis": "El bicarbonato refresca olores superficiales, pero cuando existe orina filtrada al reverso solo un limpiador enzimático resuelve el origen.",
+      "queryES": "Rocco and Roxie quitamanchas enzimatico alfombras",
+      "queryUS": "Rocco & Roxie pet odor eliminator"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-hace-y-que-no-hace-el-bicarbonato",
+      "heading": "La verdad química: el bicarbonato desodoriza, pero no desinfecta a fondo",
+      "level": 2,
+      "paragraphs": [
+        "Aunque mucha gente busca 'desinfectar alfombra bicarbonato', conviene precisar su alcance real. El bicarbonato de sodio es una base alcalina muy eficaz neutralizando ácidos volátiles causantes del olor a cerrado, pies, humedad leve o mascota en reposo. También absorbe una fracción mínima de humedad superficial sin empapar la base de la alfombra.",
+        "Sin embargo, no mata bacterias ni ácaros como haría el vapor controlado o un lavado con agua y tensioactivos. Su papel brillante en alfombras shaggy de pelo largo es prolongar semanas el frescor entre limpiezas profundas sin el riesgo de mojar el núcleo ni generar olor a moho."
+      ],
+      "bullets": [
+        "Dosis segura: unas 2 cucharadas soperas por metro cuadrado (capa casi invisible, no un manto blanco).",
+        "Jamás mezcles bicarbonato húmedo con vinagre encima de la alfombra: solo crea espuma salada que deja costra rígida.",
+        "Ideal para hacer al final de la tarde y aspirar a la mañana siguiente."
+      ]
+    },
+    {
+      "id": "paso-a-paso-por-fibra-shaggy",
+      "heading": "Tiempos y precauciones exactas según el material de tu pelo largo",
+      "level": 2,
+      "paragraphs": [
+        "No todas las fibras largas reaccionan igual ante el polvo fino alcalino. Esta tabla resume cómo adaptar la técnica para no apagar el brillo de la microfibra ni resecar la lana natural."
+      ],
+      "table": {
+        "headers": [
+          "Material shaggy",
+          "¿Apto bicarbonato?",
+          "Tiempo reposo",
+          "Precaución clave"
+        ],
+        "rows": [
+          [
+            "Polipropileno / poliéster frisé",
+            "Sí (excelente)",
+            "4 – 12 horas",
+            "Aspirar sin rodillo giratorio duro"
+          ],
+          [
+            "Microfibra sedosa / memory foam",
+            "Con mucha mesura",
+            "2 – 4 horas",
+            "Capa ultrafina para evitar polvo atrapado"
+          ],
+          [
+            "Lana natural virgen",
+            "Ocasional / suave",
+            "Máx. 1 – 2 horas",
+            "Evitar uso mensual (pH alcalino reseca)"
+          ],
+          [
+            "Piel oveja sintética / real",
+            "No en piel real",
+            "Solo ventilación",
+            "El polvo se adhiere a la base de cuero"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "riesgo-aspiradora-sin-bolsa-y-solucion",
+      "heading": "Cómo evitar que el bicarbonato sature o estropee tu aspiradora",
+      "level": 2,
+      "paragraphs": [
+        "El problema clásico del bicarbonato en casa no es la alfombra, sino el filtro del aspirador. Como el grano fino del bicarbonato actúa parecido a polvo de yeso, abusar de cantidad puede colapsar en minutos el filtro HEPA de una aspiradora ciclónica sin bolsa e incluso sobrecalentar el motor.",
+        "La solución pasa por tres gestos sencillos: usa poquísima cantidad repartida mediante colador de cocina, sacude primero la pieza en la terraza si es pequeña (60×110 u 80×150 cm) y vacía/sacude el depósito y el filtro justo al terminar la limpieza."
+      ],
+      "callout": {
+        "label": "Alternativa aromática segura sin aceites pesados",
+        "text": "Si quieres aroma suave, mezcla previamente el bicarbonato seco con solo 2 o 3 gotas de aceite esencial de lavanda en un tarro cerrado, agita 24 horas para que no queden grumos grasos y luego espolvorea."
+      }
+    },
+    {
+      "id": "cuando-no-basta-el-bicarbonato",
+      "heading": "Qué hacer cuando el olor vuelve a los dos días",
+      "level": 2,
+      "paragraphs": [
+        "Si tras ventilar y aplicar bicarbonato reaparece un olor agrio cada vez que sube la humedad ambiental, significa que hay materia orgánica atrapada en la base textil (orina seca, leche derramada o moho bajo la malla). En ese punto conviene aplicar un limpiador enzimático específico o sacar la alfombra al exterior para una limpieza controlada con extractor de tapicerías y secado completo con ventilador.",
+        "También merece la pena revisar el reverso y el suelo que hay debajo antes de culpar únicamente al pelo largo. En dormitorios con poca ventilación o suelos fríos de cerámica, la condensación ocasional y el polvo fino se acumulan bajo la alfombra generando un olor rancio que sobrevive incluso a tres rondas de bicarbonato superficial.",
+        "Si no puedes lavarla en casa porque supera la capacidad del tambor o tiene base rígida de yute, sacar la alfombra shaggy un día seco de sol suave y dejarla orear boca abajo sobre dos sillas durante tres horas elimina una cantidad notable de olores atrapados sin gastar producto alguno. Combinar ese oreo trimestral con espolvoreos ligeros de bicarbonato mantiene el dormitorio limpio todo el año."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El bicarbonato puede blanquear o decolorar una alfombra shaggy oscura?",
+      "answer": "En polipropileno o poliéster oscuro no destiñe, aunque si no se aspira bien deja un velo grisáceo mate en el fondo del pelo. Por eso conviene espolvorear poquísima cantidad y aspirar en cruz."
+    },
+    {
+      "question": "¿Es seguro si tengo perros o gatos caminando por el cuarto?",
+      "answer": "El bicarbonato alimentario no es altamente tóxico en trazas mínimas, pero resulta mejor cerrar la puerta durante las horas de reposo para que la mascota no lo respire ni lama la zona tratada antes de aspirar."
+    },
+    {
+      "question": "¿Con qué frecuencia puedo aplicar bicarbonato en mi alfombra de dormitorio?",
+      "answer": "En alfombras sintéticas basta una vez cada dos o tres meses como refrescante puntual. En lana natural conviene limitarlo a una o dos veces al año para proteger la grasa protectora natural de la fibra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-pelo-largo-shaggy-dormitorio",
+    "mejores-alfombras-lana-natural-salon-dormitorio",
+    "safavieh-hudson-shag-sgh281-analisis"
+  ]
+}

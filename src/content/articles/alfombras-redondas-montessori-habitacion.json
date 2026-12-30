@@ -1,0 +1,263 @@
+{
+  "id": 108,
+  "slug": "alfombras-redondas-montessori-habitacion",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "alfombras-infantiles-juego",
+  "title": "Mejores alfombras redondas Montessori de algodón lavable",
+  "metaDescription": "Comparativa de alfombras redondas Montessori lavables para habitación infantil: Lorena Canals ABC, Paco Home Kids, Benuta y Safavieh Carousel.",
+  "primaryKeyword": "alfombras redondas estilo Montessori",
+  "secondaryKeywords": [
+    "alfombras redondas estilo opiniones",
+    "Lorena Canals ABC amazon",
+    "alfombras infantiles juego comparativa",
+    "medidas alfombras redondas estilo"
+  ],
+  "searchIntentSummary": "Guía de compra enfocada en un tipo específico de producto, estancia, material o presupuesto.",
+  "amazonBrandsModels": [
+    "Lorena Canals ABC",
+    "Paco Home Redonda Kids",
+    "Benuta Kids"
+  ],
+  "rugSpecBadge": {
+    "dimensionsRange": "Ø 120 – 160 cm (3'11\" – 5'3\")",
+    "material": "100% algodón natural o poliéster OEKO-TEX",
+    "pileHeightMm": "8 – 15 mm (suave para juego en suelo)",
+    "careOrBacking": "Lavadora 30 °C · Tintes no tóxicos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1319,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las alfombras redondas Montessori delimitan un espacio de juego y lectura sereno a ras de suelo sin colores estridentes ni estímulos artificiales. Si buscas algodón puro lavable en máquina doméstica con tintes naturales, Lorena Canals ABC marca la referencia artesanal. Como opciones más económicas para presupuestos ajustados, Paco Home Redonda Kids ofrece tacto suave con sello OEKO-TEX y mantenimiento fácil, Benuta Kids aporta diseños lúdicos en tonos empolvados y Safavieh Carousel Kids Round destaca por durabilidad en cuartos compartidos.",
+  "comparisonTable": {
+    "caption": "Comparativa de alfombras redondas infantiles estilo Montessori.",
+    "headers": [
+      "Modelo",
+      "Fibra principal",
+      "Diámetros",
+      "Lavadora",
+      "Estética"
+    ],
+    "rows": [
+      [
+        "Lorena Canals ABC",
+        "100% algodón artesanal",
+        "Ø 150 cm (4'11\")",
+        "Sí (7 kg mín.)",
+        "Abecedario discreto en crudo y grafito"
+      ],
+      [
+        "Paco Home Redonda Kids",
+        "Poliéster / algodón OEKO-TEX",
+        "Ø 120 y 160 cm",
+        "Según variante (30 °C)",
+        "Estrellas, arcoíris o lunares pastel"
+      ],
+      [
+        "Benuta Kids",
+        "Algodón o poliéster suave",
+        "Ø 120, 140 y 160 cm",
+        "Sí en línea algodón",
+        "Animales y motivos nórdicos calmos"
+      ],
+      [
+        "Safavieh Carousel Kids Round",
+        "Polipropileno resistente",
+        "Ø 122 y 160 cm (4' y 5'3\")",
+        "No (limpieza puntual)",
+        "Gráficos infantiles con mucho relieve"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lorena Canals ABC",
+      "badge": "Referencia Montessori",
+      "bestFor": "Familias que priorizan algodón 100% natural, tintes no tóxicos y lavado doméstico real.",
+      "dimensionsSpec": "Ø 150 cm (4'11\")",
+      "materialSpec": "100% algodón natural sin respaldo de látex",
+      "pileSpec": "12 – 15 mm",
+      "careSpec": "Lavadora 30 °C · Programa delicado",
+      "priceRange": "139 – 189 €/$",
+      "keySpecs": [
+        "Certificados AITEX e ISO 9001",
+        "Hecha a mano sin tintes químicos",
+        "Incluye bolsa de algodón para guardar",
+        "Peso manejable (~3,2 kg)"
+      ],
+      "pros": [
+        "Paleta neutra con letras sutiles que estimula sin sobreexcitar visualmente",
+        "Segura para niños que se llevan las manos a la boca",
+        "Se dobla en un tambor estándar de 7 kg sin agrietar la base"
+      ],
+      "cons": [
+        "Suelta pelusa de algodón durante los tres primeros lavados",
+        "Precio superior frente a sintéticas infantiles"
+      ],
+      "analysis": "Dentro de las habitaciones de inspiración Montessori, la Lorena Canals ABC se ha convertido en un clásico porque combina aprendizaje sutil, calidez orgánica y cero plásticos en contacto con la piel. Sus 150 cm de diámetro ofrecen espacio holgado para apilar bloques de madera o leer cuentos sentado junto a un estante bajo.",
+      "queryES": "Lorena Canals ABC alfombra redonda lavable",
+      "queryUS": "Lorena Canals ABC round washable rug"
+    },
+    {
+      "name": "Paco Home Redonda Kids",
+      "badge": "Mejor relación calidad-precio",
+      "bestFor": "Dormitorios juveniles y cuartos de juego que buscan diseño suave y presupuesto contenido.",
+      "dimensionsSpec": "Ø 120 y 160 cm (3'11\" y 5'3\")",
+      "materialSpec": "100% poliéster certificado OEKO-TEX 100",
+      "pileSpec": "8 – 12 mm",
+      "careSpec": "Lavable en frío en línea lavable · Limpieza suave en pelo corto",
+      "priceRange": "39 – 79 €/$",
+      "keySpecs": [
+        "Base trasera antideslizante en serie lavable",
+        "Apta para suelo radiante",
+        "Sin pelusa inicial",
+        "Muy buena oferta en Ø 160 cm"
+      ],
+      "pros": [
+        "Coste casi tres veces menor que el algodón artesanal",
+        "La talla de 160 cm cubre perfectamente el rincón bajo un dosel o tipi",
+        "Colores pastel suaves que envejecen bien cuando crece el niño"
+      ],
+      "cons": [
+        "Revisa bien cada ficha porque conviven variantes lavables y no lavables",
+        "Tacto menos orgánico que el algodón puro"
+      ],
+      "analysis": "Si quieres un rincón de lectura acogedor sin preocuparte por marcas de rotulador lavable o derrames de agua, Paco Home ofrece una entrada muy sensata. Sus tonos crema, beige, terracota suave y verde salvia encajan con cunas de madera natural y estanterías frontales Montessori.",
+      "queryES": "Paco Home alfombra redonda infantil lavable",
+      "queryUS": "Paco Home kids round nursery rug"
+    },
+    {
+      "name": "Benuta Kids",
+      "badge": "Diseño nórdico variado",
+      "bestFor": "Padres que buscan formas lúdicas discretas y la opción de elegir entre algodón o fibra sintética.",
+      "dimensionsSpec": "Ø 120, 140 y 160 cm (3'11\", 4'7\" y 5'3\")",
+      "materialSpec": "Algodón lavable o poliéster/polipropileno según serie",
+      "pileSpec": "8 – 14 mm",
+      "careSpec": "Lavado suave 30 °C en modelos de algodón puro",
+      "priceRange": "49 – 129 €/$",
+      "keySpecs": [
+        "Amplio abanico de motivos suaves",
+        "Opciones de 140 cm intermedio",
+        "Bordes reforzados para juego activo",
+        "Sello OEKO-TEX en casi toda la gama"
+      ],
+      "pros": [
+        "Permite elegir la medida de 140 cm cuando 120 queda justa y 160 molesta a la puerta",
+        "Dibujos encantadores de nubes, osos o arcoíris minimalistas",
+        "Calidad de tejido constante en envíos europeos"
+      ],
+      "cons": [
+        "Algunas versiones de algodón requieren malla antideslizante aparte",
+        "No todas las variantes caben en lavadora de 6 kg"
+      ],
+      "analysis": "Benuta destaca por curar ilustraciones serenas pensadas para no aburrir al pasar de bebé a primaria. Si eliges su subgama de algodón lavable, conseguirás una textura muy similar a marcas de boutique por un importe bastante más moderado.",
+      "queryES": "Benuta Kids alfombra infantil redonda",
+      "queryUS": "Benuta Kids round cotton rug"
+    },
+    {
+      "name": "Safavieh Carousel Kids Round",
+      "badge": "Más duradera en uso intenso",
+      "bestFor": "Cuartos compartidos por hermanos donde el roce diario de juguetes y carritos exige fibra resistente.",
+      "dimensionsSpec": "Ø 122 y 160 cm (4' y 5'3\")",
+      "materialSpec": "Polipropileno de pelo corto denso",
+      "pileSpec": "10 – 12 mm",
+      "careSpec": "Aspirado frecuente · Limpieza localizada",
+      "priceRange": "69 – 135 €/$",
+      "keySpecs": [
+        "Respaldo de yute tejido firme",
+        "No suelta pelusa",
+        "Relieve tallado antideslizante",
+        "Muy buena retención de forma"
+      ],
+      "pros": [
+        "Soporta años de juegos con piezas de madera y pistas sin aplastarse",
+        "Las manchas secas salen con agua tibia y jabón neutro",
+        "Grosor mullido que protege rodillas en sesiones largas"
+      ],
+      "cons": [
+        "No es apta para lavadora doméstica",
+        "Tacto más firme que el algodón esponjoso de Lorena Canals"
+      ],
+      "analysis": "Cuando hay dos niños pequeños usando el suelo durante horas y prefieres renunciar a la lavadora a cambio de una pieza indestructible, Carousel Kids cumple con creces. Sus combinaciones en crema, gris pizarra y beige mantienen el espíritu calmado propio del cuarto Montessori.",
+      "queryES": "Safavieh Carousel Kids alfombra redonda",
+      "queryUS": "Safavieh Carousel Kids round rug"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-circulo-montessori",
+      "heading": "Por qué el formato redondo funciona tan bien en ambientes Montessori",
+      "level": 2,
+      "paragraphs": [
+        "Una alfombra circular en tonos neutros crea al instante una isla serena de lectura y juego con madera, evitando los estímulos chillones de los tapetes infantiles clásicos."
+      ],
+      "bullets": [
+        "Ø 120 cm (3'11\"): rincón compacto junto a cuna o tipi.",
+        "Ø 140–150 cm (4'7\"–4'11\"): medida ideal para uno o dos niños.",
+        "Ø 160 cm (5'3\"): eje central duradero en cuartos amplios."
+      ]
+    },
+    {
+      "id": "algodon-puro-vs-poliester-infantil",
+      "heading": "Algodón lavable frente a fibra sintética en habitaciones de bebé y niños",
+      "level": 2,
+      "paragraphs": [
+        "El algodón sin látex (Lorena Canals) es transpirable, suave para pieles atópicas y reciclable, aunque suelta pelusa los primeros lavados. El poliéster OEKO-TEX elimina esa pelusa y resulta más económico."
+      ]
+    },
+    {
+      "id": "seguridad-suelo-y-malla",
+      "heading": "Evitar resbalones cuando empiezan a caminar",
+      "level": 2,
+      "paragraphs": [
+        "En piezas ligeras de algodón sin goma trasera añade siempre una malla antideslizante recortada 4–5 cm menor sobre parquet o gres brillante. Así impides que la alfombra se desplace de golpe cuando los peques corren o se levantan con calcetines."
+      ],
+      "callout": {
+        "label": "Aislamiento extra para bebés pequeños",
+        "text": "Sobre baldosa muy fría, añade una base de fieltro denso de 6 mm con caucho natural debajo para multiplicar el confort térmico."
+      }
+    },
+    {
+      "id": "rutina-lavado-infantil",
+      "heading": "Cuidados higiénicos para mantenerla impecable curso tras curso",
+      "level": 2,
+      "paragraphs": [
+        "Lava el algodón una vez por trimestre a 30 °C con jabón neutro hipoalergénico sin suavizante, aspirando suavemente cada semana y secando en plano a la sombra para conservar el círculo. En caso de manchas de comida o rotulador lavable, trata la zona con agua fría y jabón neutro a toques antes de introducirla en el tambor."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar con tu alfombra redonda Montessori",
+    "paragraphs": [
+      "Lorena Canals ABC de Ø 150 cm es la opción más fiel a Montessori en algodón lavable y acompaña sin estridencias desde el cuarto de bebé hasta primaria. Para presupuesto ajustado, Paco Home Redonda Kids cumple sobradamente en Ø 160 cm.",
+      "Benuta Kids destaca en la medida intermedia de 140 cm cuando el giro de la puerta condiciona el espacio, y Safavieh Carousel Kids Round aguanta mejor el trote intenso de hermanos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿A partir de qué edad es práctica una alfombra de algodón en vez de goma EVA?",
+      "answer": "Desde que el niño camina con soltura o pasa más tiempo sentado jugando tranquilo (alrededor de los 18–24 meses), el algodón resulta mucho más agradable y cálido. Antes, durante el gateo y regurgitaciones frecuentes, una colchoneta impermeable facilita la limpieza inmediata."
+    },
+    {
+      "question": "¿Caben 150 o 160 cm de diámetro en una lavadora doméstica?",
+      "answer": "Las de 100% algodón flexible sin base rígida (como Lorena Canals Ø 150 cm) suelen caber en lavadoras de 7 u 8 kg. Si el modelo es más grueso o sintético acolchado de Ø 160 cm, conviene revisar si requiere tambor de 9–10 kg o lavandería autoservicio."
+    },
+    {
+      "question": "¿Cómo quitar marcas de plastilina o rotulador lavable?",
+      "answer": "Retira primero los restos sólidos raspando con una espátula roma sin frotar. Luego aplica agua fría con jabón neutro a toques suaves con paño blanco antes de introducir la alfombra en el ciclo delicado de 30 °C."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-acolchadas-plegables-bebe-gateo",
+    "mejores-alfombras-infantiles-lavables-habitacion",
+    "lorena-canals-abc-redonda-analisis"
+  ]
+}

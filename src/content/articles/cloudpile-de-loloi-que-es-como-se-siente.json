@@ -1,0 +1,169 @@
+{
+  "id": 270,
+  "slug": "cloudpile-de-loloi-que-es-como-se-siente",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-persas-vintage",
+  "title": "Qué es la tecnología CloudPile en alfombras lavables y estampadas",
+  "metaDescription": "Descubre qué es el tejido CloudPile de Loloi, su grosor real en mm, cómo se siente al pisar, si se puede meter en lavadora y cómo cuidarlo en casa.",
+  "primaryKeyword": "qué es tejido CloudPile Loloi",
+  "secondaryKeywords": [
+    "qué es tejido guía práctica",
+    "qué es tejido trucos casa",
+    "alfombras persas vintage consejos",
+    "cuidados qué es tejido"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "60×150 a 240×300 cm (2'×5' a 8'×10')",
+    "material": "100% poliéster denso impreso (Loloi)",
+    "pileHeightMm": "6,3 – 9,6 mm (0,25\" – 0,38\")",
+    "careOrBacking": "Limpieza puntual · No lavadora"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-28",
+  "publishedAt": "2027-04-28",
+  "updatedAt": "2027-04-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 958,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "CloudPile es una construcción patentada de Loloi introducida en 2021 que teje mecánicamente poliéster 100% de densidad alta con pelo medio-bajo (6 a 9,6 mm) e impresión digital vintage sobre respaldo de algodón y poliéster. Ofrece tacto ultrasuave, cero pelusa y resistencia a manchas, aunque las CloudPile estándar no son aptas para lavadora.",
+  "products": [
+    {
+      "name": "Loloi Margot / Morgan CloudPile",
+      "badge": "Referencia CloudPile original",
+      "bestFor": "Salones y dormitorios que buscan estética de diseñador vintage con pisada blanda mucho más mullida que una lona impresa.",
+      "dimensionsSpec": "150×228 cm (5'×7'6\") · 228×305 cm (7'6\"×10')",
+      "materialSpec": "100% poliéster CloudPile con respaldo algodón/poliéster",
+      "pileSpec": "6,3 – 9,6 mm (0,25\" – 0,38\")",
+      "careSpec": "Aspirado sin rodillo y limpieza localizada",
+      "priceRange": "130 – 340 €/$",
+      "keySpecs": [
+        "No suelta pelusa",
+        "Estampado vintage de alta definición",
+        "Tacto tipo terciopelo denso"
+      ],
+      "pros": [
+        "Ofrece comodidad muy superior a las alfombras impresas ultrafinas",
+        "Mantiene muy bien los colores en zonas de uso diario"
+      ],
+      "cons": [
+        "No admite lavado en máquina doméstica como Ruggable o Lorena Canals"
+      ],
+      "analysis": "Colecciones como Margot, Amber Lewis Morgan o Rifle Paper Co. x Loloi popularizaron CloudPile porque resuelve la mayor queja de las alfombras impresas tradicionales: tener una sensación fina y dura bajo los pies.",
+      "queryES": "Loloi CloudPile alfombra vintage salon",
+      "queryUS": "Loloi CloudPile area rug Margot"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-se-fabrica-cloudpile",
+      "heading": "En qué se diferencia CloudPile de una alfombra impresa normal",
+      "level": 2,
+      "paragraphs": [
+        "Muchas alfombras vintage económicas que circulan por Amazon se fabrican sobre un soporte fino de 3 a 4 mm cuya superficie se asemeja a una manta o tapiz liso. Cuando caminas descalzo notas inmediatamente la dureza del suelo debajo. Loloi lanzó la construcción CloudPile en 2021 (con la colección Margot) para combinar el detalle cromático de la impresión digital con un pelo mecánico denso de poliéster de entre 0,25 y 0,38 pulgadas (6,3 a 9,6 mm).",
+        "Al apoyar el pie, el filamento fino se comprime con suavidad similar a una felpa corta de terciopelo, mientras el respaldo combinado de algodón y poliéster aporta cuerpo y peso para que la alfombra no se desplace ni forme ondas constantes al pasar."
+      ]
+    },
+    {
+      "id": "cloudpile-vs-otras-tecnologias",
+      "heading": "CloudPile frente a impresa plana (tipo Layla) y lavable en 2 piezas",
+      "level": 2,
+      "paragraphs": [
+        "Es muy común confundir los distintos acabados de Loloi y otras marcas populares de estilo vintage. Esta comparativa evita errores de compra antes de elegir."
+      ],
+      "table": {
+        "headers": [
+          "Característica",
+          "Loloi CloudPile (Margot, Morgan)",
+          "Loloi impresa plana (Layla)",
+          "Lavable 2 piezas (Ruggable)"
+        ],
+        "rows": [
+          [
+            "Altura real del pelo",
+            "6,3 – 9,6 mm (mullida)",
+            "3 – 5 mm (muy plana)",
+            "5 – 7 mm conjunto"
+          ],
+          [
+            "Tacto al caminar descalzo",
+            "Muy suave, tipo nube corta",
+            "Firme, tipo tapiz liso",
+            "Ligero / firme"
+          ],
+          [
+            "¿Apta para lavadora?",
+            "No (puntual o profesional)",
+            "No (limpieza localizada)",
+            "Sí (funda superior)"
+          ],
+          [
+            "Pelusa inicial",
+            "Prácticamente nula",
+            "Nula",
+            "Nula"
+          ],
+          [
+            "Base antideslizante",
+            "No incluida (añadir base)",
+            "No incluida (añadir base)",
+            "Sí (base separada)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mito-del-lavado-en-lavadora",
+      "heading": "Aclaración importante: por qué muchos creen que CloudPile es lavable",
+      "level": 2,
+      "paragraphs": [
+        "En redes sociales se suelen mezclar todas las alfombras estampadas en el mismo saco de 'lavables'. Conviene aclararlo sin rodeos: la mayoría de modelos estándar CloudPile de Loloi no están diseñados para introducirse en una lavadora doméstica. Su respaldo estructurado de algodón y poliéster y la densidad del pelo retienen mucha agua y podrían deformarse o perder suavidad tras el centrifugado.",
+        "Lo que sí ofrecen es una tolerancia alta a manchas puntuales. El poliéster hidrofóbico te da margen para absorber derrames de café, agua o huellas de mascota con un trapo limpio y agua tibia con unas gotas de jabón neutro. Para limpiezas integrales al cabo de un par de años, la propia marca recomienda servicio profesional en seco o inyección-extracción moderada."
+      ],
+      "callout": {
+        "label": "Regla para aspirar CloudPile sin marcar el pelo",
+        "text": "Desactiva siempre el rodillo giratorio (beater bar) al pasar la aspiradora. Usa únicamente succión suave para no despeinar ni apelmazar los filamentos ultrafinos que dan el efecto aterciopelado."
+      }
+    },
+    {
+      "id": "ventajas-y-puntos-debiles",
+      "heading": "Cómo se comporta con mascotas, reflejos de luz y paso de los años",
+      "level": 2,
+      "paragraphs": [
+        "Para hogares con perros o gatos, CloudPile destaca por dos motivos: no tiene bucles que se enganchen fácilmente con las uñas y apenas suelta pelusa. Además, el dibujo vintage envejecido camufla mucho mejor pelos sueltos y pequeñas motas que una pieza lisa crema.",
+        "Su principal peculiaridad visual es el brillo direccional. Al igual que ocurre con el terciopelo, las fibras de poliéster suave reflejan la luz de manera distinta según desde qué lado de la habitación mires la alfombra: de un lado se verá más intensa y del opuesto ligeramente plateada o más pálida. Conviene comprobarlo antes con una foto real en distintas luces, especialmente si va frente a un ventanal muy grande.",
+        "Recuerda que Loloi comercializa algunas colaboraciones distintas con etiqueta lavable independiente; revisa siempre la ficha exacta de cuidado antes de asumir que un modelo CloudPile entra en tu tambor doméstico."
+      ],
+      "bullets": [
+        "Añade siempre una base de fieltro denso (unos 6 mm) para alargar su soporte y evitar desplazamientos sobre parquet.",
+        "En comedores diarios con niños pequeños, el pelo de 9 mm es algo más trabajoso de limpiar que un tejido plano liso.",
+        "Como la tinta se imprime sobre la superficie, si abres mucho las fibras con las manos verás la base más clara debajo: es normal en todo tejido estampado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las alfombras Loloi CloudPile se sienten mejor que las de la serie Layla?",
+      "answer": "En suavidad y acolchado bajo los pies, sí: CloudPile duplica prácticamente la altura de pelo respecto a la serie plana Layla. Layla gana únicamente en perfiles bajo puertas muy estrechas y comedores."
+    },
+    {
+      "question": "¿Una alfombra CloudPile pierde el color si la limpio con quitamanchas?",
+      "answer": "No debería usando jabón neutro diluido en agua fría o tibia a toques suaves. Evita lejías, oxigenados agresivos y frotar con fuerza para no desgastar la impresión superficial del pelo."
+    },
+    {
+      "question": "¿Es necesario comprar base antideslizante para CloudPile?",
+      "answer": "Sí, especialmente en tamaños medianos o pasillos que no queden sujetos bajo muebles pesados. Una base de fieltro o caucho natural evita deslizamientos y mejora aún más la pisada blanda."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-persas-orientales-amazon",
+    "mejores-alfombras-vintage-desgastadas-salon",
+    "loloi-ii-layla-olive-charcoal-analisis"
+  ]
+}

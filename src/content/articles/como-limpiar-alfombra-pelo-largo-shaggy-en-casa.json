@@ -1,0 +1,153 @@
+{
+  "id": 227,
+  "slug": "como-limpiar-alfombra-pelo-largo-shaggy-en-casa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-dormitorio-pelo-largo",
+  "title": "Cómo limpiar una alfombra de pelo largo shaggy sin apelmazarla",
+  "metaDescription": "Cómo limpiar una alfombra de pelo largo shaggy en casa sin enredar ni apelmazar la fibra: aspirado seguro, bicarbonato, lavado en seco y secado.",
+  "primaryKeyword": "cómo limpiar alfombra pelo largo",
+  "secondaryKeywords": [
+    "cómo limpiar alfombra guía práctica",
+    "cómo limpiar alfombra trucos casa",
+    "alfombras dormitorio pelo largo consejos",
+    "cuidados cómo limpiar alfombra"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Pelo 25 – 55 mm (shaggy)",
+    "material": "Polipropileno, poliéster o lana",
+    "careOrBacking": "Aspirado sin rodillo · pH neutro"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1075,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para limpiar una alfombra de pelo largo shaggy sin apelmazarla, sacúdela primero al revés en el exterior, aspira únicamente con boquilla de succión plana y rodillo desactivado a potencia media, desodoriza en seco con bicarbonato sódico durante 45 minutos y trata las manchas con agua fría y jabón de pH neutro (6,5–7,5) secando a toques. Nunca uses lejía ni empapes la base de yute.",
+  "products": [
+    {
+      "name": "BISSELL SpotClean ProHeat (36988)",
+      "badge": "Extracción localizada",
+      "bestFor": "Manchas puntuales de bebidas, barro o mascotas en pelo alto sin saturar la trama.",
+      "materialSpec": "Inyección y succión · 330 W",
+      "careSpec": "Boquilla de mano sin rodillo agresivo",
+      "priceRange": "135 – 179 €/$",
+      "keySpecs": ["Depósito agua limpia 1,1 L", "Sistema HeatWave"],
+      "pros": ["Extrae la humedad de la base antes de que huela a cerrado"],
+      "cons": ["En pelos de más de 40 mm exige pasadas lentas para soltar la suciedad"],
+      "analysis": "Resulta mucho más segura que fregar con cepillo duro: aplica la solución jabonosa a baja presión y recupera el líquido oscuro desde el fondo del mechón antes de que se forme cerco.",
+      "queryES": "BISSELL SpotClean ProHeat 36988",
+      "queryUS": "BISSELL Little Green ProHeat carpet cleaner"
+    },
+    {
+      "name": "Dr. Beckmann Limpiador Alfombras con Cepillo",
+      "badge": "Limpieza en seco puntual",
+      "bestFor": "Refrescar zonas de paso oscurecidas en alfombras shaggy sintéticas.",
+      "materialSpec": "Fórmula con oxígeno activo sin cloro",
+      "careSpec": "pH suave · apto mascotas",
+      "priceRange": "6 – 11 €/$",
+      "keySpecs": ["Cabezal aplicador suave", "Sin blanqueantes agresivos"],
+      "pros": ["No empapa la base trasera de algodón o yute"],
+      "cons": ["En alfombras de lana pura conviene probar antes en una esquina oculta"],
+      "analysis": "Muy práctico para atacar huellas de café o polvo pegado sobre polipropileno antes del aspirado final, evitando tener que sacar la alfombra completa del dormitorio.",
+      "queryES": "Dr Beckmann limpiador alfombras cepillo",
+      "queryUS": "Folex instant carpet spot remover"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-la-suciedad-se-esconde-en-el-fondo",
+      "heading": "Por qué una alfombra shaggy requiere una técnica distinta al pelo corto",
+      "level": 2,
+      "paragraphs": [
+        "Una alfombra de pelo largo de 30 a 50 mm (1,2 a 2 pulgadas) funciona como un filtro tridimensional. Mientras en un tejido plano la arena y la piel muerta quedan en la superficie, en un shaggy descienden hasta la raíz de cada mechón, donde la fricción diaria las tritura y opaca el brillo del color.",
+        "El mayor error doméstico es aplicar el cabezal motorizado del aspirador a máxima potencia. El rodillo giratorio engancha los cabos retorcidos (tipo frisé o chenilla), los deshila en cuestión de meses y recalienta la fibra de polipropileno o poliéster hasta crear puntas abiertas imposibles de peinar."
+      ]
+    },
+    {
+      "id": "rutina-semanal-y-profunda-por-material",
+      "heading": "Método exacto de limpieza según el material de la fibra",
+      "level": 2,
+      "paragraphs": [
+        "Antes de aplicar cualquier producto líquido conviene revisar la etiqueta inferior. El polipropileno tolera espumas húmedas con pH neutro, mientras que la lana y la viscosa se encogen, amarillean o pierden torsión ante el exceso de agua o detergentes alcalinos (pH superior a 8,5)."
+      ],
+      "table": {
+        "headers": ["Material shaggy", "Aspirado semanal", "Lavado profundo", "pH recomendado", "Tiempo de secado"],
+        "rows": [
+          ["Polipropileno / Olefin", "Succión media, sin rodillo", "Espuma seca o inyección-extracción", "6,5 – 8,0", "6 – 10 horas"],
+          ["Poliéster / Microfibra", "Boquilla plana en cruz", "Inyección-extracción tibia (máx. 35 °C)", "6,5 – 7,5", "8 – 12 horas"],
+          ["Lana natural", "Solo succión ligera, sin sacudir fuerte", "Polvo absorbente seco o tintorería", "5,5 – 7,0 (neutro)", "12 – 24 horas"],
+          ["Algodón (sin látex)", "Succión suave o sacudida exterior", "Lavadora 30 °C si la etiqueta lo permite", "6,5 – 7,5", "18 – 24 horas"]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-limpieza-en-seco-con-bicarbonato",
+      "heading": "Protocolo paso a paso en casa sin empapar el reverso",
+      "level": 2,
+      "paragraphs": [
+        "Para el mantenimiento trimestral en el salón o dormitorio, la combinación de extracción en seco y bicarbonato logra levantar el olor corporal y la grasitud acumulada sin deformar la base de yute ni generar moho en suelos de madera.",
+        "Si dispones de balcón o patio, coloca la alfombra doblada sobre una barandilla y golpea suavemente la cara trasera con una paleta plana de mimbre o el mango de una escoba. Verás caer una cantidad sorprendente de polvo fino que ningún aspirador logra extraer desde arriba."
+      ],
+      "bullets": [
+        "Paso 1: Esparce bicarbonato sódico fino (unos 15–20 g por m²) abriendo ligeramente el pelo con los dedos para que llegue a la raíz.",
+        "Paso 2: Déjalo reposar entre 40 y 60 minutos con las ventanas entreabiertas para que absorba humedad y compuestos olorosos.",
+        "Paso 3: Aspira primero con el accesorio estrecho de ranuras en franjas lentas, y remata pasando un cabezal plano en dos direcciones perpendiculares.",
+        "Paso 4: Peina los mechones suavemente con un rastrillo de goma o cepillo de púas anchas separadas para devolver aire entre las fibras."
+      ]
+    },
+    {
+      "id": "como-actuar-ante-manchas-liquidas-y-secas",
+      "heading": "Cómo quitar manchas sin apelmazar ni abrir un cerco",
+      "level": 2,
+      "paragraphs": [
+        "Nunca frotes en círculos sobre un shaggy manchado de café, vino o barro: la fricción lateral trenza los pelos vecinos y empuja el pigmento hacia la base. Absorbe primero el exceso presionando firme con papel de cocina blanco o una toalla de microfibra seca.",
+        "Prepara después una solución de agua tibia (nunca caliente en sangre o proteínas) con tres gotas de jabón líquido de pH neutro por cada medio litro de agua. Pulveriza ligeramente sobre la punta manchada —o aplica espuma seca—, presiona con un paño limpio y realiza un aclarado final con un segundo trapo humedecido solo en agua para que no queden restos de tensioactivo que atraigan polvo."
+      ],
+      "callout": {
+        "label": "Regla para la base de yute",
+        "text": "Si el reverso de tu alfombra se empapa durante la limpieza, apoya dos botellas vacías o sillas bajo las esquinas para dejar circular aire por debajo y apunta un ventilador frío hasta que esté totalmente seca al tacto."
+      }
+    },
+    {
+      "id": "errores-que-arruinan-un-shaggy",
+      "heading": "Qué productos y técnicas conviene desterrar para siempre",
+      "level": 2,
+      "paragraphs": [
+        "Las vaporetas de uso general con paño de rizo suelen parecer una buena idea, pero el vapor por encima de 100 °C deforma las fibras sintéticas de polipropileno haciéndolas rizarse de forma permanente y deja humedad atrapada bajo el yute. Del mismo modo, el exceso de suavizante textil crea una película grasienta que agrupa los mechones en mechas rígidas con aspecto sucio a las pocas semanas.",
+        "También conviene girar la alfombra 180 grados cada seis meses. En zonas de paso frecuentes junto a la cama o frente al sofá, rotar la orientación reparte la pisada de manera homogénea y evita que los senderos aplastados contrasten con los bordes protegidos bajo los muebles."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede meter una alfombra de pelo largo shaggy en la lavadora?",
+      "answer": "Solo si es de algodón o microfibra sin base pegada rígida y cabe holgada en el tambor (generalmente formatos pequeños de 60×110 o 120×170 cm). Un shaggy de salón con respaldo de yute y 2.200 g/m² de peso supera los 12 kg húmedo y dañaría el eje de la lavadora."
+    },
+    {
+      "question": "¿Por qué no debe activarse el cepillo rotatorio al aspirar pelo largo?",
+      "answer": "El rodillo gira a miles de revoluciones y atrapa los hilos sueltos de 30–50 mm, arrancándolos de la trama, desfibrando las puntas y bloqueando el motor del aspirador. Usa siempre solo succión con cabezal liso o boquilla de ranuras."
+    },
+    {
+      "question": "¿Cada cuánto tiempo conviene sacudir y limpiar en profundidad un shaggy?",
+      "answer": "Aspira una vez por semana en dormitorios y dos veces en salones con mascotas. Una sacudida exterior y tratamiento seco con bicarbonato cada tres meses mantiene el volumen y evita olores; el lavado con inyección-extracción suele bastar una vez al año."
+    },
+    {
+      "question": "¿Sirve el vinagre blanco para limpiar y desodorizar una alfombra shaggy?",
+      "answer": "Diluido al 1:3 en agua fría ayuda a neutralizar olores ligeros en fibras sintéticas de polipropileno o poliéster. Evítalo concentrado y en alfombras de lana, seda o viscosa porque su acidez (pH ~2,5) debilita tintes naturales y resinas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-pelo-largo-shaggy-dormitorio",
+    "mejores-alfombras-lana-natural-salon-dormitorio",
+    "safavieh-hudson-shag-sgh281-analisis"
+  ]
+}

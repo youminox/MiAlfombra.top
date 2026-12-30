@@ -1,0 +1,271 @@
+{
+  "id": 30,
+  "slug": "benuta-greta-sisal-beige-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "alfombras-salon-modernas",
+  "title": "Benuta Greta 100% sisal beige: análisis y resistencia",
+  "metaDescription": "Análisis de Benuta Pure Greta 100% sisal beige: resistencia al paso, tacto real, sensibilidad al agua, medidas cm/pies y duelo con nuLOOM Rigo.",
+  "primaryKeyword": "Benuta Greta sisal",
+  "secondaryKeywords": [
+    "Benuta Greta sisal opiniones",
+    "Benuta Greta Sisal amazon",
+    "alfombras salon modernas comparativa",
+    "medidas Benuta Greta sisal"
+  ],
+  "searchIntentSummary": "Análisis individual profundo de modelo concreto de Amazon con ficha técnica, pros/contras y alternativas.",
+  "amazonBrandsModels": [
+    "Benuta Greta Sisal",
+    "nuLOOM Rigo",
+    "Paco Home Bouclé"
+  ],
+  "rugSpecBadge": {
+    "dimensionsRange": "60×90 a 240×340 cm + Ø200 cm y runner",
+    "material": "100% sisal natural tejido plano fino",
+    "pileHeightMm": "6 – 8 mm plana firme",
+    "careOrBacking": "Solo limpieza en seco · Base antideslizante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1491,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Benuta Pure Greta de sisal beige es una apuesta sobresaliente para comedores, pasillos y salones contemporáneos que buscan una fibra vegetal elegante, densa y extraordinariamente resistente al desgaste mecánico. A diferencia del yute trenzado más grueso y blando, el sisal fino de la Greta ofrece una trama plana uniforme que soporta el movimiento constante de sillas y puertas bajas sin deshilacharse. Su contrapartida innegociable es la alergia al agua: una mancha líquida oscura deja cerco si se empapa, por lo que no encaja bien con niños pequeños ni mascotas propensas a accidentes.",
+  "comparisonTable": {
+    "caption": "Benuta Pure Greta Sisal comparada con nuLOOM Rigo (yute) y Paco Home Bouclé (sintética).",
+    "headers": [
+      "Modelo",
+      "Fibra principal",
+      "Resistencia al roce",
+      "Sensibilidad al agua",
+      "Tacto descalzo",
+      "Rango orientativo"
+    ],
+    "rows": [
+      [
+        "Benuta Greta Sisal",
+        "100% sisal natural",
+        "Muy alta (sillas y paso)",
+        "Alta (no mojar)",
+        "Firme y estructurado",
+        "149 – 649 €/$"
+      ],
+      [
+        "nuLOOM Rigo",
+        "100% yute trenzado",
+        "Media (suelta cabos)",
+        "Alta (no mojar)",
+        "Más blando y grueso",
+        "89 – 249 €/$"
+      ],
+      [
+        "Paco Home Bouclé",
+        "Polipropileno efecto sisal",
+        "Alta (uso rudo)",
+        "Nula (lavable con agua)",
+        "Suave sintético",
+        "49 – 179 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Benuta Greta Sisal",
+      "badge": "Modelo analizado",
+      "bestFor": "Recibidores elegantes, comedores de adultos, despachos y salones luminosos que desean textura natural sobria de larga vida.",
+      "dimensionsSpec": "140×200, 160×230, 200×300 (6'7\"×9'10\"), 240×340 cm, runner y Ø200 cm redonda",
+      "materialSpec": "100% sisal fino tejido plano con reverso protector antideslizante",
+      "pileSpec": "6 – 8 mm perfil bajo muy compacto",
+      "careSpec": "Aspirado seco regular · Kit de limpieza en seco (prohibido mojar)",
+      "priceRange": "149 – 649 €/$",
+      "keySpecs": [
+        "Paleta sobria: Beige, Almond Cream, Stone Grey y Light Brown",
+        "Excelente resistencia a patas de sillas y mesas pesadas",
+        "Estabilidad dimensional muy superior al yute trenzado suelto",
+        "Apta para robots aspiradores gracias a su trama plana firme"
+      ],
+      "pros": [
+        "Estética minimalista y atemporal de muy alta gama en salones nórdicos o mediterráneos",
+        "No se deshilacha ni suelta tanto polvillo vegetal como el yute barato",
+        "Disponible en formatos redondos, felpudos y pasillos largos a juego"
+      ],
+      "cons": [
+        "Precio elevado en medidas XL de 200×300 y 240×340 cm",
+        "El agua, el vino o la orina pueden dejar mancha amarillenta u ondas permanentes"
+      ],
+      "analysis": "Dentro de las fibras naturales, el sisal es el hermano trabajador del yute: la fibra procedente del agave resulta mucho más rígida y resistente a la abrasión. Benuta aprovecha esa cualidad en la serie Greta logrando un tejido plano prieto en tonos arena muy fáciles de combinar. Queda espectacular bajo una mesa de madera de roble o como base neutra para superponer otra alfombra más pequeña encima.",
+      "queryES": "Benuta Pure Greta alfombra sisal beige",
+      "queryUS": "Benuta Greta natural sisal area rug"
+    },
+    {
+      "name": "nuLOOM Rigo",
+      "badge": "Más blanda y económica",
+      "bestFor": "Salones relajados de estilo boho o costero donde se camina descalzo y el presupuesto importa.",
+      "dimensionsSpec": "90×150 a 275×365 cm (3'×5' – 9'×12') y redondas",
+      "materialSpec": "100% yute natural trenzado grueso a mano",
+      "pileSpec": "12 – 15 mm trenza mullida reversible",
+      "careSpec": "Aspirado suave sin rodillo · Solo interiores secos",
+      "priceRange": "89 – 249 €/$",
+      "keySpecs": [
+        "Grosor trenzado más acogedor que el sisal fino",
+        "Sin respaldo pegado: totalmente reversible",
+        "Coste muy contenido en formatos grandes"
+      ],
+      "pros": [
+        "Mucho más amable bajo pies descalzos y más barata que Greta",
+        "Look orgánico con relieve marcado muy decorativo"
+      ],
+      "cons": [
+        "Con uñas de mascota o tacones salen nudos sueltos más rápido",
+        "Deja caer microfibras secas debajo los primeros meses"
+      ],
+      "analysis": "Si vas a sentarte en el suelo junto al sofá o buscas el aspecto trenzado grueso típico de revistas mediterráneas gastando menos de la mitad, nuLOOM Rigo es una compra fantástica. En cambio, para una silla de escritorio o un pasillo concurrido, el sisal de Benuta aguanta muchos más años sin deformarse.",
+      "queryES": "nuLOOM Rigo alfombra yute trenzado",
+      "queryUS": "nuLOOM Rigo braided jute rug"
+    },
+    {
+      "name": "Paco Home Bouclé",
+      "badge": "Imitación lavable para niños y exterior",
+      "bestFor": "Comedores familiares, cocinas o porches cubiertos que quieren la estética sisal sin miedo a manchas líquidas.",
+      "dimensionsSpec": "80×150, 120×170, 160×230, 200×290 y Ø160 cm",
+      "materialSpec": "100% polipropileno tejido plano efecto fibra natural",
+      "pileSpec": "5 – 7 mm plana firme",
+      "careSpec": "Paño húmedo con jabón o incluso manguera suave según modelo",
+      "priceRange": "49 – 179 €/$",
+      "keySpecs": [
+        "Imitación muy lograda del tejido sisal en beige y arena",
+        "Inmune a la humedad, café y accidentes de mascotas",
+        "Certificado OEKO-TEX libre de sustancias nocivas"
+      ],
+      "pros": [
+        "Se limpia con agua y jabón sin el más mínimo miedo a cercos",
+        "Apta para balcones protegidos y comedores de diario"
+      ],
+      "cons": [
+        "Carece de la frescura mineral y autenticidad táctil del sisal natural",
+        "Brillo muy sutil bajo sol rasante en comparación con fibra mate real"
+      ],
+      "analysis": "Cuando te enamora la apariencia beige geométrica de la Benuta Greta pero convives con vino tinto, purés infantiles o un cachorro en casa, una bouclé sintética de Paco Home ahorra disgustos y tres veces más presupuesto.",
+      "queryES": "Paco Home alfombra tejido plano boucle beige",
+      "queryUS": "Paco Home flatweave sisal look rug"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-sisal-vs-yute-tacto",
+      "heading": "Sisal fino frente a yute trenzado: por qué se sienten y envejecen distinto",
+      "level": 2,
+      "paragraphs": [
+        "A menudo se mete todo lo beige natural en el mismo saco, pero el sisal (extraído del agave) y el yute (más leñoso y suave) funcionan de manera muy distinta en casa. El sisal tejido en telar plano de la Benuta Greta presenta fibras rectas, densas y ligeramente ásperas al tacto que no ceden ante el roce repetido de zapatillas ni patas de comedor.",
+        "Precisamente por esa firmeza, caminar totalmente descalzo sobre sisal durante horas gusta mucho a quienes prefieren sensación de masaje firme, pero puede resultar menos cálido que la lana o el algodón si vives en un piso frío de montaña. En salones nórdicos es frecuente usar la Greta en formato grande como marco de suelo y añadir encima una pieza más pequeña de lana crema bajo la mesa de centro."
+      ],
+      "bullets": [
+        "Firmeza estructural óptima: no se arruga al empujar la silla tras la cena.",
+        "Regula naturalmente la humedad ambiental interior en climas secos.",
+        "Evita instalarla en baños, sótanos húmedos o terrazas abiertas a la lluvia."
+      ]
+    },
+    {
+      "id": "gestion-de-manchas-en-sisal",
+      "heading": "Qué ocurre si cae café, agua o vino sobre la Benuta Greta",
+      "level": 2,
+      "paragraphs": [
+        "Conviene leer esto antes de decidir el espacio definitivo: el sisal es sumamente higroscópico, es decir, absorbe líquidos y taninos al instante. Si derramas un vaso de agua limpia y secas inmediatamente presionando con toallas blancas absorbentes sin frotar, suele recuperar su tono natural al secar rápido. Sin embargo, si queda un charco largo o cae vino tinto, la fibra se oscurece dejando un cerco difícil de revertir.",
+        "El mantenimiento ideal se basa en aspirar una vez por semana con boquilla lisa (sin rodillo abrasivo) y tener a mano un kit de limpieza en seco en polvo granulado específico para fibras vegetales. Nunca emplees vapor, bicarbonato empapado ni lava-tapicerías húmedas."
+      ],
+      "callout": {
+        "label": "Aplica un protector repelente antes de estrenarla",
+        "text": "Un spray protector textil mate específico para fibras naturales (tipo Scotchgard o protectores ecológicos base agua testados en una esquina) crea una película invisible que te regala segundos valiosos ante cualquier salpicadura."
+      }
+    },
+    {
+      "id": "tabla-tallas-y-usos-greta",
+      "heading": "Tallas habituales de Benuta Greta y ubicación recomendada",
+      "level": 2,
+      "paragraphs": [
+        "Al incluir felpudos, pasilleras y piezas grandes, la serie Greta permite dar continuidad estética a varias estancias seguidas del mismo apartamento."
+      ],
+      "table": {
+        "headers": [
+          "Medida (cm)",
+          "Equivalencia (pies)",
+          "Estancia ideal",
+          "Tolerancia al tránsito"
+        ],
+        "rows": [
+          [
+            "60×90 / 80×200 cm",
+            "2'×3' / 2'7\"×6'7\"",
+            "Recibidor o pasillo interior seco",
+            "Muy alta (calzado diario)"
+          ],
+          [
+            "140×200 cm",
+            "4'7\"×6'7\"",
+            "Salón compacto o despacho",
+            "Muy alta (silla giratoria suave)"
+          ],
+          [
+            "160×230 cm",
+            "5'3\"×7'6\"",
+            "Comedor de 4 sillas o sofá 3 plazas",
+            "Excelente (fácil arrastre)"
+          ],
+          [
+            "200×300 / 240×340 cm",
+            "6'7\"×9'10\" / 7'10\"×11'2\"",
+            "Salón grande o comedor de 6–8 plazas",
+            "Sobresaliente"
+          ],
+          [
+            "Ø200 cm",
+            "6'7\" redonda",
+            "Mesa redonda o recibidor amplio",
+            "Muy alta"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "comportamiento-mascotas-y-suelo-radiante",
+      "heading": "Convivencia con gatos, perros y suelos radiantes",
+      "level": 2,
+      "paragraphs": [
+        "Un aviso honesto para dueños de gatos: el olor vegetal y el trenzado firme del sisal recuerdan exactamente al material de los rascadores. Muchos felinos ignoran las alfombras de poliéster pero convierten una alfombra de sisal cara en su rascador horizontal favorito durante la primera semana. Si tu gato araña muebles o yutes, la alternativa sintética Paco Home Bouclé te evitará un disgusto.",
+        "Respecto al suelo radiante, las versiones finas de sisal transmiten el calor sin problema dentro de temperaturas domésticas moderadas, aunque conviene revisar la tolerancia de la base trasera antideslizante concreta del código elegido si supera los 26–27 °C."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: ¿merece la pena Benuta Pure Greta?",
+    "paragraphs": [
+      "En salones de adultos, despachos luminosos y entradas cubiertas donde se valora la elegancia mineral de las fibras puras, la Benuta Greta justifica cada euro por durabilidad, estabilidad del trenzado y precisión de tonos arena. Su aspecto maduro no pasa de moda y soporta años de tránsito diario.",
+      "Solo recomendamos optar por otra pieza en dos escenarios claros: si prefieres tacto más mullido y menor desembolso (nuLOOM Rigo de yute), o si tienes mascotas rascadoras, niños en comedor o riesgo habitual de líquidos (Paco Home Bouclé de polipropileno)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El sisal de Benuta Greta encoge con la humedad ambiental?",
+      "answer": "En viviendas normales no presenta variaciones perceptibles. Solo puede contraerse u ondularse ligeramente si se expone a derrames abundantes de agua o a habitaciones con humedades extremas constantes."
+    },
+    {
+      "question": "¿Pasa bien el robot aspirador sobre la Benuta Greta?",
+      "answer": "Sí, de maravilla. Su altura baja y firmeza plana permiten que casi cualquier robot suba sin doblar esquinas y extraiga el polvo superficial con eficacia."
+    },
+    {
+      "question": "¿Necesita base antideslizante adicional?",
+      "answer": "Muchos modelos de la gama Greta incluyen un respaldo protector con cierto agarre antideslizante, pero en pasillos estrechos sobre mármol muy pulido conviene confirmarlo en la ficha o sumar una malla fina."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-salon-modernas-calidad-precio",
+    "mejores-alfombras-yute-fibras-naturales-salon",
+    "nuloom-rigo-alfombra-yute-trenzado-analisis"
+  ]
+}

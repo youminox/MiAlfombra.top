@@ -1,0 +1,164 @@
+{
+  "id": 252,
+  "slug": "por-que-cambia-color-alfombra-segun-lado-luz",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-persas-vintage",
+  "title": "Por qué una alfombra persa o de viscosa se ve más clara de un lado",
+  "metaDescription": "Por qué una alfombra persa, de viscosa o poliéster satinado se ve más clara de un lado y más oscura del otro: dirección del pelo, efecto abrash y luz.",
+  "primaryKeyword": "alfombra cambia de color según ángulo",
+  "secondaryKeywords": [
+    "alfombra cambia de guía práctica",
+    "alfombra cambia de trucos casa",
+    "alfombras persas vintage consejos",
+    "cuidados alfombra cambia de"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Todas las tallas",
+    "material": "Lana persa, viscosa, seda artificial y poliéster",
+    "careOrBacking": "Orientación de fibra y rotación 180°"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 972,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una alfombra persa, de viscosa o de poliéster satinado se ve más clara desde un lado y más oscura desde el opuesto por la dirección inclinada del pelo (efecto nap o pile reversal). Cuando las puntas apuntan hacia ti reflejan más luz generando un tono plateado o lavado; cuando miran hacia el lado contrario ves la profundidad saturada del pigmento.",
+  "products": [
+    {
+      "name": "Loloi II Layla Olive/Charcoal",
+      "badge": "Efecto vintage sin fragilidad",
+      "bestFor": "Quienes desean ese cambio sutil de matiz con luz lateral sin la delicadeza extrema de la viscosa.",
+      "materialSpec": "100% poliéster de pelo raso estampado",
+      "careSpec": "Limpieza localizada sencilla · Sin cercos por agua",
+      "priceRange": "59 – 359 €/$",
+      "keySpecs": [
+        "Superficie lisa satinada de 3,2 mm",
+        "Variación óptica natural según la entrada de luz"
+      ],
+      "pros": [
+        "Mucha mayor resistencia a manchas líquidas que la viscosa pura"
+      ],
+      "cons": [
+        "Precisa base acolchada debajo para dar cuerpo al pisar"
+      ],
+      "analysis": "La serie Layla reproduce esa cualidad cambiante del terciopelo raso que da vida a una alfombra oriental clásica, manteniendo la facilidad de limpieza cotidiana de una fibra sintética moderna.",
+      "queryES": "Loloi II Layla alfombra oriental vintage",
+      "queryUS": "Loloi II Layla vintage area rug"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-nap-y-direccion-del-pelo",
+      "heading": "El sentido del pelo (nap): la razón óptica detrás del lado claro y oscuro",
+      "level": 2,
+      "paragraphs": [
+        "Ninguna alfombra de pelo cortado nace completamente vertical como césped sintético rígido. Tanto los nudos anudados a mano como los tejidos de telar mecánico quedan ligeramente inclinados hacia uno de los extremos del rectángulo —el lado hacia donde el tejedor peinó o comprimió la fila—.",
+        "Puedes comprobarlo en diez segundos pasando la palma de la mano abierta por el centro: en una dirección notarás suavidad y el color se aclarará; en sentido opuesto sentirás una ligera resistencia y el color parecerá más hondo y vivo. La luz solar funciona igual: los flancos lisos de las fibras reflejan luz como pequeños espejos (lado claro o satinado), mientras que observar las puntas cortadas absorbe más luz (lado oscuro o rico)."
+      ],
+      "bullets": [
+        "Desde el sofá se verá de un modo y desde el pasillo opuesto completamente distinto.",
+        "En viscosa, bambú silk y seda natural este salto luminoso es mucho más intenso que en lana mate o yute.",
+        "Las marcas de pisadas o de aspirador (pooling/shading) nacen exactamente del mismo principio físico."
+      ]
+    },
+    {
+      "id": "comparativa-por-material-y-efectos",
+      "heading": "Qué fibras cambian más de tono y qué fenómenos son normales",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pensar en devolver una alfombra recién abierta porque parece «de otro color» respecto a la foto de catálogo, consulta esta tabla según su composición."
+      ],
+      "table": {
+        "headers": [
+          "Material / efecto",
+          "Intensidad del cambio",
+          "Causa principal",
+          "¿Indica defecto?"
+        ],
+        "rows": [
+          [
+            "Viscosa / seda de bambú",
+            "Muy alta (efecto espejo)",
+            "Fibra lisa brillante altamente reflectante",
+            "No, rasgo intrínseco"
+          ],
+          [
+            "Lana persa anudada a mano",
+            "Media a alta",
+            "Dirección del nudo + lanolina natural",
+            "No, signo de autenticidad"
+          ],
+          [
+            "Poliéster satinado / impreso",
+            "Media",
+            "Brillo direccional del pelo raso",
+            "No, totalmente normal"
+          ],
+          [
+            "Polipropileno mate / yute",
+            "Muy baja o nula",
+            "Fibras opacas o trenzado plano simétrico",
+            "No"
+          ],
+          [
+            "Decoloración unilateral en tira recta",
+            "Visible siempre del mismo lado",
+            "Exposición prolongada al sol sin rotar",
+            "Sí (foto-degradación)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-con-abrash-y-shading",
+      "heading": "Cómo diferenciar el ángulo de luz del abrash y del shading",
+      "level": 2,
+      "paragraphs": [
+        "En las alfombras persas y orientales auténticas existen otros dos fenómenos visuales que suelen confundirse con manchas o tintes defectuosos. El primero es el abrash: ligeras franjas horizontales de tonalidad distinta (por ejemplo un rojo que pasa a burdeos más terroso en un palmo) producidas al teñir pequeños lotes de lana a mano con pigmentos vegetales o minerales.",
+        "El segundo fenómeno es el shading (o sombreado permanente): aparecen parches brillantes u oscuros localizados donde el pelo ha cambiado permanentemente de dirección con el tiempo y la pisada habitual, incluso tras aspirarlo en orden. Si el cambio de tono se invierte por completo cuando caminas hacia el extremo contrario de la habitación, es solo el sentido del pelo. Si permanece más pálido desde todos los ángulos únicamente cerca del ventanal, entonces es desgaste solar."
+      ],
+      "callout": {
+        "label": "Cómo decidir la orientación al colocarla",
+        "text": "Gira la alfombra 180 grados antes de colocar el sofá encima y observa desde la puerta de entrada principal: si prefieres colores profundos y acogedores, deja el lado oscuro mirando hacia la entrada; si buscas amplitud luminosa, orienta el lado satinado hacia ti."
+      }
+    },
+    {
+      "id": "rutina-para-igualar-el-color-y-luz",
+      "heading": "Consejos prácticos para mantener un tono equilibrado con los años",
+      "level": 2,
+      "paragraphs": [
+        "No puedes eliminar la física reflectante de la seda o la viscosa, pero sí puedes evitar que la luz solar cree una decoloración irreversible y disimular las huellas de paso más marcadas. Girar la alfombra 180 grados cada seis meses es el hábito más eficaz para igualar desgaste y exposición UV junto a balcones.",
+        "A la hora de limpiar, utiliza siempre el sentido homogéneo del pelo en la última pasada del aspirador. De ese modo no quedan franjas en zig-zag que acentúen artificialmente el contraste entre zonas claras y oscuras en fotos o visitas.",
+        "Por último, evalúa la temperatura de las bombillas del salón. Una luz neutra o fría (4000 K) potencia los matices plateados y grisáceos de la viscosa cuando miras a favor de la fibra, mientras que las lámparas cálidas (2700 K) suavizan el contraste y realzan los tonos miel, ladrillo y ocre."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es un defecto que mi alfombra nueva parezca lavada desde la puerta del salón?",
+      "answer": "No, siempre que recupere el color intenso al mirarla desde el lado opuesto. Prueba a girarla 180 grados para ver si te gusta más la percepción saturada entrando a la estancia."
+    },
+    {
+      "question": "¿Por qué en las fotos de Amazon los colores se ven distintos a mi salón?",
+      "answer": "Además de la dirección del pelo, la temperatura de la luz (lámpara cálida de 2700 K frente a luz solar fría de 5500 K) y el ángulo elevado del fotógrafo alteran drásticamente el brillo aparente de viscosas y poliésteres."
+    },
+    {
+      "question": "¿Las huellas de los zapatos en una alfombra de viscosa se quedan marcadas?",
+      "answer": "Sí, es muy frecuente porque cada pisada inclina las fibras brillantes en direcciones opuestas. Si te molestan esas sombras temporales, conviene elegir lana mate o polipropileno texturizado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-persas-orientales-amazon",
+    "mejores-alfombras-vintage-desgastadas-salon",
+    "loloi-ii-layla-olive-charcoal-analisis"
+  ]
+}

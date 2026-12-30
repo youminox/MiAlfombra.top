@@ -1,0 +1,190 @@
+{
+  "id": 244,
+  "slug": "como-quitar-electricidad-estatica-en-alfombras",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-dormitorio-pelo-largo",
+  "title": "Por qué dan chispazos algunas alfombras y cómo evitarlo",
+  "metaDescription": "Por qué dan chispazos algunas alfombras y cómo eliminar la electricidad estática en casa: humedad ambiental, materiales, trucos y aerosoles.",
+  "primaryKeyword": "electricidad estática en alfombras",
+  "secondaryKeywords": [
+    "electricidad estática en guía práctica",
+    "electricidad estática en trucos casa",
+    "alfombras dormitorio pelo largo consejos",
+    "cuidados electricidad estática en"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Moquetas, pelo largo y sintéticas",
+    "material": "Nylon, polipropileno, poliéster y acrílico",
+    "careOrBacking": "Humedad 40–55% · Spray antiestático"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "readTime": "5 min de lectura",
+  "wordCount": 993,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los chispazos ocurren cuando las suelas de goma o calcetines rozan fibras sintéticas aislantes en ambientes con aire muy seco (menos del 35% de humedad), acumulando carga eléctrica en el cuerpo. Para eliminarlos, sube la humedad de la habitación al 45–50% con un humidificador, aplica spray antiestático textil o solución suave de agua y suavizante diluido, y prioriza lana o algodón.",
+  "products": [
+    {
+      "name": "Static Guard Spray Antiestático Textil",
+      "badge": "Solución instantánea",
+      "bestFor": "Quitar descargas de forma rápida en moquetas, sofás y alfombras sintéticas de dormitorio durante el invierno.",
+      "materialSpec": "Aerosol antiestático sin residuos pegajosos",
+      "careSpec": "Pulverizar ligeramente a 30 cm sobre el tejido seco",
+      "priceRange": "10 – 19 €/$",
+      "keySpecs": [
+        "Efecto inmediato en pocos minutos",
+        "No mancha colores neutros ni oscuros",
+        "Dura varias semanas por aplicación"
+      ],
+      "pros": [
+        "Fácil de aplicar sin humedecer el respaldo de la alfombra",
+        "Ideal para zonas de paso hacia pomos metálicos"
+      ],
+      "cons": [
+        "Exige reaplicar si se aspira con mucha frecuencia en clima seco"
+      ],
+      "analysis": "Un spray específico evita la tentación de empapar el pelo sintético con remedios caseros excesivos que podrían dejar zonas pegajosas o atraer polvo.",
+      "queryES": "spray antiestatico alfombras tapicerias",
+      "queryUS": "Static Guard anti static spray carpet"
+    },
+    {
+      "name": "Levoit Humidificador Ultrasónico Silencioso",
+      "badge": "Causa raíz en invierno",
+      "bestFor": "Dormitorios resecos por radiadores o bombas de calor donde también sufres garganta seca y estática en la ropa.",
+      "materialSpec": "Depósito 3 – 4,5 L con control de humedad relativa",
+      "careSpec": "Usar agua filtrada o destilada y limpiar semanalmente",
+      "priceRange": "39 – 69 €/$",
+      "keySpecs": [
+        "Mantiene la humedad en el rango óptimo 40–55%",
+        "Funcionamiento nocturno ultrasilencioso"
+      ],
+      "pros": [
+        "Resuelve los chispazos de raíz en toda la estancia y mejora el descanso"
+      ],
+      "cons": [
+        "Requiere recarga de agua y limpieza regular del depósito"
+      ],
+      "analysis": "Subir la humedad ambiental apenas 15 puntos porcentuales elimina el 90% de las descargas molestas al tocar el radiador, el portátil o a tu pareja por la noche.",
+      "queryES": "Levoit humidificador dormitorio silencioso",
+      "queryUS": "Levoit bedroom cool mist humidifier"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-detras-del-chispazo",
+      "heading": "Por qué se dispara la electricidad estática en invierno",
+      "level": 2,
+      "paragraphs": [
+        "Cada vez que arrastras los pies sobre una alfombra de poliéster, nailon o acrílico se produce un intercambio de electrones llamado efecto triboeléctrico. Mientras la habitación mantiene humedad ambiental suficiente, esa carga microscópica se disipa de forma invisible en el aire.",
+        "Cuando enciendes la calefacción en diciembre o enero, la humedad relativa cae con frecuencia por debajo del 30%. El aire seco actúa como aislante perfecto, así que tu cuerpo almacena miles de voltios inofensivos hasta que rozas un pomo metálico, el grifo o la oreja del gato y salta la descarga."
+      ],
+      "bullets": [
+        "Suelas de goma gruesa y calcetines de poliéster multiplican la acumulación de electrones.",
+        "Las alfombras de pelo largo shaggy sintético generan más fricción que las de tejido plano.",
+        "Las bases plásticas inferiores aíslan la alfombra del suelo impidiendo su descarga natural."
+      ]
+    },
+    {
+      "id": "tendencia-por-material-alfombra",
+      "heading": "Qué fibras dan más chispazos y cuáles casi nunca lo hacen",
+      "level": 2,
+      "paragraphs": [
+        "Si sufres descargas constantes en tu dormitorio, el material de la alfombra explica gran parte del problema. Las fibras naturales retienen una microhumedad higroscópica constante que permite disipar la electricidad antes de que se acumule."
+      ],
+      "table": {
+        "caption": "Tendencia a generar electricidad estática según el tipo de fibra.",
+        "headers": [
+          "Material de alfombra",
+          "Riesgo de estática",
+          "Explicación práctica"
+        ],
+        "rows": [
+          [
+            "Algodón 100%",
+            "Muy bajo",
+            "Fibra higroscópica: disipa carga de forma natural"
+          ],
+          [
+            "Lana natural",
+            "Bajo (salvo aire extremo <25%)",
+            "Retiene humedad interna estable"
+          ],
+          [
+            "Yute y sisal",
+            "Muy bajo",
+            "Fibras vegetales con microhumedad natural"
+          ],
+          [
+            "Polipropileno / Poliéster shaggy",
+            "Alto en invierno seco",
+            "Aislante plástico de mucha superficie de roce"
+          ],
+          [
+            "Nailon / Acrílico sin tratamiento",
+            "Muy alto",
+            "Acumula gran voltaje con suelas de goma"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "remedios-rapidos-sin-estropear-la-fibra",
+      "heading": "Cuatro métodos seguros para neutralizar la estática hoy mismo",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas cambiar de alfombra para olvidarte de los chispazos antes de dormir. Combinar control ambiental con una bruma antiestática ligera suele resolver el problema durante semanas.",
+        "Una alternativa casera de emergencia es mezclar en un pulverizador una cucharadita de suavizante líquido de ropa por cada medio litro de agua templada (muy diluido para no dejar película grasa). Rocía ligeramente a 40 cm sobre la superficie formando niebla fina, nunca mojando la base, y deja secar diez minutos."
+      ],
+      "callout": {
+        "label": "Truco inmediato al caminar",
+        "text": "Toca primero el marco de madera o el pomo metálico sujetando una llave o moneda en la mano: la pequeña descarga saltará por el metal sin provocar el pinchazo seco en la yema del dedo."
+      }
+    },
+    {
+      "id": "habitos-diarios-que-previenen-descargas",
+      "heading": "Cambios sencillos en casa para reducir la fricción",
+      "level": 2,
+      "paragraphs": [
+        "Además de usar humidificador o plantas de hoja grande (que transpiran vapor de agua de forma continua en dormitorios soleados), revisa el calzado de estar por casa. Las zapatillas con suela de piel, fieltro natural o cuero evacuan mucho mejor las cargas que las chanclas de goma EVA o PVC.",
+        "Por último, hidrata tus manos y pies en invierno y pasa un paño ligeramente húmedo sobre la superficie si acabas de aspirar con una escoba de plástico potente, ya que la fricción de las cerdas rotativas puede dejar la alfombra cargada durante horas.",
+        "Cuando colocas una alfombra sintética pequeña cerca del escritorio o de la mesita de noche con lámpara táctil, puedes también situarla encima de una capa base más ancha de algodón o yute, o rebajar dos grados la calefacción nocturna: menos aire recalentado significa mayor retención natural de vapor de agua y un dormitorio mucho más agradable al despertar."
+      ],
+      "bullets": [
+        "Evita apoyar directamente el humidificador sobre la alfombra: mantenlo elevado para no mojar la trama.",
+        "Ventila diez minutos diarios incluso en enero para renovar y equilibrar la humedad interior."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los chispazos de una alfombra pueden dañar un portátil o televisor?",
+      "answer": "Es poco frecuente en equipos modernos protegidos con carcasa, pero una descarga fuerte directa sobre un puerto USB expuesto o componente electrónico abierto sí puede dañarlo. Conviene descargarse tocando la pared o pata metálica antes de manipular placas electrónicas."
+    },
+    {
+      "question": "¿Por qué las alfombras con tratamiento antiestático dejan de funcionar?",
+      "answer": "Algunas alfombras sintéticas llevan un recubrimiento químico superficial que se desgasta progresivamente tras años de pisadas y limpiezas húmedas. Un spray antiestático textil repone esa capa protectora con facilidad."
+    },
+    {
+      "question": "¿Puedo poner toallitas de secadora bajo la alfombra para quitar la estática?",
+      "answer": "Pueden ayudar ligeramente al frotar suavemente la superficie una sola vez, pero no conviene dejarlas permanentemente debajo porque apenas descargan el pelo superior y pueden transferir ceras perfumadas sobre suelos de madera barnizada."
+    },
+    {
+      "question": "¿Cuál es la humedad ideal en casa para evitar estática sin provocar moho?",
+      "answer": "El rango óptimo de confort y salud respiratoria oscila entre el 40% y el 55% de humedad relativa. Por encima del 60% aumenta el riesgo de condensación en ventanas y proliferación de ácaros."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-pelo-largo-shaggy-dormitorio",
+    "mejores-alfombras-lana-natural-salon-dormitorio",
+    "safavieh-hudson-shag-sgh281-analisis"
+  ]
+}

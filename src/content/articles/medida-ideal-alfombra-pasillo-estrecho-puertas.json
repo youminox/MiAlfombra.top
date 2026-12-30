@@ -1,0 +1,178 @@
+{
+  "id": 298,
+  "slug": "medida-ideal-alfombra-pasillo-estrecho-puertas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-exterior-oficina",
+  "title": "Cómo medir un pasillo estrecho para que la alfombra no roce puertas",
+  "metaDescription": "Aprende a medir un pasillo estrecho y la holgura de las puertas antes de comprar una alfombra runner: márgenes en cm y pies, grosor máximo y tabla guía.",
+  "primaryKeyword": "medida alfombra pasillo estrecho",
+  "secondaryKeywords": [
+    "medida alfombra pasillo guía práctica",
+    "medida alfombra pasillo trucos casa",
+    "alfombras exterior oficina consejos",
+    "cuidados medida alfombra pasillo"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "60–80 cm × 200–400 cm (2'–2'7\" × 6'7\"–13')",
+    "material": "Tejido plano, polipropileno o yute fino",
+    "careOrBacking": "Altura máx. 6–8 mm bajo puertas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "5 min de lectura",
+  "wordCount": 1037,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para elegir una alfombra de pasillo estrecho sin que roce las puertas, deja entre 10 y 15 cm de suelo visible a cada lado y entre 15 y 25 cm en los extremos. Antes de comprar el grosor, mide la holgura inferior de todas las puertas que abran hacia dentro del pasillo y resta al menos 4 mm para la base antideslizante.",
+  "products": [
+    {
+      "name": "Safavieh Courtyard CY6258 Interior/Exterior",
+      "badge": "Perfil ultrabajo",
+      "bestFor": "Pasillos con puertas bajas, entrada desde la calle o alto tránsito con calzado diario.",
+      "materialSpec": "Polipropileno plano de trenzado denso",
+      "careSpec": "Aspirado fácil y limpieza con agua fría",
+      "priceRange": "45 – 120 €/$",
+      "keySpecs": [
+        "Grosor aprox. 6 mm",
+        "Resistente a rozaduras y humedad"
+      ],
+      "pros": [
+        "Pasa por debajo de la mayoría de puertas interiores estándar"
+      ],
+      "cons": [
+        "Requiere malla antideslizante ultrafina sobre gres o parquet"
+      ],
+      "analysis": "Su perfil plano concebido originalmente para interior y exterior resiste miles de pasos en zonas de entrada y se limpia en segundos cuando se entra con barro o lluvia.",
+      "queryES": "Safavieh Courtyard alfombra pasillo exterior",
+      "queryUS": "Safavieh Courtyard outdoor runner rug"
+    },
+    {
+      "name": "Gorilla Grip Felt & Rubber Rug Pad (Runner)",
+      "badge": "Anclaje de pasillo",
+      "bestFor": "Evitar que una alfombra de pasillo se deslice al caminar deprisa sobre madera o baldosa.",
+      "materialSpec": "Fieltro fino y base de caucho natural",
+      "careSpec": "Recortable con tijeras domésticas",
+      "priceRange": "20 – 45 €/$",
+      "keySpecs": [
+        "Perfil disponible de 3–4 mm",
+        "Cero residuos adhesivos"
+      ],
+      "pros": [
+        "Impide arrugas peligrosas y tropiezos en corredores largos"
+      ],
+      "cons": [
+        "Suma milímetros que debes descontar de la holgura de la puerta"
+      ],
+      "analysis": "En un pasillo estrecho no hay muebles pesados que sujeten las esquinas; sumar una base recortada dos centímetros más pequeña asegura estabilidad total siempre que la puerta conserve margen suficiente.",
+      "queryES": "Gorilla Grip base antideslizante pasillo",
+      "queryUS": "Gorilla Grip non slip runner rug pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-tomar-las-tres-medidas-clave",
+      "heading": "Las tres mediciones que debes hacer con cinta métrica antes de comprar",
+      "level": 2,
+      "paragraphs": [
+        "En un pasillo, el error habitual es medir únicamente el tramo libre de pared a pared en el punto de entrada. Los corredores antiguos rara vez tienen un ancho idéntico en toda su longitud y los rodapiés roban entre 2 y 4 cm adicionales que reducen el hueco real.",
+        "Toma tres lecturas con cinta metálica: el ancho mínimo entre rodapiés (midiendo al inicio, centro y final), el largo útil dejando márgenes antes de las puertas perpendiculares y, la más decisiva, la altura libre exacta debajo de cada puerta que barre el pasillo al abrirse. Usa una pila de tarjetas o una regla rígida contra el suelo para comprobar el paso en todo el arco de giro, ya que muchos pavimentos presentan un leve desnivel."
+      ],
+      "bullets": [
+        "No apoyes la cinta en la pared a la altura de la cintura; mide siempre a ras de rodapié.",
+        "Comprueba también la puerta de entrada principal: suelen llevar burletes inferiores que reducen el hueco útil a 3–5 mm.",
+        "Si un radiador o armario sobresale, mide el ancho desde ese obstáculo para mantener la alfombra centrada."
+      ]
+    },
+    {
+      "id": "tabla-margenes-pasillo-y-grosor",
+      "heading": "Guía de anchos, largos y holgura recomendada bajo puertas",
+      "level": 2,
+      "paragraphs": [
+        "Utiliza esta referencia rápida para casar el ancho real de tu corredor con los tamaños comerciales más habituales en tiendas europeas y americanas."
+      ],
+      "table": {
+        "headers": [
+          "Ancho entre rodapiés",
+          "Ancho de alfombra ideal",
+          "Suelo libre por lado",
+          "Holgura puerta vs grosor máx."
+        ],
+        "rows": [
+          [
+            "80 – 90 cm (2'7\"–2'11\")",
+            "60 cm (2'0\")",
+            "10 – 15 cm",
+            "Holgura 10 mm -> alfombra 5–6 mm máx."
+          ],
+          [
+            "95 – 110 cm (3'1\"–3'7\")",
+            "70 – 80 cm (2'4\"–2'7\")",
+            "12 – 15 cm",
+            "Holgura 12 mm -> alfombra 7–8 mm máx."
+          ],
+          [
+            "115 – 135 cm (3'9\"–4'5\")",
+            "80 – 90 cm (2'7\"–2'11\")",
+            "17 – 22 cm",
+            "Holgura 15 mm -> alfombra 10 mm máx."
+          ],
+          [
+            "Más de 140 cm (4'7\"+)",
+            "100 – 120 cm (3'3\"–3'11\")",
+            "15 – 20 cm",
+            "Holgura 18 mm -> alfombra 12 mm máx."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sumar-base-antideslizante-en-el-calculo",
+      "heading": "El cálculo olvidado: base antideslizante y grosor real del ribete",
+      "level": 2,
+      "paragraphs": [
+        "Las fichas técnicas suelen indicar únicamente la altura del pelo (por ejemplo, «6 mm»), pero el grosor real total incluye la urdimbre trasera, el látex o sobrehilado de los bordes (entre 2 y 3 mm extra) y, en caso de colocarla sobre madera o gres, la malla antideslizante inferior (de 1,5 a 4 mm). Una alfombra catalogada como «perfil bajo de 6 mm» puede sumar fácilmente 11 mm reales al pisarla junto al marco.",
+        "Si tu puerta solo deja 8 o 9 mm libres al abrir, renuncia a los modelos de pelo cortado grueso o a las bases acolchadas de fieltro y apuesta directamente por una alfombra de tejido plano (flatweave), vinílica trenzada o lavable tipo lona de 3–5 mm con reverso antideslizante integrado."
+      ],
+      "callout": {
+        "label": "Fórmula rápida de seguridad",
+        "text": "Grosor de pelo + 2 mm de base textil + grosor de antideslizante <= Holgura mínima de la puerta − 2 mm de margen contra rozamiento."
+      }
+    },
+    {
+      "id": "pasillos-en-ele-y-largos-comerciales",
+      "heading": "Cómo resolver pasillos en L, muy largos o con puertas enfrentadas",
+      "level": 2,
+      "paragraphs": [
+        "En pasillos rectos de más de 4,5 metros, resulta mucho más equilibrado y fácil de limpiar colocar dos alfombras de 80×200 cm (2'7\"×6'7\") separadas por 20 cm o justo en los tramos donde no hay barrido de puertas, en lugar de buscar una pieza única pesada difícil de sacudir. Además, si hay un distribuidor en L, nunca intentes doblar una esquina en ángulo recto: usa dos tramos rectangulares independientes con un claro de suelo entre ambos o una pequeña pieza cuadrada en el giro.",
+        "Frente a una puerta de acceso a la vivienda donde los zapatos traen gravilla, prioriza siempre tonos jaspeados, franjas geométricas en grafito, arena o sisal sintético frente a fondos marfil lisos. Si necesitas recortar una pieza vinílica o una malla antideslizante, deja al menos 1 cm de retranqueo en el perímetro para que la esquina no asome ni se levante al pasar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo recortar una alfombra de pasillo si me roza la puerta de entrada?",
+      "answer": "En alfombras tejidas normales no conviene cortar el borde porque se deshilacha salvo que un tapicero vuelva a remallarlo. Solo los modelos vinílicos sin tejido o los felpudos encastrables permiten corte limpio con cúter."
+    },
+    {
+      "question": "¿Qué distancia debe quedar libre antes del último escalón o del umbral?",
+      "answer": "Deja siempre un mínimo de 15 a 25 cm (6 a 10 pulgadas) despejados antes de un peldaño o cambio de nivel para que el pie encuentre suelo firme y no resbale al iniciar la bajada."
+    },
+    {
+      "question": "¿Las alfombras lavables ultrafinas sirven para pasillos con poco hueco?",
+      "answer": "Sí, suelen ser la mejor solución cuando la holgura baja de 8 mm, siempre que lleven base antideslizante de silicona o puntos TPR bien adheridos para que no se formen ondas bajo los zapatos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-exterior-impermeables-terraza-jardin",
+    "mejores-alfombras-protectoras-silla-oficina-parquet",
+    "safavieh-courtyard-cy6258-exterior-analisis"
+  ]
+}

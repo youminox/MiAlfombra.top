@@ -1,0 +1,265 @@
+{
+  "id": 118,
+  "slug": "outsunny-alfombra-exterior-reversible-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "alfombras-exterior-oficina",
+  "title": "Outsunny alfombra exterior reversible: análisis y plegado",
+  "metaDescription": "Análisis de la alfombra exterior reversible Outsunny de polipropileno 310 g/m²: plegado, bolsa, secado bajo lluvia y frente a Fab Hab y GENIMO.",
+  "primaryKeyword": "Outsunny alfombra exterior reversible",
+  "secondaryKeywords": [
+    "Outsunny alfombra exterior opiniones",
+    "Outsunny Reversible amazon",
+    "alfombras exterior oficina comparativa",
+    "medidas Outsunny alfombra exterior"
+  ],
+  "searchIntentSummary": "Análisis individual profundo de modelo concreto de Amazon con ficha técnica, pros/contras y alternativas.",
+  "amazonBrandsModels": [
+    "Outsunny Reversible",
+    "Fab Hab Recycled",
+    "GENIMO Outdoor"
+  ],
+  "rugSpecBadge": {
+    "dimensionsRange": "182×274 a 274×548 cm (6'×9' – 9'×18')",
+    "material": "Polipropileno tubular 310 g/m² (pajita plástica)",
+    "pileHeightMm": "2,5 – 3 mm plana reversible",
+    "careOrBacking": "Impermeable · Plegable con bolsa · UV"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1443,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La alfombra exterior reversible Outsunny es una solución sumamente práctica y económica para balcones, jardines, porches, autocaravanas y escapadas de pícnic. Tejida con tubos huecos de polipropileno de 310 g/m², no absorbe agua, se limpia en dos minutos con manguera y se pliega dentro de su propia bolsa de transporte en formatos muy generosos que alcanzan los 274×548 cm (9'×18'). Su única limitación es el tacto plástico firme bajo el pie descalzo y su poco peso frente a rachas fuertes de viento si no la anclas.",
+  "comparisonTable": {
+    "caption": "Outsunny Reversible frente a Fab Hab Recycled y GENIMO Outdoor en exteriores.",
+    "headers": [
+      "Modelo",
+      "Material principal",
+      "Densidad / gramaje",
+      "Plegado y bolsa",
+      "Estética / tacto",
+      "Rango orientativo"
+    ],
+    "rows": [
+      [
+        "Outsunny Reversible",
+        "Polipropileno tubular",
+        "310 g/m² aprox.",
+        "Sí, plegable + bolsa",
+        "Geométrica ligera (plástica)",
+        "35 – 89 €/$"
+      ],
+      [
+        "Fab Hab Recycled",
+        "Plástico 100% reciclado",
+        "Tejido medio-alto",
+        "Rollos/plegado + bolsa yute",
+        "Diseños vivos y eco",
+        "49 – 145 €/$"
+      ],
+      [
+        "GENIMO Outdoor",
+        "Polipropileno impermeable",
+        "Similar 300–320 g/m²",
+        "Sí, plegable + bolsa",
+        "Minimalista boho variado",
+        "39 – 95 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Outsunny Reversible",
+      "badge": "Modelo analizado",
+      "bestFor": "Terrazas grandes, cámping, autocaravanas y jardines donde se priorizan ligereza, gran formato y precio bajo.",
+      "dimensionsSpec": "182×274 (6'×9'), 245×305 (8'×10'), 274×365 (9'×12') y 274×548 cm (9'×18')",
+      "materialSpec": "Polipropileno tubular virgen (~310 g/m²) con bordes ribeteados en tela no tejida",
+      "pileSpec": "2,5 – 3 mm tejido plano tubular reversible",
+      "careSpec": "Manguera directa, barrido rápido o paño húmedo · Secado al aire en 1 hora",
+      "priceRange": "35 – 89 €/$",
+      "keySpecs": [
+        "Diseño reversible a dos tonos (negro/gris, blanco/negro, azul/blanco)",
+        "Incluye bolsa de transporte con asa",
+        "Transpirable para colocar sobre césped sin ahogarlo",
+        "Protección frente a decoloración UV moderada"
+      ],
+      "pros": [
+        "Disponible en formatos extragrandes (hasta 9'×18') difíciles de hallar a ese precio",
+        "El barro, la arena y el agua atraviesan la trama o salen con un manguerazo",
+        "Se guarda compacta en un armario pequeño o maletero al acabar el verano"
+      ],
+      "cons": [
+        "Muy ligera: necesita peso de muebles o piquetas en días ventosos",
+        "Tacto claramente plástico lejos de una alfombra textil de salón"
+      ],
+      "analysis": "Outsunny no pretende imitar el tacto algodonoso de una alfombra de interior trasladada al porche. Su punto fuerte es la funcionalidad total: cubre superficies enormes por poco dinero, permite invertir la cara cuando una se cansa o se mancha ligeramente y se pliega sin arrugas irreversibles gracias a las líneas de costura pensadas como bisagras.",
+      "queryES": "Outsunny alfombra exterior reversible plegable",
+      "queryUS": "Outsunny reversible outdoor plastic straw rug"
+    },
+    {
+      "name": "Fab Hab Recycled",
+      "badge": "Alternativa sostenible",
+      "bestFor": "Quienes prefieren plástico reciclado de origen ético y diseños coloridos con mejor presentación.",
+      "dimensionsSpec": "90×150, 120×180, 180×270 y 240×300 cm (3'×5' – 8'×10')",
+      "materialSpec": "100% pajitas de plástico reciclado",
+      "pileSpec": "3 mm aprox. trenzado firme",
+      "careSpec": "Manguera y secado al sol; resistente a moho y manchas",
+      "priceRange": "49 – 145 €/$",
+      "keySpecs": [
+        "Enfoque eco con plástico reutilizado",
+        "Bolsa de transporte de yute en muchos modelos",
+        "Certificación de producción responsable"
+      ],
+      "pros": [
+        "Paletas decorativas más ricas y alegres para terrazas boho",
+        "Tejido ligeramente más compacto al pisar"
+      ],
+      "cons": [
+        "Precio notablemente mayor en tamaños equivalentes",
+        "No ofrece opciones gigantes de 9'×18' como Outsunny"
+      ],
+      "analysis": "Si tu terraza tiene tamaño estándar y te importa el componente medioambiental del plástico reciclado junto con una estética más cuidada en tonos turquesa, terracota o lima, Fab Hab aporta ese plus visual y ético frente a Outsunny.",
+      "queryES": "Fab Hab alfombra exterior plastico reciclado",
+      "queryUS": "Fab Hab recycled plastic outdoor rug"
+    },
+    {
+      "name": "GENIMO Outdoor",
+      "badge": "Competidora directa Amazon",
+      "bestFor": "Compradores que buscan la misma idea plegable con aún más variedad de estampados contemporáneos.",
+      "dimensionsSpec": "152×244 (5'×8'), 182×274 (6'×9'), 245×305 y 274×365 cm",
+      "materialSpec": "Polipropileno tejido con recubrimiento UV",
+      "pileSpec": "3 mm plana reversible",
+      "careSpec": "Sacudir o enjuagar con manguera",
+      "priceRange": "39 – 95 €/$",
+      "keySpecs": [
+        "Bucles en las cuatro esquinas en la mayoría de tallas para piquetas",
+        "Líneas de plegado predefinidas",
+        "Estampados modernos discretos"
+      ],
+      "pros": [
+        "Catálogo amplio de patrones grises, crema y azul marino",
+        "Presillas prácticas para fijar sobre césped o arena de playa"
+      ],
+      "cons": [
+        "Diferencias mínimas frente a Outsunny en gramaje real",
+        "Los ribetes textiles claros muestran antes la tierra seca"
+      ],
+      "analysis": "Outsunny y GENIMO compiten cabeza a cabeza en el mismo segmento económico. La decisión suele reducirse al patrón que mejor case con tu mobiliario exterior, al precio puntual del día o a si necesitas las presillas de esquina para fijación en camping.",
+      "queryES": "GENIMO alfombra exterior reversible camping",
+      "queryUS": "GENIMO reversible outdoor rug"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-tubular-y-bolsa-plegado",
+      "heading": "Cómo funciona el tejido de 310 g/m² y su sistema de plegado",
+      "level": 2,
+      "paragraphs": [
+        "Las llamadas alfombras de pajita plástica (plastic straw) como la Outsunny Reversible no son láminas macizas de vinilo donde se forman charcos. Se fabrican entrelazando finos tubos huecos de polipropileno en un telar plano. Gracias a esos huecos microscópicos, el agua de lluvia atraviesa el tejido o se desliza hacia el borde sin pudrir el material ni generar olor a moho tras un chaparrón nocturno.",
+        "La ventaja más valorada en uso real es el plegado por secciones. En lugar de pelear cada otoño con un rollo rígido de tres metros que no cabe en ningún trastero, esta alfombra incorpora costuras flexibles que permiten doblarla en acordeón hasta caber en su bolsa de aproximadamente 71×34×19 cm en los formatos mayores."
+      ],
+      "bullets": [
+        "Al ser reversible, basta darle la vuelta si se celebra una barbacoa o cambia la paleta del toldo.",
+        "Sobre césped natural deja respirar la hierba bastante mejor que una lona opaca.",
+        "El ribete cosido perimetral protege los extremos contra deshilachados al arrastrar sillas."
+      ]
+    },
+    {
+      "id": "comportamiento-sol-viento-y-calor",
+      "heading": "Rendimiento bajo el sol de verano, rachas de viento y calor en los pies",
+      "level": 2,
+      "paragraphs": [
+        "Como cualquier plástico expuesto al aire libre, los colores más oscuros (negro/antracita o azul intenso) se calientan de forma perceptible a pleno sol de agosto en patios sin sombra. Si caminas descalzo alrededor de una piscina, resulta mucho más agradable elegir variantes claras en beige, gris perla o crema y proteger los bordes del sol directo cuando no se utiliza.",
+        "Respecto al viento, su peso reducido es un arma de doble filo: fantástico para cargarla al hombro hacia la playa o el camping, pero arriesgado en terrazas altas de un quinto piso si queda suelta. Sujétala siempre bajo el sofá de jardín o la mesa exterior; en césped o tierra utiliza piquetas en las esquinas."
+      ],
+      "callout": {
+        "label": "Evita las brasas y muebles de hierro punzantes",
+        "text": "El polipropileno tubular se funde con chispas de barbacoa o colillas encendidas y puede perforarse si arrastras patas metálicas oxidadas sin tapones de goma. Instala conteras plásticas en las sillas de comedor exterior."
+      }
+    },
+    {
+      "id": "guia-tallas-terraza-y-caravana",
+      "heading": "Qué medida de Outsunny elegir según el uso en exterior",
+      "level": 2,
+      "paragraphs": [
+        "Como la marca distribuye principalmente formatos estadounidenses convertidos a centímetros, conviene revisar con metro en mano la planta exacta de tu balcón o porche."
+      ],
+      "table": {
+        "headers": [
+          "Medida (cm)",
+          "Equivalencia (pies)",
+          "Aplicación ideal",
+          "Fijación recomendada"
+        ],
+        "rows": [
+          [
+            "182×274 cm",
+            "6'×9'",
+            "Balcón amplio o zona de café con dos sillas",
+            "Bajo mesa + cintas exteriores"
+          ],
+          [
+            "245×305 cm",
+            "8'×10'",
+            "Porche de comedor para 4 a 6 comensales",
+            "Patas de mesa y sillas"
+          ],
+          [
+            "274×365 cm",
+            "9'×12'",
+            "Salón lounge exterior completo o cenador",
+            "Sofá modular / piquetas"
+          ],
+          [
+            "274×548 cm",
+            "9'×18'",
+            "Avancé de autocaravana o pérgola larga",
+            "Estacas perimetrales"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "limpieza-estacional-y-almacenaje",
+      "heading": "Limpieza con manguera y trucos para guardarla impecable hasta la próxima temporada",
+      "level": 2,
+      "paragraphs": [
+        "Después de una comida en el jardín, basta barrer las hojas secas con escoba normal y pasar una manguera con agua fría. Si hay grasa de barbacoa o protector solar, frota suavemente con un cepillo blando y jabón neutro para suelos exteriores, aclara bien y cuélgala un par de horas sobre la barandilla a la sombra para que escurra por completo.",
+        "Nunca la metas dentro de la bolsa de transporte si aún conserva humedad en el ribete de tela no tejida, porque ese borde absorbente podría coger olor a cerrado durante el invierno. Guardarla seca y plegada alarga fácilmente su aspecto nuevo durante varias temporadas seguidas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: ¿cuándo compensa comprar la Outsunny Reversible?",
+    "paragraphs": [
+      "La Outsunny Reversible destaca por resolver con eficacia y poco gasto la necesidad de vestir terrazas amplias, patios comunitarios o parcelas de camping sin miedo a la lluvia ni al barro. Su ligereza, secado rapidísimo y bolsa de plegado la hacen difícil de batir en practicidad pura.",
+      "Elige Outsunny si necesitas formatos gigantes o la máxima contención de precio. Prefiere Fab Hab si priorizas plástico 100% reciclado y estética más viva, o salta a una alfombra de polipropileno tejida gruesa (como Safavieh Courtyard) si buscas una terraza semi-cubierta con tacto más parecido al de un salón interior."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se quedan marcadas para siempre las líneas del plegado?",
+      "answer": "Al desenrollarla recién sacada de la bolsa se notan ligeramente los pliegues, pero bajo el calor templado del exterior y el peso del mobiliario se alisan casi por completo en dos o tres días."
+    },
+    {
+      "question": "¿Es segura para colocarla sobre suelo de madera de teca o tarima exterior?",
+      "answer": "Sí, al no tener base de goma impermeable ni látex deja transpirar la humedad y evita el efecto ventosa. Aun así conviene levantarla ocasionalmente si llueve varios días seguidos."
+    },
+    {
+      "question": "¿Se puede usar dentro de casa en una cocina o comedor informal?",
+      "answer": "Es posible si buscas algo ultralavable, aunque su textura plástica suena ligeramente al caminar con zapatos duros y resulta más fría que un tejido plano de algodón o polipropileno interior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-exterior-impermeables-terraza-jardin",
+    "mejores-alfombras-protectoras-silla-oficina-parquet",
+    "safavieh-courtyard-cy6258-exterior-analisis"
+  ]
+}

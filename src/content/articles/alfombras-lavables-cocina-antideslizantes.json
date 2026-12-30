@@ -1,0 +1,264 @@
+{
+  "id": 19,
+  "slug": "alfombras-lavables-cocina-antideslizantes",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "alfombras-lavables",
+  "title": "Mejores alfombras de cocina lavables y antideslizantes",
+  "metaDescription": "Comparamos las mejores alfombras de cocina lavables y antideslizantes: Lorena Canals Kitchen, Lahome Runner, Gorilla Grip y Paco Home. Medidas y cuidados.",
+  "primaryKeyword": "alfombras de cocina lavables",
+  "secondaryKeywords": [
+    "alfombras de cocina opiniones",
+    "Lorena Canals Kitchen amazon",
+    "alfombras lavables comparativa",
+    "medidas alfombras de cocina"
+  ],
+  "searchIntentSummary": "Guía de compra enfocada en un tipo específico de producto, estancia, material o presupuesto.",
+  "amazonBrandsModels": [
+    "Lorena Canals Kitchen",
+    "Lahome Runner Cocina",
+    "Gorilla Grip Kitchen Mat",
+    "Paco Home"
+  ],
+  "rugSpecBadge": {
+    "dimensionsRange": "50×120 a 60×180 cm (20\"×47\" a 2'×5'11\")",
+    "material": "Algodón, chenilla poliéster o espuma viscoelástica",
+    "pileHeightMm": "4 – 12 mm (bajo perfil seguro)",
+    "careOrBacking": "Lavadora 30 °C · Base TPR antideslizante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1308,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una buena alfombra de cocina debe absorber salpicaduras frente al fregadero, mantenerse inmóvil sobre gres porcelánico y caber sin esfuerzo en la lavadora doméstica para eliminar grasa semanalmente. Lorena Canals Kitchen sobresale en algodón natural artesanal y estética cálida; Lahome Runner Cocina domina la relación precio-practicidad con base TPR integrada; Gorilla Grip Kitchen Mat aporta acolchado antifatiga impermeable para pasar horas cocinando; y Paco Home ofrece pasilleras lavables económicas en medidas europeas exactas.",
+  "comparisonTable": {
+    "caption": "Comparativa de alfombras de cocina lavables y antideslizantes más vendidas.",
+    "headers": [
+      "Modelo",
+      "Material principal",
+      "Medidas típicas",
+      "Lavado",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Lorena Canals Kitchen",
+        "100% algodón natural",
+        "60×150 y 50×120 cm",
+        "Lavadora 30 °C",
+        "Cocinas cálidas de madera y blanco"
+      ],
+      [
+        "Lahome Runner Cocina",
+        "Chenilla poliéster fina",
+        "50×120 y 60×180 cm",
+        "Lavadora frío 30 °C",
+        "Cocinas familiares con grasa y niños"
+      ],
+      [
+        "Gorilla Grip Kitchen Mat",
+        "Espuma densa PVC/PU",
+        "43×74 y 51×122 cm",
+        "Paño húmedo (no lavadora)",
+        "Fregadero y dolor de pies/lumbares"
+      ],
+      [
+        "Paco Home Cocina Lavable",
+        "100% poliéster OEKO-TEX",
+        "50×150 y 60×180 cm",
+        "Lavadora 30 °C",
+        "Presupuesto ajustado en tallas EU"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lorena Canals Kitchen",
+      "badge": "Mejor fibra natural",
+      "bestFor": "Cocinas abiertas al salón donde la estética cálida y el algodón libre de plásticos son prioridad.",
+      "dimensionsSpec": "50×120 y 60×150 cm aprox. (1'8\"×3'11\" y 2'×4'11\")",
+      "materialSpec": "100% algodón natural lavable con tintes no tóxicos",
+      "pileSpec": "10 – 12 mm",
+      "careSpec": "Lavadora 30 °C · Ciclo delicado",
+      "priceRange": "59 – 99 €/$",
+      "keySpecs": [
+        "Flexible sin respaldo de goma rígida",
+        "Certificación AITEX e ISO 9001",
+        "Apta para lavadora de 6–7 kg",
+        "Colores neutros y motivos sutiles"
+      ],
+      "pros": [
+        "Aspecto artesanal muy lejos de las lonas plásticas típicas de cocina",
+        "Absorbe al instante gotas de agua al fregar platos",
+        "Envejece suavemente sin cuartearse con lavados continuos"
+      ],
+      "cons": [
+        "No lleva base de goma; precisa malla fina debajo en gres pulido",
+        "El aceite oscuro debe pretratarse antes de meterla en lavadora"
+      ],
+      "analysis": "En cocinas integradas con isla o muebles de roble, Lorena Canals permite dar continuidad decorativa respecto a la alfombra del salón. Al carecer de respaldo sintético, cabe hecha una bola dentro de cualquier tambor doméstico y se seca al sol indirecto o en tendedero sin endurecerse.",
+      "queryES": "Lorena Canals alfombra cocina lavable algodon",
+      "queryUS": "Lorena Canals washable kitchen runner rug"
+    },
+    {
+      "name": "Lahome Runner Cocina",
+      "badge": "Mejor calidad-precio lavable",
+      "bestFor": "Cocinas de mucho trote diario que buscan estética vintage, base antideslizante integrada y lavado fácil.",
+      "dimensionsSpec": "50×120, 60×180 y 60×240 cm (1'8\"×3'11\" a 2'×7'10\")",
+      "materialSpec": "Chenilla de poliéster de pelo muy bajo",
+      "pileSpec": "4 – 5 mm aprox.",
+      "careSpec": "Lavadora en frío (30 °C máx.) · Secado al aire",
+      "priceRange": "28 – 55 €/$",
+      "keySpecs": [
+        "Base trasera TPR antideslizante",
+        "Borde fino que libra puertas de horno/lavavajillas",
+        "Motivos desgastados que disimulan migas",
+        "Secado muy rápido"
+      ],
+      "pros": [
+        "Cubre desde 120 hasta 240 cm de encimera por un precio bajo",
+        "No se mueve al pivotar frente a la vitrocerámica",
+        "No retiene pelo ni pelusa y repele parcialmente salpicaduras leves"
+      ],
+      "cons": [
+        "Menos acolchado bajo el talón que un tapete antifatiga",
+        "Evita secadora caliente para no degradar la goma TPR trasera"
+      ],
+      "analysis": "Lahome ha ganado fama en cocinas por una razón práctica: su perfil ultrafino se desliza bajo cualquier zócalo de electrodoméstico y sus estampados persas o geométricos esconden las migas entre barrido y barrido. Si cocinas a diario, tener dos unidades para rotar mientras una se seca resulta baratísimo.",
+      "queryES": "Lahome alfombra cocina lavable antideslizante",
+      "queryUS": "Lahome washable kitchen runner rug"
+    },
+    {
+      "name": "Gorilla Grip Kitchen Mat",
+      "badge": "Mejor soporte antifatiga",
+      "bestFor": "Quienes pasan horas de pie cocinando o fregando sobre baldosa dura y sufren dolor de pies o espalda.",
+      "dimensionsSpec": "43×74, 51×122 y 51×152 cm (17\"×29\" a 20\"×60\")",
+      "materialSpec": "Espuma ergonómica de alta densidad con cubierta impermeable texturizada",
+      "pileSpec": "18 – 20 mm (3/4\" de espesor ergonómico)",
+      "careSpec": "Limpieza superficial con paño y jabón neutro (no lavadora)",
+      "priceRange": "32 – 65 €/$",
+      "keySpecs": [
+        "Bordes biselados antitropezón",
+        "Superficie resistente a aceite y salsa",
+        "Base antideslizante estable",
+        "No se hunde permanentemente con el peso"
+      ],
+      "pros": [
+        "Alivio inmediato en talones, rodillas y lumbares durante preparaciones largas",
+        "Las manchas de tomate o aceite salen en cinco segundos con papel húmedo",
+        "Cero necesidad de esperar ciclos de lavado y secado"
+      ],
+      "cons": [
+        "No se mete en la lavadora",
+        "En cocinas de aire clásico su look de espuma acolchada es menos textil"
+      ],
+      "analysis": "Aunque técnicamente es una alfombrilla acolchada impermeable y no una alfombra textil de lavadora, la incluimos como referencia obligada porque resuelve el uso frente al fregadero mejor que cualquier tejido fino si priorizas ergonomía y cero absorción de grasa.",
+      "queryES": "Gorilla Grip alfombrilla antifatiga cocina",
+      "queryUS": "Gorilla Grip cushioned anti fatigue kitchen mat"
+    },
+    {
+      "name": "Paco Home Cocina Lavable",
+      "badge": "Opción económica europea",
+      "bestFor": "Cocinas estrechas de piso que necesitan medidas métricas limpias y diseño discreto OEKO-TEX.",
+      "dimensionsSpec": "50×150, 60×180 y 80×200 cm (1'8\"×4'11\" a 2'7\"×6'7\")",
+      "materialSpec": "100% poliéster certificado OEKO-TEX 100",
+      "pileSpec": "5 – 7 mm",
+      "careSpec": "Lavado delicado 30 °C · Sin suavizante",
+      "priceRange": "25 – 49 €/$",
+      "keySpecs": [
+        "Reverso antideslizante en la línea lavable",
+        "Apta para robots aspiradores",
+        "Amplio catálogo beige, gris y antracita",
+        "Bordes rematados para evitar deshilache"
+      ],
+      "pros": [
+        "Permite llegar a 80×200 cm en cocinas con isla ancha",
+        "Buen balance entre suavidad de tejido y resistencia al frote",
+        "Entrega rápida y reposición económica en Amazon Europa"
+      ],
+      "cons": [
+        "En tonos gris perla claro las gotas de salsa se notan al instante",
+        "Revisa siempre en ficha que la variante concreta sea lavable"
+      ],
+      "analysis": "Paco Home es una alternativa fiable cuando buscas una estética lisa, escandinava o geométrica suave sin recurrir al estampado oriental de Lahome. Resulta ligera para sacudir cada tarde y mantiene la estabilidad sobre cerámica mate o tarima vinílica.",
+      "queryES": "Paco Home alfombra pasillera cocina lavable",
+      "queryUS": "Paco Home washable kitchen runner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "medida-ideal-cocina",
+      "heading": "Qué medida elegir frente al fregadero o en cocinas lineales",
+      "level": 2,
+      "paragraphs": [
+        "Evita piezas diminutas de 40×60 cm que resbalan al dar dos pasos. Una pasillera de 60×180 cm (2'×5'11\") cubre fregadero y zona de corte comprobando antes que la altura libre bajo lavavajillas o frigorífico supere el espesor del tapete."
+      ],
+      "bullets": [
+        "Solo fregadero: 50×80 o 50×120 cm (20\"×31\" o 20\"×47\").",
+        "Cocina lineal o en L: 60×180 cm (2'×5'11\").",
+        "Cocina con isla amplia: 60×240 o 80×200 cm."
+      ]
+    },
+    {
+      "id": "seguridad-antideslizante-grasa",
+      "heading": "Por qué falla el antideslizante en la cocina y cómo solucionarlo",
+      "level": 2,
+      "paragraphs": [
+        "El vapor de cocción y el aceite invisible reducen el agarre de cualquier goma TPR; limpia suelo y reverso con agua jabonosa neutra cuando notes deslizamiento. En algodón sin base (Lorena Canals) añade siempre una malla recortable debajo."
+      ],
+      "callout": {
+        "label": "Tratamiento exprés de manchas de aceite",
+        "text": "Espolvorea bicarbonato o maicena sobre la grasa seca 15 minutos antes de cepillar y aplicar lavavajillas neutro antes de la lavadora."
+      }
+    },
+    {
+      "id": "rotacion-y-lavado-semanal",
+      "heading": "Cómo organizar el lavado semanal sin quedarte sin alfombra",
+      "level": 2,
+      "paragraphs": [
+        "Lava la pasillera en agua fría o 30 °C cada dos semanas sin suavizante. Tener dos piezas económicas para alternar mientras una seca al aire ahorra esperas y duplica la vida útil de ambas."
+      ]
+    },
+    {
+      "id": "textil-vs-vinilica-vs-antifatiga",
+      "heading": "Cuándo elegir textil lavable frente a espuma antifatiga o vinilo",
+      "level": 2,
+      "paragraphs": [
+        "El textil lavable (Lorena Canals, Lahome y Paco Home) destaca en cocinas abiertas y absorbe gotas de agua al instante al salir del fregadero. Si pasas horas cocinando de pie sobre gres duro y prefieres limpiar salsa o aceite con bayeta húmeda en cinco segundos, la espuma antifatiga Gorilla Grip protege talones y lumbares. Los tonos medios o estampados vintage esconden mucho mejor la actividad diaria que los lisos claros."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra para tu cocina",
+    "paragraphs": [
+      "Lorena Canals Kitchen (con malla añadida) es la opción más cálida en cocinas abiertas. Para uso diario intenso con base integrada, Lahome Runner Cocina en 60×180 cm lidera en relación calidad-precio.",
+      "Elige Gorilla Grip Kitchen Mat si priorizas alivio ergonómico sin lavadora, o Paco Home Cocina Lavable si prefieres estética lisa europea económica."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede poner una alfombra lavable cerca de la vitrocerámica o cocina de gas?",
+      "answer": "En vitrocerámica e inducción no hay problema si limpias salpicaduras periódicamente. Con fuegos de gas conviene mantener una separación prudente y priorizar fibras ignífugas o de fácil limpieza lejos de posibles brasas o salpicaduras directas."
+    },
+    {
+      "question": "¿Se encoge una pasillera de cocina de poliéster en la lavadora?",
+      "answer": "Prácticamente nada si respetas los 30 °C o agua fría y evitas la secadora. El algodón natural (Lorena Canals) puede encoger entre un 2% y un 3% si se expone a temperaturas altas."
+    },
+    {
+      "question": "¿Cómo quitar el olor a fritanga acumulado en la alfombra?",
+      "answer": "Espolvorea bicarbonato en seco sobre el tejido durante una hora, aspira bien y realiza un lavado corto con detergente neutro añadiendo un chorrito de vinagre blanco en el compartimento del aclarado (sin suavizante)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-lavables-lavadora-calidad-precio",
+    "mejores-alfombras-lavables-mascotas-perros-gatos",
+    "lorena-canals-bereber-criss-cross-analisis-opiniones"
+  ]
+}

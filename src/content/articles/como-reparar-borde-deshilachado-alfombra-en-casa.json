@@ -1,0 +1,179 @@
+{
+  "id": 328,
+  "slug": "como-reparar-borde-deshilachado-alfombra-en-casa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bases-antideslizantes-fijacion",
+  "title": "Cómo frenar un borde deshilachado antes de que siga abriéndose",
+  "metaDescription": "Aprende cómo frenar y reparar un borde deshilachado de alfombra en casa: adhesivo textil, cinta termoadhesiva y puntada de festón paso a paso.",
+  "primaryKeyword": "reparar borde deshilachado alfombra",
+  "secondaryKeywords": [
+    "reparar borde deshilachado guía práctica",
+    "reparar borde deshilachado trucos casa",
+    "bases antideslizantes fijacion consejos",
+    "cuidados reparar borde deshilachado"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Roturas de 2 a 20 cm",
+    "material": "Algodón, lana, yute y sintéticos",
+    "careOrBacking": "Cola textil · Cinta · Festón manual"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "5 min de lectura",
+  "wordCount": 1008,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para frenar un borde deshilachado antes de que siga abriéndose, recorta al ras solo los hilos sueltos sin tirar de ellos, sella las puntas del tejido con adhesivo textil flexible transparente o cinta termoadhesiva por el reverso y, si falta costura en más de diez centímetros, refuerza con puntada de festón usando hilo grueso.",
+  "products": [
+    {
+      "name": "Gütermann Creativ HT2 Pegamento Textil (o Fray Check)",
+      "badge": "Sellador rápido invisible",
+      "bestFor": "Frenar al instante deshilachados pequeños (1–5 cm) en esquinas y remallados de algodón o sintéticos.",
+      "materialSpec": "Adhesivo textil flexible transparente",
+      "careSpec": "Secado rápido · Resiste lavados suaves",
+      "priceRange": "7 – 13 €/$",
+      "keySpecs": [
+        "Acabado elástico sin acartonar",
+        "Boquilla de precisión"
+      ],
+      "pros": [
+        "Sella cada hebra suelta en segundos evitando que el aspirador siga tirando"
+      ],
+      "cons": [
+        "No sustituye un ribete completo cuando faltan tramos de más de 20 cm"
+      ],
+      "analysis": "Un tubo de pegamento textil de calidad salva muchas alfombras antes de que una pequeña esquina suelta destruya todo el lateral.",
+      "queryES": "Gutermann pegamento textil borde alfombra",
+      "queryUS": "Fray Check liquid seam sealant fabric"
+    },
+    {
+      "name": "Cinta Adhesiva Termofusible / Ribete Reparador Alfombras",
+      "badge": "Refuerzo oculto para reverso",
+      "bestFor": "Tramos medianos (5–30 cm) donde el borde se abre por el paso o por uñas de mascota.",
+      "materialSpec": "Banda textil reforzada con cola sensible al calor o adhesivo",
+      "careSpec": "Aplicación con plancha tibia o presión firme",
+      "priceRange": "10 – 18 €/$",
+      "keySpecs": [
+        "Apta para yute, algodón y reverso textil",
+        "Mantiene la flexibilidad"
+      ],
+      "pros": [
+        "Crea una unión oculta muy limpia por la cara inferior"
+      ],
+      "cons": [
+        "Evitar calor alto sobre reversos de goma TPR o polipropileno"
+      ],
+      "analysis": "Cuando un pegamento puntual no basta para sujetar la tensión del borde, una tira continua en el reverso devuelve estabilidad estructural.",
+      "queryES": "cinta reparacion bordes alfombra adhesiva",
+      "queryUS": "carpet binding seam repair tape"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-de-oro-nunca-tires-del-hilo",
+      "heading": "La regla número uno: jamás tires del hilo suelto con los dedos",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las roturas graves de borde empiezan igual: el cepillo giratorio del aspirador engancha un bucle del remallado, aparece una hebra de cuatro centímetros y por instinto tiramos de ella para quitarla. Al tirar, la puntada continua de sobrehilado se deshace en cadena a lo largo de medio metro.",
+        "Para reparar borde deshilachado alfombra sin agravar la lesión, utiliza siempre unas tijeras pequeñas afiladas cortando el hilo únicamente a ras de la superficie —nunca por dentro del nudo— y sella enseguida ambos extremos de la costura sana para bloquear el avance."
+      ],
+      "bullets": [
+        "Aspira siempre en sentido paralelo al borde o desde dentro hacia afuera para evitar tirones.",
+        "Si el robot aspirador castiga las esquinas, coloca parches finos fijadores para mantenerlas planas.",
+        "En gatos rascadores, cubre temporalmente la esquina afectada mientras cicatriza la reparación."
+      ]
+    },
+    {
+      "id": "metodo-segun-tamano-y-fibra",
+      "heading": "Qué reparación casera elegir según el tamaño del daño",
+      "level": 2,
+      "paragraphs": [
+        "No hace falta coser una alfombra entera cuando solo se soltó una punta, pero tampoco basta una gota de pegamento si faltan veinte centímetros de ribete."
+      ],
+      "table": {
+        "headers": [
+          "Gravedad del daño",
+          "Técnica recomendada",
+          "Tiempo aprox.",
+          "Durabilidad"
+        ],
+        "rows": [
+          [
+            "Hilo suelto pequeño (1–4 cm)",
+            "Recorte a ras + gota Fray Check / HT2",
+            "5 minutos",
+            "Alta en zonas suaves"
+          ],
+          [
+            "Ribete abierto (5–15 cm)",
+            "Puntada festón manual + sellado",
+            "25 minutos",
+            "Muy alta y estética"
+          ],
+          [
+            "Esquina rasgada en yute o kilim",
+            "Cinta refuerzo trasera + puntada larga",
+            "30 minutos",
+            "Media-alta"
+          ],
+          [
+            "Daño mayor (>30 cm) o persa antigua",
+            "Taller profesional (ribeteado/overlock)",
+            "Servicio externo",
+            "Definitiva (invisible)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-puntada-feston",
+      "heading": "Cómo hacer una puntada de festón invisible en casa",
+      "level": 2,
+      "paragraphs": [
+        "Si la rotura afecta el cordón lateral de una alfombra de lana, algodón o polipropileno, una aguja de tapicería curva o gruesa con hilo de lana o algodón encerado del mismo tono resuelve el problema en media hora. Empieza anclando el hilo unos 2 cm ANTES del comienzo del daño sobre el tramo sano.",
+        "Pasa la aguja rodeando todo el canto desde el reverso hacia la cara vista, formando pequeñas lazadas apretadas y pegadas unas a otras igual que un remallado de máquina. Al terminar 2 cm más allá del final de la abertura, remata el nudo por detrás y sella el cabo con una gota minúscula de cola textil."
+      ],
+      "callout": {
+        "label": "Qué adhesivo NO debes usar nunca",
+        "text": "Evita el cianoacrilato (Super Glue / Loctite rígido) en alfombras textiles. Al secar cristaliza formando un pico duro que raspa los pies descalzos, se quiebra al pisar y agrieta todavía más las fibras vecinas."
+      }
+    },
+    {
+      "id": "cuando-compensa-taller-profesional",
+      "heading": "Cómo cuidar el borde recién reparado y cuándo ir al tapicero",
+      "level": 2,
+      "paragraphs": [
+        "Tras aplicar cola textil o cinta termoadhesiva, deja curar 24 horas completas sin pisar ni pasar el aspirador. En alfombras persas anudadas a mano o kilims de lana de alto valor con bordes muy comidos, la reparación casera sirve como medida de contención temporal para no perder más nudos; en esos casos, un taller de restauración suele cobrar un precio razonable por metro lineal de sobrehilado profesional que devuelve décadas de vida a la pieza.",
+        "En alfombras de yute trenzado o sisal natural, las reparaciones resultan más delicadas porque el grosor del cordón impide usar puntadas finas convencionales. Aquí conviene reforzar el reverso con cinta adhesiva ancha de tela (o cinta de reparación de tapicería) abarcando 5 cm por encima y por debajo del deshilachado antes de coser los cabos sueltos hacia el interior.",
+        "Por prevención, revisa el estado de las cuatro esquinas cada vez que gires tu alfombra semestralmente. Detectar un primer bucle flojo de dos centímetros y sellarlo con una gota de adhesivo flexible evita casi por completo acabar con un borde destrozado meses después y ahorra tener que encargar un ribeteado completo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El sellador líquido textil se puede aplicar en una alfombra de lana lavable?",
+      "answer": "Sí, fórmulas flexibles como Gütermann HT2 o Fray Check toleran agua fría en programa delicado. Conviene aplicar una película muy fina solo en el canto trasero para que no cambie el color de la lana."
+    },
+    {
+      "question": "¿Cómo evitar que un robot aspirador siga deshilachando el lateral?",
+      "answer": "Los bordes levantados y los flecos son los más castigados. Añade cinta fijadora bajo las esquinas para dejar la alfombra pegada al suelo y dobla los flecos sueltos o crea zonas de exclusión en la app del robot."
+    },
+    {
+      "question": "¿Se puede usar calor de plancha para arreglar un borde en alfombra de polipropileno?",
+      "answer": "Ten mucho cuidado: el polipropileno se funde a temperaturas relativamente bajas. Si usas cinta termoadhesiva, interpone siempre un paño de algodón seco y pon la plancha en posición mínima (seda/sintético) solo por el reverso."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-mallas-antideslizantes-bajo-alfombra",
+    "mejores-cintas-tensores-esquinas-fijar-alfombras",
+    "gorilla-grip-felt-rubber-rug-pad-analisis"
+  ]
+}

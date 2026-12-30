@@ -1,0 +1,148 @@
+{
+  "id": 293,
+  "slug": "como-limpiar-alfombra-exterior-manguera-mohos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-exterior-oficina",
+  "title": "Cómo limpiar y secar una alfombra de exterior con manguera",
+  "metaDescription": "Cómo limpiar y secar una alfombra de exterior con manguera sin dañar la trama ni dejar moho: jabón neutro, vinagre, presión segura y trucos de secado.",
+  "primaryKeyword": "limpiar alfombra exterior con manguera",
+  "secondaryKeywords": [
+    "limpiar alfombra exterior guía práctica",
+    "limpiar alfombra exterior trucos casa",
+    "alfombras exterior oficina consejos",
+    "cuidados limpiar alfombra exterior"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "120×170 a 240×340 cm",
+    "material": "Polipropileno UV / PET reciclado",
+    "careOrBacking": "Lavado manguera · secado vertical"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1075,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para limpiar una alfombra de exterior con manguera, sacúdela en seco y aspira la arena; extiéndela sobre una zona inclinada con drenaje, humedécela a baja presión, frota con cepillo blando y jabón neutro (o vinagre 1:4 si hay moho), aclara ambas caras hasta quitar toda espuma y sécala colgada al aire por los dos lados.",
+  "products": [
+    {
+      "name": "Safavieh Courtyard CY6258 (Exterior)",
+      "badge": "Estándar exterior fácil",
+      "bestFor": "Terrazas, patios descubiertos y porches sometidos a lluvia, polen y comida al aire libre.",
+      "materialSpec": "100 % polipropileno estabilizado UV",
+      "careSpec": "Lavable con manguera · secado rápido",
+      "priceRange": "79 – 195 €/$",
+      "keySpecs": ["Sin respaldo de yute", "Resistencia moho y decoloración"],
+      "pros": ["Tejido plano trenzado que drena el agua de manguera con facilidad"],
+      "cons": ["Conviene secar ambas caras antes de apoyarla sobre madera de teca"],
+      "analysis": "Pensada explícitamente para soportar el lavado estacional con manguera sin soltar tintes ni pudrirse como las alfombras de salón colocadas fuera por error.",
+      "queryES": "Safavieh Courtyard CY6258 alfombra exterior",
+      "queryUS": "Safavieh Courtyard indoor outdoor rug"
+    },
+    {
+      "name": "Vikan / Cepillo de suelo cerdas medias",
+      "badge": "Cepillado sin deshilar",
+      "bestFor": "Arrancar verdín, barro seco y excrementos de aves de la trama de polipropileno.",
+      "materialSpec": "Polipropileno cerdas medias con mango",
+      "careSpec": "Apto jabón neutro y vinagre diluido",
+      "priceRange": "14 – 26 €/$",
+      "keySpecs": ["Sin alambres metálicos", "Ergonómico de pie"],
+      "pros": ["Limpia el relieve plano sin rasgar el trenzado ni arrancar puntadas"],
+      "cons": ["No se debe aplicar con fuerza agresiva sobre alfombras rizadas de exterior"],
+      "analysis": "Sustituye a la hidrolimpiadora de alta presión: ofrece fricción mecánica controlada para levantar polen y barro sin deshilachar el remallado perimetral.",
+      "queryES": "cepillo fregar suelo terraza cerdas blandas",
+      "queryUS": "soft bristle outdoor deck scrub brush"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparacion-y-que-alfombras-soportan-manguera",
+      "heading": "Antes de abrir el grifo: comprueba que tu alfombra realmente sea de exterior",
+      "level": 2,
+      "paragraphs": [
+        "La manguera de jardín funciona de maravilla con alfombras tejidas íntegramente en polipropileno estabilizado UV, poliéster PET reciclado o esteras planas de plástico trenzado (polipropileno tubular). Ninguna de estas fibras absorbe agua hacia su núcleo: la humedad queda únicamente en los huecos del trenzado y escurre en poco tiempo.",
+        "Por el contrario, jamás laves con manguera una alfombra de interior de lana, viscosa, algodón grueso o con reverso de yute o látex reciclado. En esas piezas, el exceso de agua pudre la urdimbre vegetal, genera manchas marrones imposibles de quitar y favorece colonias fúngicas en 48 horas aunque el día sea soleado."
+      ]
+    },
+    {
+      "id": "tratamiento-por-tipo-de-suciedad",
+      "heading": "Fórmula exacta según la mancha: barro, grasa de barbacoa o verdín",
+      "level": 2,
+      "paragraphs": [
+        "Usar lejía directa o limpiadores de piscina sobre polipropileno coloreado puede decolorar el motivo de forma irreversible o debilitar los hilos del borde. Adapta siempre la mezcla a la suciedad real que tengas encima."
+      ],
+      "table": {
+        "headers": ["Tipo de suciedad exterior", "Solución limpiadora segura", "Tiempo de actuación", "Precaución importante"],
+        "rows": [
+          ["Polvo, polen y barro seco", "Agua tibia + jabón neutro lavavajillas (15 ml / 5 L)", "5 – 10 minutos", "Sacudir en seco antes de mojar"],
+          ["Moho negro o verdín", "Vinagre blanco limpieza 1:4 en agua (o percarbonato suave)", "15 – 20 minutos", "No mezclar jamás vinagre con lejía"],
+          ["Grasa de barbacoa / aceite", "Lavavajillas antigrasa neutro puntual", "10 minutos en mancha", "Aclarar a conciencia para evitar cerco"],
+          ["Orina mascota / olor cerrado", "Limpiador enzimático + aclarado abundante", "15 – 30 minutos", "No aplicar vapor ni agua muy caliente"]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-lavado-con-manguera",
+      "heading": "Lavado paso a paso en patio, jardín o terraza con sumidero",
+      "level": 2,
+      "paragraphs": [
+        "El éxito de un lavado exterior depende tanto del drenaje como del aclarado. Elige un día seco con brisa ligera y evita trabajar sobre tierra o césped fangoso, donde las salpicaduras volverían a manchar el reverso."
+      ],
+      "bullets": [
+        "Paso 1 (En seco): Barre la superficie con escoba rígida, sacúdela sobre la barandilla o aspira la arena incrustada. La tierra mojada forma lodo difícil de sacar de las uniones.",
+        "Paso 2 (Prelavado): Extiende la pieza sobre suelo liso con ligera pendiente hacia un desagüe. Moja ambas caras con la boquilla en abanico (nunca en chorro de aguja).",
+        "Paso 3 (Cepillado): Aplica el cubo de solución jabonosa y frota siguiendo la dirección longitudinal de la trama con un cepillo de cerdas medias o blandas.",
+        "Paso 4 (Aclarado exhaustivo): Enjuaga del extremo más alto hacia el más bajo hasta que el agua salga completamente transparente y libre de espuma por ambos lados."
+      ]
+    },
+    {
+      "id": "hidrolimpiadora-si-o-no",
+      "heading": "¿Se puede usar hidrolimpiadora (tipo Kärcher) en una alfombra exterior?",
+      "level": 2,
+      "paragraphs": [
+        "Muchas personas caen en la tentación de sacar la hidrolimpiadora para ahorrar tiempo, pero un chorro de 120 a 160 bares colocado a 15 cm corta literalmente los hilos de polipropileno, levanta pelusa áspera y arranca el remallado de las esquinas.",
+        "Si decides emplearla en una alfombra de exterior muy sucia de polipropileno plano, utiliza exclusivamente la boquilla ancha de abanico (nunca la rotativa turbo), mantén al menos 40–50 cm de distancia constante y trabaja con barridos continuos paralelos. Si la alfombra tiene relieve tipo bouclé o bucle alto, descarta la alta presión y quédate con la manguera de jardín convencional."
+      ],
+      "callout": {
+        "label": "Truco para eliminar la grasa de barbacoa sin cerco",
+        "text": "Antes de mojar toda la alfombra, espolvorea maicena o bicarbonato sobre la gota reciente de aceite y deja reposar 30 minutos para absorber la mayor parte del lípido. Después lava con manguera y gotas de jabón antigrasa."
+      }
+    },
+    {
+      "id": "secado-correcto-para-evitar-moho",
+      "heading": "Cómo secarla al 100 % para impedir olores y manchas en la terraza",
+      "level": 2,
+      "paragraphs": [
+        "El moho rara vez nace durante el lavado: aparece cuando se vuelve a apoyar la alfombra todavía húmeda sobre suelo plano de hormigón, porcelánico o tarima de madera exterior. La cara inferior carece de ventilación y mantiene humedad templada durante días.",
+        "Escurre el exceso enrollándola brevemente en diagonal o pasando una escoba de goma (haragán) en sentido de la pendiente. Cuélgala después sobre una barandilla ancha, sillas o tendedero robusto con circulación de aire por ambas caras, girándola a mitad del día para que reciba brisa y sol indirecto en envés y derecho. No la devuelvas a su sitio ni la guardes enrollada para el invierno hasta que el centro de las costuras esté completamente seco al tacto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede usar lejía diluida para quitar el moho negro de una alfombra de exterior?",
+      "answer": "En la mayoría de alfombras de polipropileno con tinte en masa sí resiste pequeñas diluciones (1 parte de lejía en 10 de agua), pero resulta arriesgado en bordes de algodón o modelos estampados. Prueba primero con vinagre blanco 1:4 o limpiador con oxígeno activo, mucho más seguros para el color."
+    },
+    {
+      "question": "¿Cuánto tarda en secar una alfombra de exterior después de lavarla con manguera?",
+      "answer": "Una estera plana de polipropileno colgada al aire con brisa soleada seca en 3 a 6 horas. Si se trata de una pieza más gruesa de pelo trenzado o está colgada a la sombra en clima húmedo, puede necesitar entre 12 y 24 horas para perder la humedad del reverso."
+    },
+    {
+      "question": "¿Cómo evitar que salgan manchas blancas de jabón seco al secarse al sol?",
+      "answer": "Esos cercos blanquecinos son restos de detergente insuficientemente aclarado. Utiliza siempre la mitad de dosis habitual y enjuaga hasta que al pisar una esquina mojada ya no brote ninguna burbuja blanca."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-exterior-impermeables-terraza-jardin",
+    "mejores-alfombras-protectoras-silla-oficina-parquet",
+    "safavieh-courtyard-cy6258-exterior-analisis"
+  ]
+}

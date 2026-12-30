@@ -1,0 +1,139 @@
+{
+  "id": 329,
+  "slug": "beneficios-base-fieltro-vida-util-alfombra",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bases-antideslizantes-fijacion",
+  "title": "Por qué una buena base duplica la vida útil de tu alfombra",
+  "metaDescription": "Descubre por qué una base de fieltro bajo la alfombra duplica su vida útil: absorción de impacto, protección de nudos, menos deslizamiento y silencio.",
+  "primaryKeyword": "por qué usar base bajo alfombra",
+  "secondaryKeywords": [
+    "por qué usar guía práctica",
+    "por qué usar trucos casa",
+    "bases antideslizantes fijacion consejos",
+    "cuidados por qué usar"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Recortable desde 60×90 a 270×360 cm",
+    "material": "Fieltro prensado de poliéster reciclado + caucho",
+    "careOrBacking": "Espesor 6 – 10 mm · -5 cm por lado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-13",
+  "publishedAt": "2027-03-13",
+  "updatedAt": "2027-03-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1001,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una base de fieltro denso bajo la alfombra actúa como amortiguador entre el calzado y el pavimento rígido, evitando que las fibras y los nudos de base se aplasten o se corten por fricción. Además frena el deslizamiento en suelos lisos, permite mejor circulación del aire, reduce el ruido de pisadas y prolonga notablemente la apariencia original de la pieza.",
+  "products": [
+    {
+      "name": "Gorilla Grip Felt & Rubber Rug Pad",
+      "badge": "Equilibrio fieltro + agarre",
+      "bestFor": "Alfombras de salón de lana, algodón o poliéster sobre parquet, laminado o gres porcelánico.",
+      "materialSpec": "Fieltro prensado grueso con capa inferior de caucho natural",
+      "careSpec": "Recortar 5 cm menos por lado que la alfombra",
+      "priceRange": "39 – 95 €/$",
+      "keySpecs": ["Grosor 6,3 mm (1/4\")", "Sin PVC ni colas agresivas", "Apta suelo radiante"],
+      "pros": ["Combina mullido real con sujeción estable que evita arrugas", "Protege barnices de madera frente a la fricción del reverso rugoso"],
+      "cons": ["No pensada para alfombras lavables ultrafinas que se meten en lavadora semanal"],
+      "analysis": "A diferencia de las mallas finas perforadas, su capa de fieltro compacto distribuye la carga del sofá y los talones sobre una superficie mucho más amplia, frenando el aplastamiento prematuro del pelo.",
+      "queryES": "Gorilla Grip base fieltro caucho alfombra",
+      "queryUS": "Gorilla Grip felt and rubber rug pad"
+    },
+    {
+      "name": "RugPadUSA Cloud Comfort (Fieltro puro)",
+      "badge": "Acolchado máximo bajo muebles",
+      "bestFor": "Alfombras pesadas sujetas por sofás o camas donde prima amortiguación y aislamiento acústico.",
+      "materialSpec": "100% fieltro prensado de alta densidad reciclado",
+      "careSpec": "Aspirar suavemente al levantar la alfombra",
+      "priceRange": "55 – 125 €/$",
+      "keySpecs": ["Grosor 9,5 mm (3/8\")", "Certificado bajos COV", "Gran poder acústico"],
+      "pros": ["Eleva la sensación de confort incluso en alfombras planas económicas", "Reduce ruido de impacto hacia vecinos inferiores"],
+      "cons": ["Sin capa de caucho no frena por sí sola alfombras muy ligeras sin peso encima"],
+      "analysis": "Resulta idónea en dormitorios y salones clásicos con mobiliario pesado, donde el objetivo principal no es evitar que la alfombra patine sino blindar sus nudos y suavizar cada paso.",
+      "queryES": "base fieltro grueso 10mm bajo alfombra",
+      "queryUS": "RugPadUSA Cloud Comfort felt rug pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mecanica-del-desgaste-invisible",
+      "heading": "El desgaste invisible que sufren las fibras sin amortiguación",
+      "level": 2,
+      "paragraphs": [
+        "Cuando pisas una alfombra colocada directamente sobre gres, mármol o madera dura, cada zancada comprime el pelo contra una superficie indeformable. Ese efecto de yunque y martillo rompe poco a poco la elasticidad de la lana o el poliéster, aplasta los caminos de paso frente al sofá y fatiga los nudos de unión del reverso.",
+        "Al añadir una base de fieltro denso de entre 6 y 9 mm, gran parte de la energía del impacto la absorbe la capa inferior. Las hebras visibles recuperan su altura con mayor facilidad tras la pisada y el entramado de urdimbre deja de rozar constantemente contra partículas de polvo arenoso atrapadas en el suelo."
+      ],
+      "bullets": [
+        "Protege el parquet y el laminado contra microarañazos causados por reversos de yute áspero.",
+        "Permite que el flujo de aire de la aspiradora levante la suciedad atrapada en la base en lugar de sellarla.",
+        "Evita que las esquinas se levanten formando ondas o pliegues peligrosos en zonas de paso."
+      ]
+    },
+    {
+      "id": "comparativa-bases-bajo-alfombra",
+      "heading": "Diferencia real entre malla fina, fieltro puro y base mixta",
+      "level": 2,
+      "paragraphs": [
+        "No todas las bases cumplen la misma función. Elegir una malla económica perforada cuando necesitas absorción de impacto equivale a poner un simple freno de goma sin proteger la estructura textil."
+      ],
+      "table": {
+        "headers": ["Tipo de base", "Grosor habitual", "Protege nudos y pelo", "Frena deslizamiento", "Mejor uso"],
+        "rows": [
+          ["Malla antideslizante PVC", "2 – 3 mm", "Bajo", "Medio (puede marcar)", "Piezas baratas sobre gres"],
+          ["Caucho natural delgado", "3 mm", "Medio-bajo", "Muy alto", "Pasilleras y cocinas sin muebles"],
+          ["Fieltro puro prensado", "6 – 10 mm", "Muy alto", "Bajo (requiere peso)", "Alfombras grandes bajo sofá/cama"],
+          ["Fieltro + caucho natural", "6 mm (1/4\")", "Muy alto", "Muy alto", "Salón y dormitorio uso diario"]
+        ]
+      }
+    },
+    {
+      "id": "ventajas-acusticas-y-limpieza",
+      "heading": "Beneficios añadidos: menos eco, pisada cálida y mejor aspirado",
+      "level": 2,
+      "paragraphs": [
+        "En pisos en altura con tarima flotante sobre hormigón, una alfombra mediana acompañada de fieltro prensado atenúa significativamente el ruido de impacto hacia la planta inferior y recorta el eco en salas con grandes ventanales y poco mobiliario. También actúa como barrera térmica discreta durante los meses fríos.",
+        "Otra mejora poco mencionada aparece al pasar la aspiradora. Una alfombra fina sin soporte tiende a arrugarse o ser succionada hacia arriba por la boquilla; el fieltro inferior le otorga estabilidad suficiente para aspirar a fondo con comodidad y ayuda a que los granos de polvo se desprendan del tejido."
+      ],
+      "callout": {
+        "label": "Cómo calcular la medida exacta al comprar",
+        "text": "Recorta siempre la base entre 3 y 5 cm más pequeña por cada lado que tu alfombra (6 a 10 cm menos en largo y ancho total). Así los bordes de la alfombra caen suavemente hacia el suelo y la base nunca asoma."
+      }
+    },
+    {
+      "id": "cuando-si-y-cuando-no",
+      "heading": "Casos en los que conviene valorar otra altura de base",
+      "level": 2,
+      "paragraphs": [
+        "Antes de elegir una base gruesa de 9 o 10 mm, mide con una moneda o cartulina el hueco libre bajo la puerta más cercana. Si la hoja apenas deja 10 mm hasta el suelo, sumar una alfombra de 10 mm más un fieltro de 6 mm bloqueará la apertura; en ese acceso opta por una capa de caucho fino de 2 a 3 mm o coloca la pieza unos centímetros retirada del barrido.",
+        "En alfombras de dos piezas con base propia adherente (tipo Ruggable) o piezas muy pequeñas de baño que se lavan cada semana, no hace falta duplicar soporte salvo que quieras un plus de confort bajo una alfombra de baño fina."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una base de fieltro con caucho puede dañar el suelo de madera natural?",
+      "answer": "El caucho natural sin plastificantes sintéticos y el fieltro prensado son seguros para parquet barnizado y laminado. Evita en cambio bases baratas de PVC plastificado que pueden reaccionar con el barniz y dejar manchas amarillentas."
+    },
+    {
+      "question": "¿Cada cuántos años hay que cambiar una buena base bajo alfombra?",
+      "answer": "Una base densa de fieltro y caucho de buena calidad suele mantener su elasticidad entre 7 y 10 años, mucho más que las mallas de espuma fina que se deshacen en polvo tras 24 o 36 meses."
+    },
+    {
+      "question": "¿Se puede usar base de fieltro sobre moqueta?",
+      "answer": "Para colocar una alfombra sobre otra moqueta no se usa fieltro + caucho de suelo duro, sino una base específica alfombra-sobre-moqueta que evita el efecto deslizamiento entre fibras blandas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-mallas-antideslizantes-bajo-alfombra",
+    "mejores-cintas-tensores-esquinas-fijar-alfombras",
+    "gorilla-grip-felt-rubber-rug-pad-analisis"
+  ]
+}

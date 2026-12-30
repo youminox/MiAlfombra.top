@@ -1,0 +1,160 @@
+{
+  "id": 335,
+  "slug": "por-que-hace-reaccion-quimica-goma-vinilo-lvt",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bases-antideslizantes-fijacion",
+  "title": "Por qué los suelos vinílicos LVT se amarillean con ciertas gomas",
+  "metaDescription": "Descubre por qué algunas bases de goma o látex amarillean los suelos vinílicos LVT, qué materiales son seguros y cómo prevenir marcas permanentes en casa.",
+  "primaryKeyword": "reacción goma alfombra suelo vinílico",
+  "secondaryKeywords": [
+    "reacción goma alfombra guía práctica",
+    "reacción goma alfombra trucos casa",
+    "bases antideslizantes fijacion consejos",
+    "cuidados reacción goma alfombra"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "Bases recortables 60×90 a 240×300 cm",
+    "material": "Fieltro puro o caucho natural sin plastificantes",
+    "careOrBacking": "Compatible con vinilo LVT y SPC"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-22",
+  "publishedAt": "2027-04-22",
+  "updatedAt": "2027-04-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 963,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los suelos vinílicos LVT y SPC se amarillean bajo ciertas alfombras porque los plastificantes y antioxidantes presentes en las gomas de látex sintético, PVC barato o reversos TPR migran hacia la capa protectora del vinilo. Usar bases de fieltro denso o caucho natural certificado sin químicos volátiles evita esta decoloración química irreversible.",
+  "products": [
+    {
+      "name": "Gorilla Grip Felt + Natural Rubber Rug Pad",
+      "badge": "Segura para suelos delicados",
+      "bestFor": "Colocar bajo alfombras en suelos vinílicos LVT, madera barnizada o laminado evitando manchas por transferencia.",
+      "dimensionsSpec": "120×180 cm (4'×6') · 150×240 cm (5'×8') · 240×300 cm (8'×10')",
+      "materialSpec": "Fieltro comprimido denso con cara de caucho natural",
+      "pileSpec": "6 mm de espesor",
+      "careSpec": "Aspirar y revisar bajo el suelo cada pocos meses",
+      "priceRange": "28 – 68 €/$",
+      "keySpecs": [
+        "No usa colas ni PVC barato",
+        "Aislamiento acústico y confort",
+        "Recortable con tijeras domésticas"
+      ],
+      "pros": [
+        "Protege eficazmente la capa de desgaste del vinilo frente al roce de urdimbres ásperas"
+      ],
+      "cons": [
+        "No debe colocarse sobre suelo húmedo o recién fregado"
+      ],
+      "analysis": "Comprobar siempre si el fabricante de tu suelo vinílico admite caucho natural o exige exclusivamente fieltro 100% sin goma. Cuando permite caucho natural, modelos de doble capa como Gorilla Grip aportan agarre firme sin el amarilleamiento típico de las mallas económicas de PVC.",
+      "queryES": "Gorilla Grip base fieltro caucho natural alfombra",
+      "queryUS": "Gorilla Grip felt and rubber rug pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "la-quimica-de-la-migracion",
+      "heading": "Qué ocurre realmente entre el reverso de la alfombra y el vinilo LVT",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de la madera o el gres porcelánico, la capa superficial de un suelo vinílico LVT o SPC está fabricada con policloruro de vinilo plastificado y un barniz protector de poliuretano. Aunque aguanta muy bien el agua y los golpes, es químicamente permeable a determinados compuestos orgánicos pequeños. Cuando colocas encima una base antideslizante económica de espuma de PVC, látex sintético (SBR) o goma reciclada con antioxidantes BHT, esas moléculas migran poco a poco por contacto directo.",
+        "La reacción no siempre produce un manchón inmediato. Suele tardar entre tres y doce meses en hacerse evidente, acelerándose de golpe si la zona recibe sol directo por un ventanal o cuenta con calefacción de suelo radiante. Cuando levantas la alfombra, aparece un contorno amarillo, ámbar o parduzco que coincide con la rejilla de la malla inferior."
+      ]
+    },
+    {
+      "id": "compatibilidad-por-material",
+      "heading": "Qué materiales de reverso y bases sí son seguros sobre suelos LVT",
+      "level": 2,
+      "paragraphs": [
+        "El primer paso antes de comprar alfombras o mallas para una vivienda recién reformada con vinilo es leer la hoja de garantía del fabricante del suelo. La tabla resume cómo se comporta cada material habitual en el mercado."
+      ],
+      "table": {
+        "headers": [
+          "Material de base o reverso",
+          "Riesgo de amarilleamiento en LVT",
+          "Motivo químico",
+          "Recomendación"
+        ],
+        "rows": [
+          [
+            "Fieltro 100% sintético o lana (sin goma)",
+            "Muy bajo / nulo",
+            "Carece de plastificantes y antioxidantes volátiles",
+            "La opción más segura bajo muebles pesados"
+          ],
+          [
+            "Caucho natural puro (sin aditivos SBR)",
+            "Bajo",
+            "Estable, pero revisar garantía del vinilo y sol",
+            "Apto en la mayoría de LVT modernos"
+          ],
+          [
+            "Malla barata de PVC o goma espuma",
+            "Alto",
+            "Migración mutua de plastificantes y ftalatos",
+            "Evitar en LVT, SPC y parquets claros"
+          ],
+          [
+            "Reverso integrado de látex o TPR económico",
+            "Medio-alto",
+            "Oxida con calor, radiación UV y humedad",
+            "Aislar siempre con fieltro protector debajo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-saber-si-tiene-remedio",
+      "heading": "¿Se puede quitar la mancha amarilla cuando ya ha aparecido?",
+      "level": 2,
+      "paragraphs": [
+        "Lamentablemente, en la mayoría de los casos no. A diferencia de una marca de zapato o grasa superficial, la migración química tiñe el interior de la capa de uso del propio vinilo. Frotar con lejía, acetona o estropajo abrasivo suele empeorar el problema destruyendo el acabado mate del suelo y dejando una mancha brillante mucho más fea.",
+        "Puedes intentar únicamente una limpieza suave con limpiador neutro de pH específico para vinilos o un paño con agua y un chorrito de alcohol isopropílico muy diluido (siempre probando en una esquina oculta). Si el color no cede tras cinco minutos, la mancha es interna y conviene planificar la sustitución de las lamas afectadas o mantener una alfombra con base segura encima."
+      ],
+      "callout": {
+        "label": "Regla de oro para alfombras de baño y cocina",
+        "text": "Muchísimas alfombrillas de baño con base de goma blanca o TPR dejan huellas amarillas al contacto con suelos vinílicos húmedos. Cambia a modelos de 100% algodón trenzado sin respaldo engomado o pon un fieltro fino debajo."
+      }
+    },
+    {
+      "id": "prevencion-en-casas-con-sol-radiante",
+      "heading": "Cinco medidas preventivas que protegen tu garantía de suelo",
+      "level": 2,
+      "paragraphs": [
+        "Incluso usando bases de calidad, el calor de un suelo radiante o el sol directo multiplican la velocidad de cualquier transferencia química. Ventilar y levantar el perímetro de las alfombras un par de veces al año permite detectar a tiempo cualquier cambio de tonalidad antes de que se fije de forma intensa.",
+        "En suelos vinílicos recién instalados o con menos de dos meses de curado, conviene esperar unas semanas antes de colocar alfombras gruesas de gran formato: el propio pavimento termina de estabilizar sus compuestos y se iguala la exposición lumínica de la habitación."
+      ],
+      "bullets": [
+        "Exige bases etiquetadas expresamente como 'safe for vinyl/LVT' o 'non-staining'.",
+        "En alfombras ya ancladas bajo sofás o mesas, usa fieltro 100% sin goma porque el propio mueble impide deslizamientos.",
+        "Comprueba que el suelo esté absolutamente seco tras fregar antes de volver a extender la alfombra."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las alfombras lavables con base TPR manchan el suelo vinílico LVT?",
+      "answer": "Algunas bases TPR de gama económica sí pueden reaccionar con el vinilo tras meses de calor o humedad atrapada. Si ya tienes una, coloca una lámina fina de fieltro neutro entre la goma y el suelo para crear barrera física."
+    },
+    {
+      "question": "¿También ocurre esta reacción en suelos laminados AC5 o gres porcelánico?",
+      "answer": "En gres porcelánico prácticamente nunca porque la cerámica no absorbe plastificantes. En laminados es poco frecuente, aunque las gomas baratas pueden manchar juntas o reblandecer barnices en parquets de madera natural."
+    },
+    {
+      "question": "¿Una base de silicona casera es segura sobre suelo vinílico?",
+      "answer": "Las siliconas de ferretería pueden liberar ácido acético durante el curado y adherir suciedad, además de no contar con certificado 'non-staining' para LVT. Es más seguro usar fieltro comercial o caucho natural certificado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-mallas-antideslizantes-bajo-alfombra",
+    "mejores-cintas-tensores-esquinas-fijar-alfombras",
+    "gorilla-grip-felt-rubber-rug-pad-analisis"
+  ]
+}

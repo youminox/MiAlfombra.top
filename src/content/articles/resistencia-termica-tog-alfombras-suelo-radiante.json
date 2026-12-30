@@ -1,0 +1,142 @@
+{
+  "id": 218,
+  "slug": "resistencia-termica-tog-alfombras-suelo-radiante",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombras-salon-modernas",
+  "title": "Resistencia térmica TOG en alfombras: guía para suelo radiante",
+  "metaDescription": "Entiende la resistencia térmica TOG en alfombras sobre suelo radiante: límite recomendado, suma con la base, materiales óptimos y ahorro energético.",
+  "primaryKeyword": "TOG alfombra suelo radiante",
+  "secondaryKeywords": [
+    "TOG alfombra suelo guía práctica",
+    "TOG alfombra suelo trucos casa",
+    "alfombras salon modernas consejos",
+    "cuidados TOG alfombra suelo"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica optimizada para respuestas directas (Featured Snippets y AI Overviews).",
+  "amazonBrandsModels": [],
+  "rugSpecBadge": {
+    "dimensionsRange": "140×200 a 240×340 cm (4'7\"×6'7\" a 7'10\"×11'2\")",
+    "material": "Tejido plano, lana fina o polipropileno transpirable",
+    "careOrBacking": "Suma ideal ≤ 1,5 – 2,5 TOG con base"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 993,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El valor TOG mide cuánto resiste una alfombra el paso del calor: cuanto más bajo es, mejor funciona sobre suelo radiante o aerotermia. Para no frenar la eficiencia del sistema, la suma entre la alfombra y su base antideslizante no debe superar 2,0 a 2,5 TOG, siendo óptimo mantenerse por debajo de 1,5 TOG en sistemas de agua a baja temperatura.",
+  "products": [
+    {
+      "name": "Benuta Pure Alfombra Tejido Plano",
+      "badge": "Baja resistencia térmica",
+      "bestFor": "Salones con calefacción por suelo radiante o aerotermia que requieren máxima transmisión del calor.",
+      "materialSpec": "Polipropileno tejido plano transpirable sin espuma",
+      "careSpec": "Aspirado suave y limpieza localizada con agua tibia",
+      "priceRange": "79 – 169 €/$",
+      "keySpecs": ["Apta suelo radiante", "Perfil 6–8 mm", "Certificado OEKO-TEX"],
+      "pros": ["Deja subir el calor de manera uniforme sin sobrecalentar el circuito", "Estable en superficies con cambios térmicos estacionales"],
+      "cons": ["Ofrece menos mullido que una alfombra de pelo largo"],
+      "analysis": "Su estructura sin respaldo aislante de látex grueso permite aprovechar cada vatio generado por la instalación radiante manteniendo un confort agradable bajo los pies.",
+      "queryES": "Benuta alfombra apta suelo radiante plana",
+      "queryUS": "flatweave rug for radiant heated floors"
+    },
+    {
+      "name": "nuLOOM Yute Trenzado Rigo",
+      "badge": "Opción natural transpirable",
+      "bestFor": "Viviendas cálidas con suelo radiante donde se prefiere fibra vegetal de trama abierta.",
+      "materialSpec": "100% yute natural trenzado sin látex",
+      "careSpec": "Aspirado sin cepillo giratorio y ventilación",
+      "priceRange": "110 – 210 €/$",
+      "keySpecs": ["Sin reverso de goma", "Grosor 12 mm", "Reversible"],
+      "pros": ["Buena permeabilidad térmica frente a alfombras de pelo denso", "Aspecto orgánico que regula bien el ambiente seco invernal"],
+      "cons": ["Si el ambiente es muy seco por la calefacción conviene hidratar el aire interior"],
+      "analysis": "Al carecer de adhesivos sintéticos en la trasera, la fibra vegetal trenzada evita barreras estancas sobre la cerámica o la madera multicapa radiante.",
+      "queryES": "nuLOOM Rigo alfombra yute trenzado",
+      "queryUS": "nuLOOM Rigo braided jute area rug"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-tog-calculo-real",
+      "heading": "Qué es el índice TOG y por qué importa sumar alfombra más base",
+      "level": 2,
+      "paragraphs": [
+        "El índice TOG (Thermal Overall Grade) nació en la industria textil para medir la capacidad de aislamiento de los edredones: 1 TOG equivale a una resistencia térmica de 0,1 m²·K/W. En calefacción por suelo radiante el objetivo es exactamente el contrario que en la cama: buscamos valores bajos para que el calor ascienda al salón sin obligar a la caldera o a la bomba de calor a trabajar forzada.",
+        "El descuido más frecuente consiste en mirar únicamente la etiqueta de la alfombra y olvidar la base antideslizante. Una alfombra de 1,3 TOG sumada a un fieltro grueso de 1,5 TOG alcanza 2,8 TOG totales, una barrera capaz de restar respuesta térmica y retener calor en el pavimento inferior."
+      ],
+      "bullets": [
+        "En suelo radiante por agua o aerotermia (baja temperatura, 28–34 °C), apunta idealmente a ≤ 1,5 TOG totales.",
+        "En suelo radiante eléctrico convencional suele admitirse hasta 2,0–2,5 TOG, siempre verificando el manual de la instalación.",
+        "En suelo refrescante de verano, una alfombra gruesa también reduce la transferencia de frescor y puede ocultar condensaciones leves."
+      ]
+    },
+    {
+      "id": "tabla-tog-por-material",
+      "heading": "Valores TOG orientativos según tipo de alfombra y respaldo",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el fabricante no publica el dato exacto en la ficha de Amazon, esta tabla orientativa te ayuda a estimar el comportamiento térmico según el grosor y el reverso."
+      ],
+      "table": {
+        "headers": ["Tipo de alfombra / base", "Grosor típico", "TOG estimado", "Apta en suelo radiante"],
+        "rows": [
+          ["Poliéster lavable fino (sin fieltro)", "5 – 6 mm", "0,5 – 0,8 TOG", "Excelente"],
+          ["Tejido plano algodón o kilim", "6 – 8 mm", "0,6 – 0,9 TOG", "Excelente"],
+          ["Yute o sisal trenzado sin goma", "10 – 12 mm", "0,9 – 1,3 TOG", "Muy buena"],
+          ["Lana media tupida / pelo corto", "10 – 14 mm", "1,2 – 1,8 TOG", "Buena (usar malla fina)"],
+          ["Shaggy denso pelo largo", "30 – 50 mm", "2,2 – 3,2 TOG", "Desaconsejada en grandes zonas"],
+          ["Malla antideslizante fina (2 mm)", "2 mm", "0,1 – 0,2 TOG", "Apta como complemento"],
+          ["Fieltro prensado grueso (9–10 mm)", "10 mm", "1,1 – 1,6 TOG", "Sumar con cuidado al total"]
+        ]
+      }
+    },
+    {
+      "id": "riesgo-reversos-y-suelo-laminado",
+      "heading": "Qué ocurre con los reversos de látex, TPR y la madera natural",
+      "level": 2,
+      "paragraphs": [
+        "Además del TOG, el calor continuado sobre el pavimento afecta a los adhesivos baratos. Las bases de PVC blando o látex económico pueden resecarse, cristalizar en polvo blanco o emitir un ligero olor plástico cuando la temperatura superficial ronda los 27–29 °C durante meses. Verifica siempre el pictograma oficial de compatibilidad con suelo radiante.",
+        "También conviene no cubrir más del 40% al 50% de la superficie total de una estancia con alfombras muy densas. Dejar amplias zonas de baldosa o madera descubiertas facilita la convección natural y evita bolsas de calor acumulado en puntos concretos, algo especialmente relevante en suelos de madera multicapa sensible a dilataciones."
+      ],
+      "callout": {
+        "label": "Precaución con el suelo radiante eléctrico",
+        "text": "Nunca dejes cajas, pufs rígidos o alfombras de pelo muy largo sobre la sonda de temperatura del suelo eléctrico; el bloqueo térmico puede provocar sobrecalentamientos locales."
+      }
+    },
+    {
+      "id": "como-mantener-confort-y-eficiencia",
+      "heading": "Recomendaciones prácticas para invierno y verano",
+      "level": 2,
+      "paragraphs": [
+        "Una alfombra de salón de 160×230 cm (5'3\"×7'6\") o 200×300 cm (6'7\"×9'10\") con pelo corto de hasta 12 mm y malla fina transpirable logra el equilibrio ideal: define la zona del sofá, suaviza la acústica y deja pasar el calor con un impacto mínimo en la factura de aerotermia o gas.",
+        "Si tu sistema incluye modo refrescante en verano, enrollar o sustituir temporalmente las piezas más densas por algodón ligero o kilim fino mejora la sensación térmica y evita que la humedad residual del ambiente se condense entre la cara fría del gres y la alfombra."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner una alfombra de lana sobre suelo radiante?",
+      "answer": "Sí siempre que sea de pelo corto o medio (máx. 12–14 mm) y sin respaldo grueso de goma ni fieltro añadido. La lana transpira bien, aunque conviene mantener el termostato del suelo en rango moderado."
+    },
+    {
+      "question": "¿Qué base antideslizante es mejor para no bloquear el calor?",
+      "answer": "Una malla perforada de caucho natural fino o lámina transpirable de 2 a 3 mm (0,1 a 0,2 TOG), evitando fieltros aislantes gruesos diseñados para suelos fríos sin calefacción."
+    },
+    {
+      "question": "¿Una alfombra baja empeora si el suelo radiante ya tiene parquet?",
+      "answer": "Conviene sumar también el TOG de la madera (aprox. 0,6 a 1,0 TOG en laminados y multicapa). En esos pisos conviene elegir alfombras aún más finas, de ≤ 1,0 TOG, para mantener el conjunto eficiente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombras-salon-modernas-calidad-precio",
+    "mejores-alfombras-yute-fibras-naturales-salon",
+    "nuloom-rigo-alfombra-yute-trenzado-analisis"
+  ]
+}
