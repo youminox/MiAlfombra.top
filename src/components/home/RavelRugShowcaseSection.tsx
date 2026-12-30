@@ -3,17 +3,15 @@
 import { useEffect, useRef } from "react";
 import Link from "next/link";
 
-const WORLD_IMG =
-  "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261219_064058_ca23f418-4a3a-4240-9dec-aa42c3b03f8e.png";
-const COBALT_IMG =
-  "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261219_064057_afe92c50-a1db-4478-8a75-fb5ac826c368.png";
+const NATURAL_RUG_IMG = "/images/articles/mejores-alfombras-yute-fibras-naturales-salon.webp";
+const WASHABLE_RUG_IMG = "/images/articles/mejores-alfombras-lavables-lavadora-calidad-precio.webp";
 
 export default function RavelRugShowcaseSection() {
   const sectionRef = useRef<HTMLElement | null>(null);
   const svgRef = useRef<SVGSVGElement | null>(null);
   const pathRef = useRef<SVGPathElement | null>(null);
-  const img1Ref = useRef<HTMLImageElement | null>(null);
-  const img2Ref = useRef<HTMLImageElement | null>(null);
+  const card1Ref = useRef<HTMLDivElement | null>(null);
+  const card2Ref = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
     const section = sectionRef.current;
@@ -47,15 +45,15 @@ export default function RavelRugShowcaseSection() {
         points.push([cx, cy]);
       };
 
-      addCenter(img1Ref.current);
+      addCenter(card1Ref.current);
       if (mobile) {
-        const r1 = img1Ref.current?.getBoundingClientRect();
-        const r2 = img2Ref.current?.getBoundingClientRect();
+        const r1 = card1Ref.current?.getBoundingClientRect();
+        const r2 = card2Ref.current?.getBoundingClientRect();
         if (r1 && r2) {
           points.push([startX, (r1.bottom - sRect.top + r2.top - sRect.top) / 2]);
         }
       }
-      addCenter(img2Ref.current);
+      addCenter(card2Ref.current);
       points.push([mobile ? startX : W * 0.68, H]);
 
       let d = `M ${points[0][0].toFixed(1)} ${points[0][1].toFixed(1)}`;
@@ -95,17 +93,10 @@ export default function RavelRugShowcaseSection() {
       document.fonts.ready.then(buildPath).catch(() => {});
     }
 
-    const i1 = img1Ref.current;
-    const i2 = img2Ref.current;
-    i1?.addEventListener("load", buildPath);
-    i2?.addEventListener("load", buildPath);
-
     return () => {
       window.removeEventListener("scroll", onScroll);
       window.removeEventListener("resize", buildPath);
       window.removeEventListener("load", buildPath);
-      i1?.removeEventListener("load", buildPath);
-      i2?.removeEventListener("load", buildPath);
     };
   }, []);
 
@@ -130,15 +121,25 @@ export default function RavelRugShowcaseSection() {
 
         <article id="world" className="row">
           <div className="row-visual">
-            <img
-              ref={img1Ref}
-              src={WORLD_IMG}
-              alt="Textura de punto tejido en colinas crema, olas azules y dunas arena unidas por un hilo rojo"
-              width={1000}
-              height={1000}
-              loading="lazy"
-              className="row-img"
-            />
+            <div ref={card1Ref} className="rug-specimen">
+              <span className="rug-fringe" aria-hidden="true" />
+              <div className="rug-specimen-frame">
+                <img
+                  src={NATURAL_RUG_IMG}
+                  alt="Alfombra de yute trenzado y fibras naturales en un salón comedor luminoso sobre suelo de madera"
+                  width={840}
+                  height={560}
+                  loading="lazy"
+                  className="rug-specimen-img"
+                />
+                <div className="rug-spec-tag">
+                  <span>Lana Virgen &amp; Yute</span>
+                  <span className="rug-spec-dot" aria-hidden="true">·</span>
+                  <span>200×300 cm · Nudo Denso</span>
+                </div>
+              </div>
+              <span className="rug-fringe rug-fringe--bottom" aria-hidden="true" />
+            </div>
           </div>
           <div className="row-copy">
             <h3>La Trama Natural.</h3>
@@ -158,13 +159,10 @@ export default function RavelRugShowcaseSection() {
         </article>
 
         <article id="cobalt" className="row">
-          <div
-            className="row-copy"
-            style={{ paddingLeft: "clamp(0px, 5vw, 90px)" }}
-          >
-            <h3>El Cobalto Lavable.</h3>
+          <div className="row-copy" style={{ paddingLeft: "clamp(0px, 5vw, 90px)" }}>
+            <h3>El Tejido Lavable.</h3>
             <p>
-              Tejido denso y base antideslizante preparados para lavadora doméstica, huellas de
+              Tejido plano y base antideslizante preparados para lavadora doméstica, huellas de
               mascotas y derrames diarios sin deformarse ni destilar tinte.
             </p>
             <div className="mt-7 flex flex-wrap items-center gap-6">
@@ -177,15 +175,25 @@ export default function RavelRugShowcaseSection() {
             </div>
           </div>
           <div className="row-visual" style={{ order: 2 }}>
-            <img
-              ref={img2Ref}
-              src={COBALT_IMG}
-              alt="Tejido acanalado denso en color azul cobalto de alta resistencia para uso doméstico diario"
-              width={1000}
-              height={1000}
-              loading="lazy"
-              className="row-img"
-            />
+            <div ref={card2Ref} className="rug-specimen rug-specimen--cobalt">
+              <span className="rug-fringe" aria-hidden="true" />
+              <div className="rug-specimen-frame">
+                <img
+                  src={WASHABLE_RUG_IMG}
+                  alt="Alfombra lavable en lavadora de tejido plano y perfil bajo instalada en un salón familiar"
+                  width={840}
+                  height={560}
+                  loading="lazy"
+                  className="rug-specimen-img"
+                />
+                <div className="rug-spec-tag rug-spec-tag--cobalt">
+                  <span>Lavable en Lavadora</span>
+                  <span className="rug-spec-dot" aria-hidden="true">·</span>
+                  <span>Base TPR Antideslizante</span>
+                </div>
+              </div>
+              <span className="rug-fringe rug-fringe--bottom" aria-hidden="true" />
+            </div>
           </div>
         </article>
       </div>
