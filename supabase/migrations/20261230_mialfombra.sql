@@ -89,3 +89,8 @@ ON CONFLICT (domain) DO UPDATE
 SET sitemap_url = EXCLUDED.sitemap_url,
     is_active = true,
     is_amazon = true;
+
+-- Register MiAlfombra.top in amazon_domain_click_tables registry
+INSERT INTO public.amazon_domain_click_tables (domain, section_id, click_table)
+VALUES ('mialfombra.top', 'mialfombra', 'mialfombra_chat_clicks')
+ON CONFLICT DO NOTHING;

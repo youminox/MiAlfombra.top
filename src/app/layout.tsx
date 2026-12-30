@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Hanken_Grotesk } from "next/font/google";
-import Script from "next/script";
 import { ADSENSE_CLIENT, SITE_DOMAIN, SITE_TAGLINE } from "@/lib/site";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -33,10 +32,9 @@ export default function RootLayout({
   return (
     <html lang="es" className={hankenGrotesk.variable}>
       <head>
-        <Script
-          id="adsense-auto-ads"
+        <meta name="google-adsense-account" content={ADSENSE_CLIENT} />
+        <script
           async
-          strategy="afterInteractive"
           src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`}
           crossOrigin="anonymous"
         />
