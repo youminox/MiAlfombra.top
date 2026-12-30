@@ -82,6 +82,8 @@ Deno.serve(async (req: Request) => {
       completion_tokens: 0,
       total_tokens: 0,
       images_generated: 1,
+      image_size: imgSize,
+      image_quality: "low",
       estimated_cost_usd: 0.015,
       slug,
     });

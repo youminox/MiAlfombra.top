@@ -83,8 +83,9 @@ ALTER TABLE public.mialfombra_chat_clicks ENABLE ROW LEVEL SECURITY;
 ALTER TABLE public.mialfombra_image_tokens ENABLE ROW LEVEL SECURITY;
 
 -- Register MiAlfombra.top in the shared daily 150-URL auto-indexer (no extra cron created)
-INSERT INTO public.indexing_domains (domain, sitemap_url, is_active)
-VALUES ('mialfombra.top', 'https://mialfombra.top/sitemap-index.xml', true)
+INSERT INTO public.indexing_domains (domain, sitemap_url, is_active, is_amazon)
+VALUES ('mialfombra.top', 'https://mialfombra.top/sitemap-index.xml', true, true)
 ON CONFLICT (domain) DO UPDATE
 SET sitemap_url = EXCLUDED.sitemap_url,
-    is_active = true;
+    is_active = true,
+    is_amazon = true;
