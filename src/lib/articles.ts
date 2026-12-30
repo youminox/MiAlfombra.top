@@ -36,6 +36,11 @@ export function isArticlePublished(
 
 function hasValidLocalWebp(imgPath?: string | null): boolean {
   if (!imgPath || typeof imgPath !== "string") return false;
+  if (!imgPath.startsWith("/images/articles/") || !imgPath.endsWith(".webp")) return false;
+  if (!fs.existsSync(PUBLIC_DIR)) {
+    // Inside Vercel Serverless ISR runtime, static files live on the Edge CDN rather than /var/task/public
+    return true;
+  }
   const clean = imgPath.replace(/^\/+/, "");
   const abs = path.join(PUBLIC_DIR, clean);
   if (!fs.existsSync(abs)) return false;
