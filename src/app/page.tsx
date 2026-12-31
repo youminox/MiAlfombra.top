@@ -9,6 +9,7 @@ import { CLUSTERS, LEGAL_OWNER, SITE_DOMAIN, SITE_NAME, SITE_URL } from "@/lib/s
 import { SUBTYPE_LABELS } from "@/lib/types";
 import RavelRugScrollFilm from "@/components/home/RavelRugScrollFilm";
 import RavelRugShowcaseSection from "@/components/home/RavelRugShowcaseSection";
+import AmazonHomeShowcase from "@/components/home/AmazonHomeShowcase";
 import RugSizeSimulator from "@/components/RugSizeSimulator";
 
 export const revalidate = 86400;
@@ -98,6 +99,9 @@ export default function HomePage() {
 
       {/* 3. Interactive 2D Rug Dimension, Furniture & Style Simulator */}
       <RugSizeSimulator compactTitle />
+
+      {/* 3b. Live Amazon ES Star Rugs Showcase (Strict Hybrid Mode) */}
+      <AmazonHomeShowcase />
 
       {/* 4. Mandatory Visual Gallery: EXCLUSIVELY the 20 Day-1 Transactional Articles with Real WebP Photos */}
       {featuredWithPhotos.length > 0 && (

@@ -433,8 +433,8 @@ export default function RugSizeSimulator({ compactTitle = false }: RugSizeSimula
                   className="flex flex-col justify-between rounded-3xl border border-[#100d0c]/15 bg-white p-5 shadow-sm"
                 >
                   <div>
-                    <span className="inline-flex rounded-full bg-[#ece0d8] px-2.5 py-0.5 font-mono text-[10px] font-bold text-[#100d0c]">
-                      {prod.priceRange}
+                    <span className="inline-flex rounded-full bg-[#c8101a]/12 px-2.5 py-0.5 font-mono text-[10px] font-bold uppercase tracking-wider text-[#c8101a]">
+                      Selección recomendada
                     </span>
                     <h3 className="mt-2.5 text-base font-black leading-snug text-[#100d0c]">
                       {prod.name}
