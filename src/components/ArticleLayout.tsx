@@ -177,7 +177,7 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
             }`}
           >
             <div className={hasPhoto ? "grid items-center gap-8 lg:grid-cols-12" : "max-w-4xl"}>
-              <div className={hasPhoto ? "lg:col-span-7" : ""}>
+              <div className={hasPhoto ? "min-w-0 lg:col-span-7" : ""}>
                 <div className="flex flex-wrap items-center gap-2">
                   {cluster && (
                     <Link
@@ -277,7 +277,7 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
               </div>
 
               {hasPhoto && article.image && (
-                <div className="overflow-hidden rounded-3xl border border-[#100d0c]/12 bg-[#e0d4ce] lg:col-span-5">
+                <div className="min-w-0 overflow-hidden rounded-3xl border border-[#100d0c]/12 bg-[#e0d4ce] lg:col-span-5">
                   <img
                     src={article.image}
                     alt={article.imageAlt || article.title}
@@ -292,7 +292,7 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
 
           {/* Main 12-col Content Grid */}
           <div className="mt-10 grid gap-10 lg:grid-cols-12">
-            <div className="space-y-10 lg:col-span-8">
+            <div className="min-w-0 space-y-10 lg:col-span-8">
               {/* Direct Answer / Verdict Box */}
               <section
                 aria-label="Puntos clave y veredicto rápido"
@@ -528,7 +528,7 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
             </div>
 
             {/* Sticky Sidebar: TOC + Simulator CTA + Related */}
-            <aside className="space-y-6 lg:col-span-4">
+            <aside className="min-w-0 space-y-6 lg:col-span-4">
               <div className="sticky top-24 space-y-6">
                 {tocItems.length > 0 && (
                   <nav
